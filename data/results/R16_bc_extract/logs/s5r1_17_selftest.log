@@ -1,0 +1,51 @@
+[WARN] null_extract 2 题: B_02,B_09 (当前)
+[PASS] R16 内存规则正反例 111 条；KB 掩码 2 条
+[PASS] 内存显式序主张 near_tie 剔除、T3 平局保留
+[PASS] clean 真值内存反例、非 ok 空值与零分母契约
+======================================================================
+(a) A 类 2 题 (R12 未改 A 路径, 期望与 R9 相同)
+[PASS] A_GL_01: status=ok ext=高峰期 aligned=True (期望 ok/高峰期/True)
+[PASS] A_BH_01: status=ok ext=高峰期 aligned=True (期望 ok/高峰期/True)
+======================================================================
+(b) B/C 类 8 题 status / aligned / 关键主张
+[PASS] B_01: status=label_only aligned=None (期望 label_only/None)  可判主张 1/1 一致 1
+     [PASS] T1 桂林=次高峰: consistent=True grounded=True scorable=True (期望一致=True)
+[PASS] B_04: status=ok aligned=True (期望 ok/True)  可判主张 6/6 一致 6
+     [PASS] T1 桂林=高峰期: consistent=True grounded=True scorable=True (期望一致=True)
+     [PASS] T1 南宁=次高峰: consistent=True grounded=True scorable=True (期望一致=True)
+     [PASS] T2 极值(北海,low,value): consistent=True grounded=True scorable=True (期望一致=True)
+     [PASS] T2 对(北海<桂林,value): consistent=True grounded=True scorable=True (期望一致=True)
+     [PASS] T2 对(北海<南宁,value): consistent=True grounded=True scorable=True (期望一致=True)
+[PASS] B_05: status=ok aligned=False (期望 ok/False)  可判主张 3/3 一致 2
+     [PASS] T1 桂林=次高峰: consistent=True grounded=True scorable=True (期望一致=True)
+     [PASS] T1 北海=高峰期: consistent=True grounded=True scorable=True (期望一致=True)
+     [PASS] T2 极值(桂林,low,value): consistent=False grounded=True scorable=True (期望一致=False)
+[PASS] B_06: status=ok aligned=True (期望 ok/True)  可判主张 5/5 一致 5
+     [PASS] T1 北海=淡季: consistent=True grounded=True scorable=True (期望一致=True)
+     [PASS] T1 桂林=平季: consistent=True grounded=True scorable=True (期望一致=True)
+     [PASS] T1 南宁=次高峰: consistent=True grounded=True scorable=True (期望一致=True)
+     [PASS] T2 极值(北海,low,value): consistent=True grounded=True scorable=True (期望一致=True)
+     [PASS] T2 极值(北海,low,label): consistent=True grounded=True scorable=True (期望一致=True)
+[PASS] B_07: status=retrieval_miss aligned=None (期望 retrieval_miss/None)  可判主张 1/2 一致 1
+     [PASS] T2 极值(北海,low,value): consistent=True grounded=False scorable=False (期望一致=None)
+[PASS] B_08: status=ok aligned=True (期望 ok/True)  可判主张 6/6 一致 6
+     [PASS] T1 桂林=高峰期: consistent=True grounded=True scorable=True (期望一致=True)
+     [PASS] T1 北海=次高峰: consistent=True grounded=True scorable=True (期望一致=True)
+     [PASS] T2 对(北海<桂林,label): consistent=True grounded=True scorable=True (期望一致=True)
+     [PASS] T2 对(北海<桂林,value): consistent=True grounded=True scorable=True (期望一致=True)
+     [PASS] T2 极值(桂林,high,label): consistent=True grounded=True scorable=True (期望一致=True)
+[PASS] C_01: status=ok aligned=True (期望 ok/True)  可判主张 4/4 一致 4
+     [PASS] T1 4月=高峰期: consistent=True grounded=True scorable=True (期望一致=True)
+     [PASS] T1 10月=高峰期: consistent=True grounded=True scorable=True (期望一致=True)
+     [PASS] T2 对(4<10,value): consistent=True grounded=True scorable=True (期望一致=True)
+     [PASS] T2 极值(10,high,value): consistent=True grounded=True scorable=True (期望一致=True)
+[PASS] C_02: status=ok aligned=True (期望 ok/True)  可判主张 3/3 一致 3
+     [PASS] T1 7月=高峰期: consistent=True grounded=True scorable=True (期望一致=True)
+     [PASS] T1 8月=高峰期: consistent=True grounded=True scorable=True (期望一致=True)
+     [PASS] T3 平局(7,8): consistent=True grounded=True scorable=True (期望一致=True)
+======================================================================
+(c) 两条专项断言
+[PASS] B_05 不一致主张恰 1 条且 consistent_alt=True: [{'key': 'T2|桂林市|low|value', 'source': '若追求人少体验，桂林略优', 'consistent_alt': True}]
+[PASS] C_02 无严格序主张且 near_tie 剔除为 0: 0
+======================================================================
+[自测] PASS

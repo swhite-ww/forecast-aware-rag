@@ -1,0 +1,7 @@
+04 missing_keys []
+04 n_queries 2 systems [['SystemA_PureLLM', 'SystemB_StaticRAG', 'SystemBplus_AdvancedRAG', 'SystemC_CA_ForecastRAG'], ['SystemA_PureLLM', 'SystemB_StaticRAG', 'SystemBplus_AdvancedRAG', 'SystemC_CA_ForecastRAG']]
+04 bplus_retrieval_meta_nonempty [True, True]
+04 n_ret B/B+ [(6, 6), (6, 6)]
+04 gen_failed 0 misses 0 cache_same True selector {'strategy': 'cross_encoder', 'rerank_model': 'BAAI/bge-reranker-v2-m3', 'degraded': False} commit 307a2075f3cd961267003d5d75d1414041762092
+09 n_queries 2 systems ['SystemA_PureLLM', 'SystemB_StaticRAG', 'SystemC_CA_ForecastRAG'] gen_failed 0 variant medium
+06 config {'run_id': 0, 'git_commit': '307a2075f3cd961267003d5d75d1414041762092', 'n_queries_planned': 2, 'n_queries_valid': 2, 'n_gen_failed': 0, 'failed': []}

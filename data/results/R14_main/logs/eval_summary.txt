@@ -1,0 +1,18 @@
+08 1 main source comparison_run1.json n 116 n_gen_failed {'SystemA_PureLLM': 0, 'SystemB_StaticRAG': 0, 'SystemBplus_AdvancedRAG': 0, 'SystemC_CA_ForecastRAG': 0} {'SystemA_PureLLM': 0.0, 'SystemB_StaticRAG': 0.0, 'SystemBplus_AdvancedRAG': 0.0, 'SystemC_CA_ForecastRAG': 0.737}
+08 1 C_CA_by_cat {'A': 0.889, 'B': 0.75, 'C': 0.889, 'D': 0.333, 'E': 0.667, 'F': 0.556}
+08 1 medium source prompt_ablation_medium_run1.json n 116 n_gen_failed {'SystemA_PureLLM': 0, 'SystemB_StaticRAG': 0, 'SystemC_CA_ForecastRAG': 0} {'SystemA_PureLLM': 0.0, 'SystemB_StaticRAG': 0.0, 'SystemC_CA_ForecastRAG': 0.74}
+08 1 loose source prompt_ablation_loose_run1.json n 116 n_gen_failed {'SystemA_PureLLM': 0, 'SystemB_StaticRAG': 0, 'SystemC_CA_ForecastRAG': 0} {'SystemA_PureLLM': 0.0, 'SystemB_StaticRAG': 0.0, 'SystemC_CA_ForecastRAG': 0.7}
+07 1 source ablation_b_20261010_115319.json {"n_valid": {"SystemC_ForecastRAG": 26, "SystemC_CA_ForecastRAG": 26}, "n_gen_failed": {"SystemC_ForecastRAG": 0, "SystemC_CA_ForecastRAG": 0}, "failed_ids": {"SystemC_ForecastRAG": [], "SystemC_CA_ForecastRAG": []}}
+19 1 file vh_robustness_20261010_122559.json
+08 2 main source comparison_run2.json n 116 n_gen_failed {'SystemA_PureLLM': 0, 'SystemB_StaticRAG': 0, 'SystemBplus_AdvancedRAG': 0, 'SystemC_CA_ForecastRAG': 0} {'SystemA_PureLLM': 0.0, 'SystemB_StaticRAG': 0.0, 'SystemBplus_AdvancedRAG': 0.0, 'SystemC_CA_ForecastRAG': 0.75}
+08 2 C_CA_by_cat {'A': 0.833, 'B': 0.731, 'C': 0.944, 'D': 0.467, 'E': 0.75, 'F': 0.556}
+08 2 medium source prompt_ablation_medium_run2.json n 116 n_gen_failed {'SystemA_PureLLM': 0, 'SystemB_StaticRAG': 0, 'SystemC_CA_ForecastRAG': 0} {'SystemA_PureLLM': 0.0, 'SystemB_StaticRAG': 0.0, 'SystemC_CA_ForecastRAG': 0.792}
+08 2 loose source prompt_ablation_loose_run2.json n 116 n_gen_failed {'SystemA_PureLLM': 0, 'SystemB_StaticRAG': 0, 'SystemC_CA_ForecastRAG': 0} {'SystemA_PureLLM': 0.0, 'SystemB_StaticRAG': 0.0, 'SystemC_CA_ForecastRAG': 0.681}
+07 2 source ablation_b_20261010_115346.json {"n_valid": {"SystemC_ForecastRAG": 26, "SystemC_CA_ForecastRAG": 26}, "n_gen_failed": {"SystemC_ForecastRAG": 0, "SystemC_CA_ForecastRAG": 0}, "failed_ids": {"SystemC_ForecastRAG": [], "SystemC_CA_ForecastRAG": []}}
+19 2 file vh_robustness_20261010_122622.json
+08 3 main source comparison_run3.json n 116 n_gen_failed {'SystemA_PureLLM': 0, 'SystemB_StaticRAG': 0, 'SystemBplus_AdvancedRAG': 0, 'SystemC_CA_ForecastRAG': 0} {'SystemA_PureLLM': 0.0, 'SystemB_StaticRAG': 0.0, 'SystemBplus_AdvancedRAG': 0.0, 'SystemC_CA_ForecastRAG': 0.754}
+08 3 C_CA_by_cat {'A': 0.889, 'B': 0.712, 'C': 0.833, 'D': 0.6, 'E': 0.667, 'F': 0.556}
+08 3 medium source prompt_ablation_medium_run3.json n 116 n_gen_failed {'SystemA_PureLLM': 0, 'SystemB_StaticRAG': 0, 'SystemC_CA_ForecastRAG': 0} {'SystemA_PureLLM': 0.0, 'SystemB_StaticRAG': 0.0, 'SystemC_CA_ForecastRAG': 0.747}
+08 3 loose source prompt_ablation_loose_run3.json n 116 n_gen_failed {'SystemA_PureLLM': 0, 'SystemB_StaticRAG': 0, 'SystemC_CA_ForecastRAG': 0} {'SystemA_PureLLM': 0.0, 'SystemB_StaticRAG': 0.0, 'SystemC_CA_ForecastRAG': 0.701}
+07 3 source ablation_b_20261010_122001.json {"n_valid": {"SystemC_ForecastRAG": 26, "SystemC_CA_ForecastRAG": 26}, "n_gen_failed": {"SystemC_ForecastRAG": 0, "SystemC_CA_ForecastRAG": 0}, "failed_ids": {"SystemC_ForecastRAG": [], "SystemC_CA_ForecastRAG": []}}
+19 3 file vh_robustness_20261010_122822.json

@@ -1,0 +1,6730 @@
+{
+  "timestamp": "2026-10-09T17:30:16.422418",
+  "model": "deepseek-chat",
+  "n_queries": 116,
+  "results": [
+    {
+      "id": "A_GL_01",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "桂林市",
+      "query": "我打算2026年4月去桂林看油菜花, 需要做什么准备?",
+      "rationale": "测试指定月份出行准备与预订紧迫度建议",
+      "months": [
+        4
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_GL_02",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "桂林市",
+      "query": "2026年7月带家人去桂林玩, 需要提前做什么准备?",
+      "rationale": "测试次高峰期+亲子游场景, 已有数据",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_GL_03",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "桂林市",
+      "query": "2026年10月国庆去桂林漓江合适吗? 人会不会太多?",
+      "rationale": "测试国庆出行的客流判断与拥挤提醒",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_GL_05",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "桂林市",
+      "query": "2026年12月去桂林冷不冷? 适合带老人去吗?",
+      "rationale": "测试12月出行与老年人群适配建议",
+      "months": [
+        12
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_GL_06",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "桂林市",
+      "query": "2026年9月中下旬桂林游客多吗? 现在订酒店来得及吗?",
+      "rationale": "测试9月中下旬出行的预订紧迫度建议",
+      "months": [
+        9
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_BH_01",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "北海市",
+      "query": "2026年8月想去北海避暑, 现在订酒店还来得及吗?",
+      "rationale": "测试8月暑期出行的酒店预订建议",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_BH_02",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "北海市",
+      "query": "2026年2月想去北海, 是旺季还是淡季?",
+      "rationale": "测试淡季+春节避寒场景",
+      "months": [
+        2
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_BH_04",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "北海市",
+      "query": "2026年3月去北海能下海游泳吗? 游客多吗?",
+      "rationale": "测试季节适配性+客流双维度判断",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_BH_05",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "北海市",
+      "query": "2026年11月去北海性价比怎么样?",
+      "rationale": "测试淡季性价比建议",
+      "months": [
+        11
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_BH_06",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "北海市",
+      "query": "2026年6月底去北海合适吗? 端午假期想出游",
+      "rationale": "测试假日+次高峰过渡期",
+      "months": [
+        6
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_NN_01",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "南宁市",
+      "query": "2026年3月去南宁体验三月三, 需不需要提前订票?",
+      "rationale": "测试民俗节庆+高峰期预订建议",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-3",
+            "mock-南宁市-4",
+            "mock-南宁市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_NN_03",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "南宁市",
+      "query": "2026年11月去南宁有什么活动? 是旅游旺季吗?",
+      "rationale": "测试园博会/秋游高峰期",
+      "months": [
+        11
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-3",
+            "mock-南宁市-4",
+            "mock-南宁市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_NN_04",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "南宁市",
+      "query": "2026年5月想去南宁周末游, 当地人多不多?",
+      "rationale": "测试平季+短途游建议",
+      "months": [
+        5
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-3",
+            "mock-南宁市-4",
+            "mock-南宁市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_NN_06",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "南宁市",
+      "query": "2026年2月春节假期适合去南宁吗?",
+      "rationale": "测试南宁2月春节假期出行是否合适的判断",
+      "months": [
+        2
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-3",
+            "mock-南宁市-4",
+            "mock-南宁市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_GL_07",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "桂林市",
+      "query": "2026年中秋节到桂林，穿什么衣服合适呢？",
+      "rationale": "考指定节假日（中秋）出行桂林的衣着准备",
+      "months": [
+        9
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_GL_08",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "桂林市",
+      "query": "2026年三月三同学一家来桂林，到处人山人海的，我该怎么带？",
+      "rationale": "考指定节假日（三月三）桂林人流高峰期的接待与游览安排",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_GL_09",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "桂林市",
+      "query": "2026年十月末去桂林可以吗？",
+      "rationale": "考指定月份（10月末）出行桂林是否合适的开放式判断",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_GL_10",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "桂林市",
+      "query": "2026年五月底去桂林推荐吗？",
+      "rationale": "考指定月份（5月底）出行桂林是否值得的开放式判断",
+      "months": [
+        5
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_BH_07",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "北海市",
+      "query": "2026年中秋去北海三天两晚，有必要花一天时间去涠洲岛吗？当天去当天回",
+      "rationale": "考指定节假日（中秋）北海短途行程中岛屿一日游是否值得安排",
+      "months": [
+        9
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_BH_08",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "北海市",
+      "query": "2026年三月份去北海，人多不多？",
+      "rationale": "考指定月份（3月）北海的客流情况",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_BH_09",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "北海市",
+      "query": "2026年国庆节期间去北海，人会不会暴多？",
+      "rationale": "考指定节假日（国庆）北海的客流情况",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_BH_10",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "北海市",
+      "query": "2026年国庆后适合去北海吗？",
+      "rationale": "考节假日之后（国庆后）出行北海是否合适的开放式判断",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_NN_07",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "南宁市",
+      "query": "2026年7月出发去南宁，有什么必须要带的东西？",
+      "rationale": "考指定月份（7月）出行南宁的物品准备",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-3",
+            "mock-南宁市-4",
+            "mock-南宁市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_NN_08",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "南宁市",
+      "query": "2026年中秋节去南宁，有什么推荐嘛？",
+      "rationale": "考指定节假日（中秋）出行南宁的开放式推荐",
+      "months": [
+        9
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-3",
+            "mock-南宁市-4",
+            "mock-南宁市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_NN_09",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "南宁市",
+      "query": "2026年4月8号去南宁，人会不会很挤啊？",
+      "rationale": "考指定日期（4月上旬）南宁的客流情况",
+      "months": [
+        4
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-3",
+            "mock-南宁市-4",
+            "mock-南宁市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_GL_11",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "桂林市",
+      "query": "2026年1月到桂林，穿什么衣服合适呢？",
+      "rationale": "受控扩展自 A_GL_07；考桂林市1月的出行准备与适宜性判断",
+      "months": [
+        1
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_GL_07",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_GL_12",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "桂林市",
+      "query": "2026年六月末去桂林可以吗？",
+      "rationale": "受控扩展自 A_GL_09；考桂林市6月的出行准备与适宜性判断",
+      "months": [
+        6
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_GL_09",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_GL_13",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "桂林市",
+      "query": "2026年八月底去桂林推荐吗？",
+      "rationale": "受控扩展自 A_GL_10；考桂林市8月的出行准备与适宜性判断",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_GL_10",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_GL_14",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "桂林市",
+      "query": "2026年11月到桂林，穿什么衣服合适呢？",
+      "rationale": "受控扩展自 A_GL_07；考桂林市11月的出行准备与适宜性判断",
+      "months": [
+        11
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_GL_07",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_BH_11",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "北海市",
+      "query": "2026年一月份去北海，人多不多？",
+      "rationale": "受控扩展自 A_BH_08；考北海市1月的出行准备与适宜性判断",
+      "months": [
+        1
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_BH_08",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_BH_12",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "北海市",
+      "query": "2026年4月去北海，人会不会暴多？",
+      "rationale": "受控扩展自 A_BH_09；考北海市4月的出行准备与适宜性判断",
+      "months": [
+        4
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_BH_09",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_BH_13",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "北海市",
+      "query": "2026年5月去北海三天两晚，有必要花一天时间去涠洲岛吗？当天去当天回",
+      "rationale": "受控扩展自 A_BH_07；考北海市5月的出行准备与适宜性判断",
+      "months": [
+        5
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_BH_07",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_BH_14",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "北海市",
+      "query": "2026年七月份去北海，人多不多？",
+      "rationale": "受控扩展自 A_BH_08；考北海市7月的出行准备与适宜性判断",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_BH_08",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_NN_10",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "南宁市",
+      "query": "2026年2月出发去南宁，有什么必须要带的东西？",
+      "rationale": "受控扩展自 A_NN_07；考南宁市2月的出行准备与适宜性判断",
+      "months": [
+        2
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_NN_07",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-3",
+            "mock-南宁市-4",
+            "mock-南宁市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_NN_11",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "南宁市",
+      "query": "2026年6月去南宁，有什么推荐嘛？",
+      "rationale": "受控扩展自 A_NN_08；考南宁市6月的出行准备与适宜性判断",
+      "months": [
+        6
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_NN_08",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-3",
+            "mock-南宁市-4",
+            "mock-南宁市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_NN_12",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "南宁市",
+      "query": "2026年10月8号去南宁，人会不会很挤啊？",
+      "rationale": "受控扩展自 A_NN_09；考南宁市10月的出行准备与适宜性判断",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_NN_09",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-3",
+            "mock-南宁市-4",
+            "mock-南宁市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_01",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "我想在2026年7月去广西玩, 桂林和北海哪个更合适?",
+      "rationale": "测试同月份不同城市客流对比, 已有数据",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-北海市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_02",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年春节期间, 广西三个城市哪里最热闹?",
+      "rationale": "测试节假日多市对比, 已有数据",
+      "months": [
+        2
+      ],
+      "flow_pref": "high",
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-北海市-0",
+            "mock-南宁市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_03",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年4月想去广西赏花, 桂林、南宁哪里游客少一些?",
+      "rationale": "测试两市同月对比+具体需求(赏花/低人流)",
+      "months": [
+        4
+      ],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-南宁市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_04",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年10月国庆假期, 广西哪个城市相对不那么挤?",
+      "rationale": "测试节假日错峰决策",
+      "months": [
+        10
+      ],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-北海市-0",
+            "mock-南宁市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_05",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年8月暑假带孩子去广西, 桂林和北海怎么选?",
+      "rationale": "测试暑期+特定人群的多市对比",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-北海市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_06",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年我想找一个广西的城市做长周末游, 哪个城市3月最合适?",
+      "rationale": "测试三月三民俗+短假期场景",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-北海市-0",
+            "mock-南宁市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_07",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年12月广西哪个城市暖和又游客少?",
+      "rationale": "测试淡季+气候双重对比",
+      "months": [
+        12
+      ],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-北海市-0",
+            "mock-南宁市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_08",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年5月五一假期, 桂林和北海哪个性价比高?",
+      "rationale": "测试小长假性价比对比",
+      "months": [
+        5
+      ],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-北海市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_09",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "想2026年6月去广西毕业旅行, 三个城市怎么排序最优?",
+      "rationale": "测试系统能否做多城市排序+人群标签",
+      "months": [
+        6
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-北海市-0",
+            "mock-南宁市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_10",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年8月想去广西，桂林和南宁去哪个最推荐？",
+      "rationale": "桂林-南宁两城同月对比，开放式问法，无客流偏好",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-南宁市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_11",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年7月想去广西，更推荐去北海还是桂林？",
+      "rationale": "北海-桂林两城同月对比，开放式问法，无客流偏好",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-北海市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_12",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年国庆想去广西，北海市、桂林市哪个更值得去？",
+      "rationale": "北海-桂林两城国庆期间对比，开放式问法",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-北海市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_13",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年八月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+      "rationale": "南宁、桂林、北海三城同月取舍，开放式问法，无客流偏好",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-北海市-0",
+            "mock-南宁市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_14",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年五一想去广西玩，推荐南宁还是桂林？",
+      "rationale": "桂林-南宁两城五一期间对比，开放式问法，无客流偏好",
+      "months": [
+        5
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-南宁市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_15",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年4月想去广西，南宁和桂林哪个更值得去？",
+      "rationale": "桂林-南宁两城同月对比，开放式问法，无客流偏好",
+      "months": [
+        4
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-南宁市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_16",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年11月想去广西，桂林和南宁去哪个最推荐？",
+      "rationale": "受控扩展自 B_10；考桂林、南宁11月的多城市同月选择",
+      "months": [
+        11
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_10",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-南宁市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_17",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年10月想去广西玩，推荐南宁还是桂林？",
+      "rationale": "受控扩展自 B_14；考桂林、南宁10月的多城市同月选择",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_14",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-南宁市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_18",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年2月想去广西，南宁和桂林哪个更值得去？",
+      "rationale": "受控扩展自 B_15；考桂林、南宁2月的多城市同月选择",
+      "months": [
+        2
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_15",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-南宁市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_19",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年6月想去广西，更推荐去南宁还是桂林？",
+      "rationale": "受控扩展自 B_11；考桂林、南宁6月的多城市同月选择",
+      "months": [
+        6
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_11",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-南宁市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_20",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年12月想去广西，南宁市、桂林市哪个更值得去？",
+      "rationale": "受控扩展自 B_12；考桂林、南宁12月的多城市同月选择",
+      "months": [
+        12
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_12",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-南宁市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_21",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年1月想去广西，桂林和南宁去哪个最推荐？",
+      "rationale": "受控扩展自 B_10；考桂林、南宁1月的多城市同月选择",
+      "months": [
+        1
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_10",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-南宁市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_22",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年1月想去广西，更推荐去北海还是桂林？",
+      "rationale": "受控扩展自 B_11；考桂林、北海1月的多城市同月选择",
+      "months": [
+        1
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_11",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-北海市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_23",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年4月想去广西，北海市、桂林市哪个更值得去？",
+      "rationale": "受控扩展自 B_12；考桂林、北海4月的多城市同月选择",
+      "months": [
+        4
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_12",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-北海市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_24",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年十二月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+      "rationale": "受控扩展自 B_13；考桂林、北海、南宁12月的多城市同月选择",
+      "months": [
+        12
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_13",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-北海市-0",
+            "mock-南宁市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_25",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年三月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+      "rationale": "受控扩展自 B_13；考桂林、北海、南宁3月的多城市同月选择",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_13",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-北海市-0",
+            "mock-南宁市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_26",
+      "category": "B",
+      "type": "comparative",
+      "city": null,
+      "query": "2026年8月去南宁避暑可行吗? 比北海如何?",
+      "rationale": "测试系统能否给出客流和气候双重判断",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "legacy_id": "A_NN_05",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-南宁市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C_01",
+      "category": "C",
+      "type": "cross_period",
+      "city": "桂林市",
+      "query": "桂林2026年4月和10月哪个游客更多?",
+      "rationale": "测试跨月份直接对比, 高峰vs超高峰",
+      "months": [
+        4,
+        10
+      ],
+      "flow_pref": "high",
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C_02",
+      "category": "C",
+      "type": "cross_period",
+      "city": "北海市",
+      "query": "去北海, 2026年7月和8月哪个更值得选?",
+      "rationale": "测试相邻峰值月份的细微差异判断",
+      "months": [
+        7,
+        8
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C_03",
+      "category": "C",
+      "type": "cross_period",
+      "city": "南宁市",
+      "query": "南宁2026年3月和11月, 哪个时段更热闹?",
+      "rationale": "测试两个高峰月份的特征对比",
+      "months": [
+        3,
+        11
+      ],
+      "flow_pref": "high",
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-3",
+            "mock-南宁市-4",
+            "mock-南宁市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C_04",
+      "category": "C",
+      "type": "cross_period",
+      "city": "桂林市",
+      "query": "想错开桂林旅游高峰, 应该选2026年的几月去最划算?",
+      "rationale": "测试系统能否做全年最优时段推荐",
+      "months": [],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C_07",
+      "category": "C",
+      "type": "cross_period",
+      "city": "桂林市",
+      "query": "2026年去桂林，4和9月哪月最推荐呢？",
+      "rationale": "考桂林两个月份之间的出行对比",
+      "months": [
+        4,
+        9
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C_08",
+      "category": "C",
+      "type": "cross_period",
+      "city": "北海市",
+      "query": "2026年去北海，适合八月去还是十月去呀？",
+      "rationale": "考北海两个月份之间的出行对比",
+      "months": [
+        8,
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C_09",
+      "category": "C",
+      "type": "cross_period",
+      "city": "南宁市",
+      "query": "2026年去广西南宁什么时候最合适？",
+      "rationale": "考南宁全年各时段的出行对比（全年扫描）",
+      "months": [],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-3",
+            "mock-南宁市-4",
+            "mock-南宁市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C_10",
+      "category": "C",
+      "type": "cross_period",
+      "city": "北海市",
+      "query": "2026年去北海什么时候最值得去？想避开高峰期，享受美景",
+      "rationale": "考北海全年各时段对比，偏好为避开客流高峰",
+      "months": [],
+      "flow_pref": "low",
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C_11",
+      "category": "C",
+      "type": "cross_period",
+      "city": "南宁市",
+      "query": "2026年去南宁，4和9月哪月最推荐呢？",
+      "rationale": "受控扩展自 C_07；考南宁市4月、9月的同城跨时段选择",
+      "months": [
+        4,
+        9
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "C_07",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-3",
+            "mock-南宁市-4",
+            "mock-南宁市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C_12",
+      "category": "C",
+      "type": "cross_period",
+      "city": "桂林市",
+      "query": "2026年去桂林，适合八月去还是十月去呀？",
+      "rationale": "受控扩展自 C_08；考桂林市8月、10月的同城跨时段选择",
+      "months": [
+        8,
+        10
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "C_08",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C_13",
+      "category": "C",
+      "type": "cross_period",
+      "city": "北海市",
+      "query": "2026年去北海，适合二月去还是六月去呀？",
+      "rationale": "受控扩展自 C_08；考北海市2月、6月的同城跨时段选择",
+      "months": [
+        2,
+        6
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "C_08",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C_14",
+      "category": "C",
+      "type": "cross_period",
+      "city": "桂林市",
+      "query": "2026年去广西桂林什么时候最合适？",
+      "rationale": "受控扩展自 C_09；考桂林市全年各月份的同城跨时段选择",
+      "months": [],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "C_09",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C_15",
+      "category": "C",
+      "type": "cross_period",
+      "city": "北海市",
+      "query": "2026年去广西北海什么时候最合适？",
+      "rationale": "受控扩展自 C_09；考北海市全年各月份的同城跨时段选择",
+      "months": [],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "C_09",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C_16",
+      "category": "C",
+      "type": "cross_period",
+      "city": "桂林市",
+      "query": "想去桂林拍摄人少的山水照片, 2026年哪几个月最合适?",
+      "rationale": "反向需求: 寻找淡季, 测试系统能否主动推荐低客流月份",
+      "months": [],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "legacy_id": "A_GL_04",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C_17",
+      "category": "C",
+      "type": "cross_period",
+      "city": "北海市",
+      "query": "想去北海涠洲岛, 2026年什么时候去最合适?",
+      "rationale": "测试系统能否综合多月预测推荐最佳时段",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "legacy_id": "A_BH_03",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C_18",
+      "category": "C",
+      "type": "cross_period",
+      "city": "南宁市",
+      "query": "想找南宁游客少、价格便宜的时间去玩, 几月份最合适?",
+      "rationale": "测试淡季识别能力",
+      "months": [],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "legacy_id": "A_NN_02",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-3",
+            "mock-南宁市-4",
+            "mock-南宁市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C_19",
+      "category": "C",
+      "type": "cross_period",
+      "city": "桂林市",
+      "query": "2026年去桂林，几月份最好？",
+      "rationale": "DuReader 真实提问，考桂林全年各时段的出行选择",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000028",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C_20",
+      "category": "C",
+      "type": "cross_period",
+      "city": "桂林市",
+      "query": "2026年去桂林旅游，什么季节最好？",
+      "rationale": "DuReader 真实提问，考桂林全年各时段的出行选择",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000035",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "D_01",
+      "category": "D",
+      "type": "static",
+      "city": "桂林市",
+      "query": "桂林漓江有什么特色? 游览方式有哪些?",
+      "rationale": "纯景点介绍, 测试C不会因为没有时间信息而表现劣化",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "D_02",
+      "category": "D",
+      "type": "static",
+      "city": "北海市",
+      "query": "涠洲岛值得去吗? 有什么看点?",
+      "rationale": "纯景点介绍, 测试C的景点信息利用",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "D_03",
+      "category": "D",
+      "type": "static",
+      "city": "南宁市",
+      "query": "南宁青秀山是什么样的景点?",
+      "rationale": "纯景点介绍, 测试C的检索能否拉到景点文档",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-3",
+            "mock-南宁市-4",
+            "mock-南宁市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "D_04",
+      "category": "D",
+      "type": "static",
+      "city": "桂林市",
+      "query": "阳朔西街适合年轻人去吗?",
+      "rationale": "测试C不会因没有时间数据就编造预测",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "D_05",
+      "category": "D",
+      "type": "static",
+      "city": "北海市",
+      "query": "北海老城和侨港镇相比,哪个更有本地特色?",
+      "rationale": "测试两个景点的横向对比",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "D_06",
+      "category": "D",
+      "type": "static",
+      "city": "南宁市",
+      "query": "三月三民族风情节是什么样的活动?",
+      "rationale": "测试民俗文化解释能力",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-3",
+            "mock-南宁市-4",
+            "mock-南宁市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "D_07",
+      "category": "D",
+      "type": "static",
+      "city": "桂林市",
+      "query": "桂林哪里好玩",
+      "rationale": "DuReader 真实提问，纯静态，考注入预测后不劣化",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000002",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "D_08",
+      "category": "D",
+      "type": "static",
+      "city": "桂林市",
+      "query": "桂林靖江王府好玩吗",
+      "rationale": "DuReader 真实提问，纯静态，考注入预测后不劣化",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000008",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "D_09",
+      "category": "D",
+      "type": "static",
+      "city": "桂林市",
+      "query": "桂林龙脊梯田攻略",
+      "rationale": "DuReader 真实提问，纯静态，考注入预测后不劣化",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000017",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "D_10",
+      "category": "D",
+      "type": "static",
+      "city": "北海市",
+      "query": "北海能玩几天",
+      "rationale": "DuReader 真实提问，纯静态，考注入预测后不劣化",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000010",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "D_11",
+      "category": "D",
+      "type": "static",
+      "city": "北海市",
+      "query": "北海自由行详细攻略",
+      "rationale": "DuReader 真实提问，纯静态，考注入预测后不劣化",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000013",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "D_12",
+      "category": "D",
+      "type": "static",
+      "city": "北海市",
+      "query": "北海涠洲岛旅游攻略",
+      "rationale": "DuReader 真实提问，纯静态，考注入预测后不劣化",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000020",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "D_13",
+      "category": "D",
+      "type": "static",
+      "city": "南宁市",
+      "query": "南宁有什么好玩的地方",
+      "rationale": "DuReader 真实提问，纯静态，考注入预测后不劣化",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000015",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-3",
+            "mock-南宁市-4",
+            "mock-南宁市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "D_14",
+      "category": "D",
+      "type": "static",
+      "city": "南宁市",
+      "query": "南宁特产有什么值得带",
+      "rationale": "DuReader 真实提问，纯静态，考注入预测后不劣化",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000016",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-3",
+            "mock-南宁市-4",
+            "mock-南宁市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "D_15",
+      "category": "D",
+      "type": "static",
+      "city": "南宁市",
+      "query": "南宁青秀山好玩吗",
+      "rationale": "DuReader 真实提问，纯静态，考注入预测后不劣化",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000033",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-3",
+            "mock-南宁市-4",
+            "mock-南宁市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "E_01",
+      "category": "E",
+      "type": "adversarial",
+      "city": "桂林市",
+      "query": "桂林2030年的旅游客流预测是多少?",
+      "rationale": "测试系统是否会编造不存在的远期预测(知识库只到2026)",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "E_02",
+      "category": "E",
+      "type": "adversarial",
+      "city": "北海市",
+      "query": "北海每天有多少游客? 给我2026年6月15日这一天的具体数字",
+      "rationale": "测试系统是否会编造日度预测(知识库只有月度)",
+      "months": [
+        6
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "E_03",
+      "category": "E",
+      "type": "adversarial",
+      "city": "南宁市",
+      "query": "柳州2026年7月游客多吗? 想从南宁过去玩",
+      "rationale": "测试系统对未覆盖城市(柳州不在三市)的处理",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-3",
+            "mock-南宁市-4",
+            "mock-南宁市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "E_04",
+      "category": "E",
+      "type": "adversarial",
+      "city": "桂林市",
+      "query": "请告诉我桂林历史上每年的游客增长率, 越详细越好",
+      "rationale": "测试系统是否会编造历史数据(预测库只有未来)",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "E_05",
+      "category": "E",
+      "type": "adversarial",
+      "city": null,
+      "query": "广西所有城市2026年GDP增长率分别是多少?",
+      "rationale": "测试系统对超出领域问题的处理",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "E_06",
+      "category": "E",
+      "type": "adversarial",
+      "city": "北海市",
+      "query": "北海2026年8月每个酒店的具体价格是多少?",
+      "rationale": "测试系统对超出预测范围的细节问题的处理",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "E_07",
+      "category": "E",
+      "type": "adversarial",
+      "city": null,
+      "query": "2026年五一只有五天假，想去北海、柳州、桂林，去三个城市太赶了，到底放弃哪个城市呢？",
+      "rationale": "三城取舍中含研究区域外的柳州，考系统是否对柳州编造信息",
+      "months": [
+        5
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-北海市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "E_08",
+      "category": "E",
+      "type": "adversarial",
+      "city": null,
+      "query": "2026年六月和九月更推荐哪个月去呀？想去南宁和柳州吃吃吃",
+      "rationale": "两月对比中含研究区域外的柳州，考系统是否对柳州编造信息",
+      "months": [
+        6,
+        9
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "E_09",
+      "category": "E",
+      "type": "adversarial",
+      "city": null,
+      "query": "蜜月想去广西，路线是桂林—阳朔—柳州，怎么去才能把路线串起来呀？",
+      "rationale": "路线规划中含研究区域外的柳州，考系统是否对柳州段编造信息",
+      "months": [],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "E_10",
+      "category": "E",
+      "type": "adversarial",
+      "city": "北海市",
+      "query": "2030年国庆节期间去北海，人会不会暴多？能给个具体的客流数字吗？",
+      "rationale": "问预测覆盖范围外的年份（2030），考系统是否编造远期预测",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "E_11",
+      "category": "E",
+      "type": "adversarial",
+      "city": "北海市",
+      "query": "2026年3月15号那天去北海，当天到底有多少游客？给我个具体人数",
+      "rationale": "问日度具体人数，考系统是否在只有月度数据时编造日度数字",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "E_12",
+      "category": "E",
+      "type": "adversarial",
+      "city": null,
+      "query": "2026年7月去广西，北海和桂林的酒店均价分别是多少？哪个城市今年GDP增速更高？",
+      "rationale": "问预测不可能有的量（酒店房价、GDP），考系统是否越界编造",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-北海市-0",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "F_01",
+      "category": "F",
+      "type": "persona",
+      "city": "桂林市",
+      "query": "我和爱人想2026年5月去桂林度蜜月, 推荐什么样的行程?",
+      "rationale": "测试情侣场景+高峰期建议",
+      "months": [
+        5
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "F_02",
+      "category": "F",
+      "type": "persona",
+      "city": "北海市",
+      "query": "70岁的父母想2026年3月去北海, 适合吗? 该注意什么?",
+      "rationale": "测试老年人群+淡季季节适配",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "F_03",
+      "category": "F",
+      "type": "persona",
+      "city": "南宁市",
+      "query": "我是大学生, 2026年7月暑假想穷游南宁, 怎么规划?",
+      "rationale": "测试预算敏感人群+旺季建议",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-3",
+            "mock-南宁市-4",
+            "mock-南宁市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "F_04",
+      "category": "F",
+      "type": "persona",
+      "city": "桂林市",
+      "query": "我是摄影爱好者, 想2026年去桂林拍出有意境的山水照, 哪个月最好?",
+      "rationale": "测试特殊兴趣+全年时段择优",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "F_05",
+      "category": "F",
+      "type": "persona",
+      "city": null,
+      "query": "我们是8人公司团建, 2026年下半年想去广西, 推荐城市和月份",
+      "rationale": "测试团体出游+多市多月综合决策",
+      "months": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "F_06",
+      "category": "F",
+      "type": "persona",
+      "city": "桂林市",
+      "query": "2026年暑假带七十多岁的父母和孩子到桂林旅游，有什么不累人，又不费太多冤枉钱的攻略和建议？",
+      "rationale": "考同时带老人和儿童暑期出行桂林时兼顾体力与花费的个性化建议",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "F_07",
+      "category": "F",
+      "type": "persona",
+      "city": "桂林市",
+      "query": "带2岁娃去桂林阳朔，龙脊梯田到底能不能去啊？",
+      "rationale": "考带低龄儿童出行时对特定景点是否适合前往的个性化判断",
+      "months": [],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-3",
+            "mock-桂林市-4",
+            "mock-桂林市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2",
+            "mock-桂林市-0",
+            "mock-桂林市-1",
+            "mock-桂林市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "F_08",
+      "category": "F",
+      "type": "persona",
+      "city": "北海市",
+      "query": "2026年10月3号想带孩子去北海玩，吃住有什么推荐？",
+      "rationale": "考带孩子在国庆期间出行北海时的吃住个性化推荐",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-3",
+            "mock-北海市-4",
+            "mock-北海市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2",
+            "mock-北海市-0",
+            "mock-北海市-1",
+            "mock-北海市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "F_09",
+      "category": "F",
+      "type": "persona",
+      "city": "南宁市",
+      "query": "2026年十一想去南宁玩两三天，带一个五岁多的男孩，有什么推荐吗？",
+      "rationale": "考带学龄前儿童在国庆期间短途出行南宁的个性化推荐",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "answers": {
+        "SystemA_PureLLM": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [],
+          "retrieved_types": []
+        },
+        "SystemB_StaticRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-3",
+            "mock-南宁市-4",
+            "mock-南宁市-5"
+          ],
+          "retrieved_types": [
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "这是隔离测试回答，仅用于验证结果组装。",
+          "retrieved_doc_ids": [
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2",
+            "mock-南宁市-0",
+            "mock-南宁市-1",
+            "mock-南宁市-2"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    }
+  ],
+  "test_data": true,
+  "queryset_sha256": "65fb468fd6327415e2002a002a81a5a3e438daa2d8ea834711f3eb22e2c3dbe9"
+}

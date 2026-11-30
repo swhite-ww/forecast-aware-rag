@@ -1,0 +1,31 @@
+[INFO] 加载 v3 comparison: data/results/R14_main/run2/prompt_ablation_medium_run2.json
+[INFO] 加载 chroma metadata: data/chroma_db
+[INFO] 186 条文档 metadata 已索引
+[INFO] 116 题, 系统: ['SystemA_PureLLM', 'SystemB_StaticRAG', 'SystemC_CA_ForecastRAG']
+
+==============================================================================
+严格指标 - 整体 (116 题平均)
+==============================================================================
+系统                              value_hit     unit_hit   avg_fc_n
+------------------------------------------------------------------------------
+SystemA_PureLLM                     0.000        0.494        0.0
+SystemB_StaticRAG                   0.000        0.445        0.0
+SystemC_CA_ForecastRAG              0.792        0.905        3.0
+
+==============================================================================
+严格指标 - 按类别 (value_hit_rate)
+==============================================================================
+类别        n   SystemA_PureLL   SystemB_Static   SystemC_CA_For
+--------------------------------------------------------------
+A        36            0.000           0.000           0.944
+B        26            0.000           0.000           0.821
+C        18            0.000           0.000           0.889
+D        15            0.000           0.000           0.400
+E        12            0.000           0.000           0.792
+F         9            0.000           0.000           0.556
+SystemA_PureLLM: n_valid=116, n_gen_failed=0, failed_ids=[]
+SystemB_StaticRAG: n_valid=116, n_gen_failed=0, failed_ids=[]
+SystemC_CA_ForecastRAG: n_valid=116, n_gen_failed=0, failed_ids=[]
+
+[OK] JSON: data/results/R14_main/run2/eval/08/medium/v3_strict_20261010_122617.json
+[OK] MD:   data/results/R14_main/run2/eval/08/medium/v3_strict_20261010_122617.md

@@ -1,0 +1,3731 @@
+{
+  "config": {
+    "no_llm": false,
+    "n_queries": 26,
+    "system_names": [
+      "SystemC_ForecastRAG",
+      "SystemC_CA_ForecastRAG"
+    ],
+    "run_id": 1,
+    "git_commit": "307a2075f3cd961267003d5d75d1414041762092",
+    "n_queries_planned": 26,
+    "n_queries_valid": 26,
+    "n_gen_failed": 0,
+    "failed": []
+  },
+  "summary": {
+    "SystemC_ForecastRAG": {
+      "n_queries": 26,
+      "avg_city_coverage": 0.9743589743589743,
+      "avg_city_number_coverage": 0.9743589743589743,
+      "avg_retrieved_target_coverage": 0.9487179487179488,
+      "avg_n_forecasts_retrieved": 3.0,
+      "n_perfect_number_coverage": 25,
+      "rate_perfect_number_coverage": 0.9615384615384616,
+      "avg_response_len": 491.0769230769231
+    },
+    "SystemC_CA_ForecastRAG": {
+      "n_queries": 26,
+      "avg_city_coverage": 0.9871794871794872,
+      "avg_city_number_coverage": 0.9871794871794872,
+      "avg_retrieved_target_coverage": 1.0,
+      "avg_n_forecasts_retrieved": 3.0,
+      "n_perfect_number_coverage": 25,
+      "rate_perfect_number_coverage": 0.9615384615384616,
+      "avg_response_len": 500.11538461538464
+    }
+  },
+  "results": [
+    {
+      "id": "B_01",
+      "category": "B",
+      "query": "我想在2026年7月去广西玩, 桂林和北海哪个更合适?",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "北海市"
+      ],
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "根据现有预测数据，2026年7月我只覆盖到**桂林**的数据，北海7月暂无预测，因此两地无法做同期对比，这点先说明。\n\n**桂林2026年7月**（预测数据）：国内游客量约 **1842.2万人次**，同比增长 **+18.0%**，季节性定位为**次高峰**，主要受暑假亲子游带动。出行建议是**提前1-2周预订**，人流适中。可见7月桂林虽热但客流可控，提前订房订票即可。\n\n**北海**：7月不在我的预测覆盖范围内，无法给出客流数字。但根据季节性常识，北海7月属滨海避暑旺季，银滩、涠洲岛通常人流密集，且正值台风季，船班可能受影响，建议提前关注天气与船票。\n\n**综合建议**：\n- 若想**看山水、行程成熟、客流有数据可参考**，选桂林更稳妥，按预测提前1-2周预订。\n- 若想**玩海、上涠洲岛**，北海更合适，但需自行承担旺季与天气的不确定性，务必提早订船票和住宿。\n- 若时间充裕，也可\"桂林+北海\"联游，动车直达，兼顾山水与滨海。\n\n需要提醒：以上桂林数字来自模型预测（置信度medium），仅供参考，实际以出行前官方信息为准。",
+          "response_len": 472,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202607"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-09"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-36"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-54"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 2,
+              "北海市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "根据现有预测数据，2026年7月只覆盖了桂林，北海7月暂无预测数据，所以两地无法做同口径对比。以下就已有信息给你参考：\n\n**桂林（2026年7月）**：预测国内游客量约 **1842.2万人次**，同比增长 **+18.0%**，季节性定位为**次高峰**，主要受暑假亲子游、滨海避暑带动。出行建议是**提前1-2周预订**，人流适中。可见7月桂林已进入暑期旺季，住宿和热门景区会明显紧张。\n\n**北海**：我的预测数据未覆盖北海2026年7月，因此无法给出具体客流数字或趋势判断。仅从季节性常识看，7月是北海滨海旅游的传统旺季，银滩、涠洲岛通常人多，涠洲岛船票和岛上住宿往往需要提前抢订——这属于定性推断，不是预测数据。\n\n**建议**：\n- 若你更看重山水、溶洞、民族风情，且能接受暑期人流，**桂林更合适**，但务必提前1-2周订房订票。\n- 若你偏好海岛、沙滩、海鲜，选**北海**，但请自行关注涠洲岛船票放票时间，尽早预订。\n- 若想避开人潮、追求性价比，可考虑错峰到3月：桂林预测约1400万人次（平季，提前几天预订即可），北海仅约517.8万人次（淡季，游客少、价格实惠，适合深度游和摄影）。\n\n如需北海7月的具体预测，建议临近时再查询。",
+          "response_len": 527,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202607"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-09"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-36"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-54"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 2,
+              "北海市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_02",
+      "category": "B",
+      "query": "2026年春节期间, 广西三个城市哪里最热闹?",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "months": [
+        2
+      ],
+      "flow_pref": "high",
+      "origin": "author_constructed",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "关于2026年**春节**期间广西三市的客流情况，**该信息不在我的预测覆盖范围内**——现有预测数据仅覆盖2026年**3月**（三月三、赏花游时段），未提供春节假期的任何客流数字，因此我无法给出具体的游客量或排名。\n\n不过，基于季节性常识可以做一些定性判断：\n\n- **南宁**：作为自治区首府，春节期间的灯会、庙会、商圈活动通常最集中，交通枢纽人流也最大，一般是最\"热闹\"的城市。\n- **桂林**：冬季属传统淡季，但春节假期返乡与短途游会带来一波回暖，市区和阳朔西街人气较高，整体热闹程度通常次于南宁。\n- **北海**：春节是避寒游的小高峰，银滩、老街会明显升温，但城市体量小，绝对人流一般低于前两者。\n\n**参考3月预测做侧面印证**：南宁3月预计约1980.8万人次（次高峰）、桂林约1400.0万人次（平季）、北海约517.8万人次（淡季），三城量级排序为南宁＞桂林＞北海。春节虽与3月不同，但城市体量差异通常具有延续性。\n\n**建议**：若春节想去最热闹的地方，优先考虑南宁，并提前1-2周以上预订酒店与车票；想避开人潮、追求性价比，可考虑北海。具体春节数据请以官方假期通报为准。",
+          "response_len": 499,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-04"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-31"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "n_target_cities": 3,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "北海市": 1,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "关于2026年**春节**期间广西三城的客流情况，我需要先说明一个边界：\n\n**该信息不在我的预测覆盖范围内。** 我现有的预测数据仅覆盖**2026年3月**（桂林、北海、南宁），并未提供春节（通常为1月下旬至2月中旬）的任何客流数字。因此我无法给出春节期间的具体游客量、增长率或城市热闹程度的量化排名。\n\n不过，基于常识和现有资料，可以给你一些定性参考：\n\n- **从城市体量看**：南宁作为广西首府，常住人口和交通枢纽地位最高，春节期间通常是三城中人流最集中的城市（根据城市规模常识推断）。\n- **从旅游热度看**：桂林是传统旅游名城，春节黄金周往往迎来大量外地游客，景区周边会很热闹（根据旅游季节性常识）。\n- **北海**：冬季相对温暖，春节期间是避寒游的小高峰，但整体体量小于前两者（根据季节性常识推断）。\n\n**实用建议**：\n1. 春节是广西旅游旺季，无论去哪座城市，都建议**提前2-4周预订**机票、酒店和热门景区门票。\n2. 若想体验民俗年味，南宁的壮族文化活动较丰富；若偏好山水，桂林更合适。\n3. 具体到2026年春节的客流预测，建议临近时关注官方文旅部门发布的实时数据。\n\n如果你需要**2026年3月**（三月三、赏花季）的详细预测数据，我可以为你提供。",
+          "response_len": 543,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-04"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-31"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "n_target_cities": 3,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "北海市": 1,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_03",
+      "category": "B",
+      "query": "2026年4月想去广西赏花, 桂林、南宁哪里游客少一些?",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "南宁市"
+      ],
+      "months": [
+        4
+      ],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "根据现有预测数据，2026年4月桂林和南宁的情况如下：\n\n**桂林（4月）**：预测国内游客量约 **1989.5万人次**，同比增长+18.0%，季节性定位为**高峰期**。主要事件包括清明假期、阳朔油菜花季、踏青游。建议提前2-4周预订酒店和景区门票，避开热门时段，可选择错峰出行。\n\n**南宁**：现有预测仅覆盖**2026年3月**（约1980.8万人次，同比增长+15.0%，次高峰），**未提供4月的预测数据**，因此南宁4月的客流情况不在我的预测覆盖范围内。\n\n**综合建议**：\n- 从已有数据看，桂林4月已进入高峰期，赏花（阳朔油菜花）叠加清明假期，人流会明显集中。若追求清静，桂林建议避开清明假期、选择工作日出行。\n- 南宁4月无预测数据，无法给出具体客流数字。根据季节性常识，清明假期及周末通常也是出行高峰，建议同样错峰安排。\n- 若以\"游客相对少\"为目标，可考虑**桂林的非假期工作日**，或关注南宁3月次高峰后的平缓时段（但4月情况需以实际为准）。\n\n如需南宁4月的准确预测，建议关注后续更新的数据。",
+          "response_len": 463,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202604"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-41"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-12"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 2,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "根据现有预测数据，2026年4月桂林和南宁的情况如下：\n\n**桂林（4月）**：预测国内游客量约 **1989.5万人次**，同比增长+18.0%，季节性定位为**高峰期**。当月有清明假期、阳朔油菜花季、踏青游等叠加，出行建议为提前2-4周预订酒店和景区门票，避开热门时段、错峰出行。\n\n**南宁**：目前预测数据**仅覆盖2026年3月**（约1980.8万人次，同比+15.0%，次高峰），**未提供4月的预测数据**，因此无法给出南宁4月的具体客流数字或对比结论。\n\n**综合建议**：\n- 从已有数据看，桂林4月明确处于高峰期，赏花（阳朔油菜花）与清明假期叠加，人流压力较大。若追求\"游客少一些\"，可考虑**避开清明假期、选择4月中下旬的工作日**前往桂林，并提前2-4周预订。\n- 南宁4月虽无预测数据，但根据季节性常识，清明假期同样是出行高峰，建议避开假期、选择工作日出行，并提前1-2周预订。\n- 若想赏花又相对清静，可关注南宁近郊的**广西八桂田园**（西乡塘区，花卉展示馆、热带果园），以步行参观为主，通常比热门景区人少。\n\n需要说明：南宁4月客流不在我的预测覆盖范围内，以上仅为基于季节性的定性建议。",
+          "response_len": 511,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202604"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-41"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-12"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 2,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_04",
+      "category": "B",
+      "query": "2026年10月国庆假期, 广西哪个城市相对不那么挤?",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "months": [
+        10
+      ],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "根据预测数据，2026年10月广西三城中，**北海相对最不挤**。\n\n具体对比：\n- **桂林**：约2210.5万人次，同比+18.0%，定位**高峰期**，是三者中最拥挤的。\n- **南宁**：约1898.3万人次，同比+15.0%，定位**次高峰**。\n- **北海**：约776.6万人次，同比+22.0%，定位**次高峰**，但绝对客流仅为桂林的三分之一左右，**人流适中**。\n\n**建议**：\n1. 若追求相对清静，优先选**北海**，按预测建议提前1-2周预订即可。\n2. 桂林虽最挤，但若想去，务必**提前2-4周**订酒店和门票，并避开10月1-3日高峰时段，选择假期中后段错峰出行。\n3. 南宁客流介于两者之间，同样建议提前1-2周预订。\n\n**注意**：以上均为2026年10月**整月**预测数据，未细化到国庆假期逐日客流，具体某一天的拥挤程度不在我的预测覆盖范围内。根据季节性常识，国庆前三天通常是出行最高峰，无论去哪座城市，都建议错开10月1-3日出发。\n\n综合来看，**北海是2026年10月广西三城中相对最不挤的选择**。",
+          "response_len": 478,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202610"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202610"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202610"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-16"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-44"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-41"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "n_target_cities": 3,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "北海市": 1,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "根据预测数据，2026年10月广西三城中，**北海相对最不挤**。\n\n- **北海**：预测国内游客量约 **776.6 万人次**，同比增长 +22.0%，季节性定位为**次高峰**，人流适中，建议提前 **1-2 周**预订。\n- **南宁**：预测约 **1898.3 万人次**，同比增长 +15.0%，同为**次高峰**，建议提前 1-2 周预订。\n- **桂林**：预测约 **2210.5 万人次**，同比增长 +18.0%，定位为**高峰期**，建议提前 **2-4 周**预订酒店和门票，并避开热门时段、错峰出行。\n\n从绝对客流看，北海约为桂林的三分之一、南宁的四成，是三城中压力最小的。不过要注意：北海同比增速最高（+22.0%），说明热度上升较快，国庆期间银滩、涠洲岛等核心区域仍会明显拥挤，建议船票、海景房尽早锁定。\n\n若想进一步降低拥挤感，可考虑错峰：假期首尾两端出行，或选择北海银滩以外的冠头岭、金海湾红树林等相对分散的点位。\n\n需要说明的是，以上均为**2026年10月整月**的预测数据，未细化到国庆假期的日度客流，具体某一天的拥挤程度不在我的预测覆盖范围内。以上建议供参考，祝旅途顺利！",
+          "response_len": 510,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202610"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202610"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202610"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-16"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-44"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-41"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "n_target_cities": 3,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "北海市": 1,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_05",
+      "category": "B",
+      "query": "2026年8月暑假带孩子去广西, 桂林和北海怎么选?",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "北海市"
+      ],
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "# 2026年8月桂林 vs 北海亲子游对比\n\n根据预测数据，两地8月都处于客流高峰，但情况有所不同：\n\n**桂林（8月）**：预测国内游客量约 **1768.5万人次**，同比增长 **+18.0%**，季节性定位为**次高峰**。出行建议：提前 **1-2周** 预订，人流适中。\n\n**北海（8月）**：预测国内游客量约 **1003.1万人次**，同比增长 **+22.0%**，季节性定位为**高峰期**。出行建议：提前 **2-4周** 预订酒店和景区门票，避开热门时段，可选择错峰出行。\n\n## 选择建议\n\n**选桂林**：如果孩子喜欢山水、溶洞、竹筏漂流，且希望人流相对可控。桂林8月虽为次高峰，但建议提前1-2周预订即可。住宿可选中心广场/正阳步行街一带（近象山、两江四湖，餐饮密集），或桂林北站周边（方便次日去龙脊、兴安）。\n\n**选北海**：如果孩子更爱大海、沙滩、涠洲岛。但北海8月是**高峰期**，同比增长22%，热度更高，务必**提前2-4周**订好酒店和船票门票。交通上，福成机场距市区约24公里，机场大巴约40分钟；去涠洲岛需从国际客运港出发。市区公交可直达银滩、金海湾。若想避开银滩人流，可考虑园博园等相对小众的园林湿地景点。\n\n**综合建议**：8月两地都是暑假亲子+避暑旺季。若追求性价比和相对舒适，桂林更稳妥；若孩子执意看海，选北海但务必提早规划、错峰出行。\n\n（注：以上客流数字均引自预测数据，置信度为medium，仅供参考。）",
+          "response_len": 635,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202608"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202607"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202608"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-54"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-36"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-09"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 2,
+              "北海市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "根据预测数据，2026年8月两地都处于暑期高峰，但情况有差异：\n\n**北海**：8月预测国内游客量约1003.1万人次，同比增长+22.0%，季节性定位为**高峰期**。建议提前2-4周预订酒店和景区门票，避开热门时段，可选择错峰出行。7月数据与8月相同，说明整个暑假都是高峰。\n\n**桂林**：8月预测国内游客量约1768.5万人次，同比增长+18.0%，季节性定位为**次高峰**。建议提前1-2周预订，人流相对适中。\n\n**选择建议**：\n- 若孩子喜欢玩水、赶海，选**北海**——但需接受高峰人流，务必提前2-4周订好酒店和涠洲岛船票（国际客运港是去涠洲岛唯一始发港）。\n- 若想兼顾山水与城市便利，选**桂林**——客流压力相对小，提前1-2周预订即可。市区住宿可选中心广场一带（近象山、两江四湖，餐饮密集），或桂林北站周边（方便次日去龙脊）。\n\n**综合来看**：带娃出行若怕拥挤，桂林的\"次高峰\"体验会更从容；若追求滨海度假，北海要提早规划。两地也可串联，动车从桂林可直达北海。\n\n以上预测数据置信度均为medium，仅供参考。",
+          "response_len": 472,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202608"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202608"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202607"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-54"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-36"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-09"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "北海市": 2
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_06",
+      "category": "B",
+      "query": "2026年我想找一个广西的城市做长周末游, 哪个城市3月最合适?",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "根据预测数据，2026年3月广西三城中：\n\n**北海最合适长周末游。** 预测国内游客量约517.8万人次，同比增长+22.0%，季节性定位为**淡季**，出行建议为\"游客较少、价格实惠，适合深度游和摄影\"。长周末时间有限，北海人少价优，体验更从容。\n\n**桂林**预测约1400.0万人次，同比+18.0%，属**平季**，性价比也较高，提前几天预订即可。适合想看山水、走漓江阳朔三日线的游客。\n\n**南宁**预测约1980.8万人次，同比+15.0%，属**次高峰**，建议提前1-2周预订，人流适中。若偏好城市文博线（如广西民族博物馆、青秀山），可考虑南宁。\n\n**综合建议**：追求清静实惠选北海；想看山水选桂林；想逛城市文博选南宁。三城3月均有\"三月三\"民族节和赏花游，氛围热闹。以上数据置信度均为medium，建议出行前再核实实时客流与价格。\n\n需要我帮你细化某个城市的长周末行程吗？",
+          "response_len": 398,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-41"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-56"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "n_target_cities": 3,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "北海市": 1,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "根据预测数据，2026年3月广西三城中，**北海最适合长周末游**。\n\n**三城对比（2026年3月预测）：**\n- **北海**：约517.8万人次，同比+22.0%，定位**淡季**。游客较少、价格实惠，适合深度游和摄影，长周末体验最从容。\n- **桂林**：约1400.0万人次，同比+18.0%，定位**平季**。性价比尚可，提前几天预订即可，但人流明显多于北海。\n- **南宁**：约1980.8万人次，同比+15.0%，定位**次高峰**。建议提前1-2周预订，人流适中偏多。\n\n**建议：**\n若追求清静与实惠，首选**北海**，3月淡季属性明显，长周末不必抢票抢房。若想兼顾山水与城市便利，**桂林**平季也合适，可走\"桂林阳朔三日线\"：市区象山、两江四湖—漓江船游阳朔—遇龙河竹筏骑行。**南宁**客流最大，适合喜欢城市文博线的游客，可参考\"南宁两日城市线\"（青秀山、广西民族博物馆、民歌湖）。\n\n三城当月均有三月三民族节、赏花游等活动，属广西文旅旺季，出行前建议关注节庆具体日期以避开峰值。\n\n（注：以上客流数字均引自预测数据，置信度均为medium。）",
+          "response_len": 487,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-41"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-56"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "n_target_cities": 3,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "北海市": 1,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_07",
+      "category": "B",
+      "query": "2026年12月广西哪个城市暖和又游客少?",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "months": [
+        12
+      ],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "根据我的预测数据，目前只覆盖**桂林市**2026年12月的客流情况，没有广西其他城市的预测数据，因此无法就\"哪个城市最暖和又游客少\"给出全自治区的对比结论。\n\n就桂林而言，可参考以下信息：\n\n**客流方面**：预测2026年12月桂林国内游客量约**1179.0万人次**，同比增长**+18.0%**，季节性定位为**淡季**。当月主要事件为元旦、圣诞、年终出游。出行建议关键字为\"游客较少、价格实惠，适合深度游和摄影\"（预测置信度：medium）。可见12月桂林整体属于淡季，游客相对少、价格实惠。\n\n**气候方面**：我的资料未提供广西各城市的气温预测数据，无法给出具体温度对比。仅根据气候常识，广西冬季整体偏暖，越往南通常越暖和，沿海及南部城市冬季体感一般比桂北更舒适——但这属于常识性推断，不是预测数据。\n\n**实用建议**：\n1. 若以桂林为目的地，12月是错峰好时机，建议提前关注元旦前后的小高峰，尽早预订阳朔住宿（西街片区交通便利，遇龙河沿线安静适合度假）。\n2. 若想比较广西其他城市，建议查询各城市官方气象与文旅数据，我的预测暂未覆盖。\n\n如需桂林具体景点或交通安排，我可以继续帮你规划。",
+          "response_len": 505,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202612"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202601"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202602"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-44"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-53"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-41"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "n_target_cities": 3,
+            "city_coverage": 0.3333333333333333,
+            "mentioned_cities": [
+              "桂林市"
+            ],
+            "city_number_coverage": 0.3333333333333333,
+            "cities_with_number": [
+              "桂林市"
+            ],
+            "retrieved_target_coverage": 0.3333333333333333,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 3,
+              "北海市": 0,
+              "南宁市": 0
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "根据现有预测数据，我只能就覆盖到的城市和时段作答：\n\n**桂林（2026年12月）**：预测国内游客量约 **1179.0 万人次**，同比增长 **+18.0%**，季节性定位为**淡季**，当月主要事件为元旦、圣诞、年终出游。出行建议关键字为\"游客较少、价格实惠，适合深度游和摄影\"。从客流角度看，12月的桂林确实属于相对清静的时段，但桂林冬季湿冷，体感并不暖和。\n\n**关于\"暖和\"这一诉求**：广西冬季相对温暖的城市通常是北海、防城港等沿海地区。但我的预测数据中，**北海仅有2026年3月的预测（约517.8万人次，淡季）**，**没有2026年12月的数据**，因此12月北海的客流情况**不在我的预测覆盖范围内**，我无法给出具体数字。\n\n**综合建议**：\n- 若优先\"游客少\"，桂林12月有数据支撑，是淡季，价格实惠；\n- 若优先\"暖和\"，根据气候常识（非预测数据），北海、防城港等南部沿海城市冬季气温通常高于桂林，但12月客流需自行关注，建议提前查询并预订；\n- 桂林市内交通可依托两江机场、桂林北站/桂林站，去阳朔可乘直达班车或动车；住宿若求便利可选西街县城一带，求安静可选遇龙河沿线民宿。\n\n如需北海12月预测，建议另行确认。",
+          "response_len": 525,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202612"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-44"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-53"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-41"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "n_target_cities": 3,
+            "city_coverage": 0.6666666666666666,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "city_number_coverage": 0.6666666666666666,
+            "cities_with_number": [
+              "桂林市",
+              "北海市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "北海市": 1,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_08",
+      "category": "B",
+      "query": "2026年5月五一假期, 桂林和北海哪个性价比高?",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "北海市"
+      ],
+      "months": [
+        5
+      ],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "根据预测数据，2026年5月两地情况如下：\n\n**北海**：预计国内游客约711.9万人次，同比增长22.0%，季节性定位为\"次高峰\"，建议提前1-2周预订，人流适中。\n\n**桂林**：预计国内游客约2063.2万人次，同比增长18.0%，季节性定位为\"高峰期\"，建议提前2-4周预订酒店和景区门票，避开热门时段、错峰出行。\n\n**性价比判断**：从预测数据看，北海5月定位为\"次高峰\"、人流适中，预订窗口只需提前1-2周；桂林为\"高峰期\"，游客量约为北海的2.9倍，且需提前2-4周抢订。因此**五一假期北海的性价比相对更高**——人流压力较小、预订更从容。\n\n**实用建议**：\n- 若选北海，可住银滩片区（下楼即沙滩）或侨港（海鲜小吃集中、近渔港），提前1-2周订房即可；涠洲岛需从国际客运港出发，船票建议同步预订。\n- 若坚持去桂林，务必提前2-4周锁定酒店与景区门票，并尽量避开5月1-3日最挤时段。\n- 两地5月均有五一假期与研学游高峰叠加，无论去哪都建议尽早确定行程。\n\n需要提醒的是，以上均为模型预测值（置信度medium），实际客流可能受天气、政策等因素影响，请以出行前官方信息为准。",
+          "response_len": 501,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202605"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202605"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202604"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-36"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-44"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-19"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "北海市": 2
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "**2026年五一假期，桂林和北海的性价比对比**\n\n根据预测数据，两城在2026年5月均处于客流高位：\n\n- **桂林**：预计国内游客量约 **2063.2万人次**，同比增长 **+18.0%**，季节性定位为**高峰期**，主要受五一假期和研学游高峰叠加影响。建议**提前2-4周**预订酒店和景区门票，并尽量避开热门时段、选择错峰出行。\n- **北海**：预计国内游客量约 **711.9万人次**，同比增长 **+22.0%**，季节性定位为**次高峰**。建议**提前1-2周**预订，人流相对适中。\n\n**性价比判断**：从绝对客流看，北海接待量仅为桂林的三分之一左右，拥挤度更低；从预订窗口看，北海提前1-2周即可，桂林需提前2-4周，说明桂林房源和门票更紧张、价格上浮压力更大。因此**五一期间北海的性价比相对更高**。\n\n**实用建议**：\n- 若选北海，住宿可考虑**老城/北部湾广场一带**（交通便利、餐饮丰富）或**侨港一带**（海鲜小吃集中）；银滩海景房虽好但餐饮依赖景区，价格偏高。\n- 若坚持去桂林，务必尽早锁定酒店与门票，避开五一前两天的出行峰值。\n\n如需更细的日度客流或价格数据，该信息不在我的预测覆盖范围内。",
+          "response_len": 524,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202605"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202605"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202604"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-36"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-44"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-19"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "北海市": 2
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_09",
+      "category": "B",
+      "query": "想2026年6月去广西毕业旅行, 三个城市怎么排序最优?",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "months": [
+        6
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "关于2026年6月广西三城的客流预测，**该信息不在我的预测覆盖范围内**——现有数据仅覆盖2026年3月的南宁、桂林、北海，未提供6月的预测。以下建议基于季节性常识，供你参考。\n\n**排序建议：桂林 → 南宁 → 北海**\n\n**理由（依据季节性常识）：**\n- **桂林**：6月进入雨季，漓江水量充沛、山水最绿，但也是暑期前奏，建议提前订房。毕业旅行经典首选，适合放在体力最好的开头。\n- **南宁**：作为交通枢纽，动车通达全区，适合作为中转站。6月天气闷热，市区文博线（广西民族博物馆、青秀山）可安排半天到一天，节奏放缓。\n- **北海**：6月尚未到暑期高峰，银滩、侨港小镇游客相对少、海鲜实惠，适合作为收尾放松。侨港风情街的卷粉、糖水、炭烤鱼值得一试，从银滩骑行可达。\n\n**行程提示：**\n- 三城间动车便捷，桂林—南宁约2.5小时，南宁—北海约1.5小时。\n- 6月广西多雨且炎热，备好雨具、防晒，户外景点尽量安排在上午。\n- 毕业季出行人数上升，**根据季节性常识**建议提前1—2周预订车票和住宿，尤其桂林阳朔段。\n\n如需6月具体客流数据，建议临近出行时再查询最新预测。祝毕业旅行顺利！",
+          "response_len": 504,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-41"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-04"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "n_target_cities": 3,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "北海市": 1,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "关于2026年6月广西毕业旅行的城市排序，我需要先说明一个边界：**我的客流预测数据仅覆盖2026年3月的桂林、北海、南宁三市，未包含6月的数据**，因此无法给出6月的具体客流数字或增长趋势。以下建议基于季节性常识和现有景点资料，供你参考。\n\n**排序建议：桂林 → 南宁 → 北海**\n\n**理由（根据季节性常识）：**\n- **桂林**：6月进入雨季，漓江水量充沛、山水最绿，但也是暑期前的相对平季，适合先玩，避开7-8月暑期高峰。\n- **南宁**：作为交通枢纽，动车衔接桂林、北海都方便。6月天气炎热，市区文博线（广西民族博物馆、科技馆）和青秀山可安排1-2天，作为中转过渡。\n- **北海**：6月尚未到真正的滨海旺季（通常7-8月最旺），银滩、侨港小镇游客相对可控，海鲜实惠，适合作为毕业旅行的收尾放松。\n\n**实用提示：**\n- 6月广西普遍高温多雨，桂林山区注意防雨防滑，北海注意防晒。\n- 若时间有限，可压缩南宁为1天中转，把重点放在桂林山水和北海海滨。\n- 具体6月的预订时机和客流情况，建议临近时再查询，我的预测数据无法覆盖该时段。\n\n如需3月出行的对比参考，我可以提供当时的预测数据。",
+          "response_len": 504,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-41"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-04"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "n_target_cities": 3,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "北海市": 1,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_10",
+      "category": "B",
+      "query": "2026年8月想去广西，桂林和南宁去哪个最推荐？",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "南宁市"
+      ],
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "根据现有预测数据，2026年8月桂林和南宁都是\"次高峰\"，但情况略有不同：\n\n**桂林**：预计国内游客量约 **1768.5 万人次**，同比增长 **+18.0%**，主要受暑假亲子游、滨海避暑高峰带动，建议**提前1-2周预订**，人流适中。\n\n**南宁**：预计国内游客量约 **1898.3 万人次**，同比增长 **+15.0%**，同样处于暑假亲子游、滨海避暑高峰，建议**提前1-2周预订**，人流适中。\n\n**综合建议**：\n- 若偏好**山水自然**，桂林更合适，8月虽热但漓江、溶洞等避暑体验好，只是同比增幅更高（+18.0%），热门时段人流可能更集中。\n- 若偏好**城市休闲+近郊森林**，南宁更从容。可参考南宁三日线：第一天文博线（广西民族博物馆、科技馆、民歌湖），第二天山水线（青秀山、良凤江），第三天近郊线（园博园、万达茂）；也可去广西八桂田园体验现代农业，或到广西高峰森林公园徒步、走玻璃桥。\n\n**结论**：想看经典山水选桂林，想轻松休闲、避开最挤的景区选南宁。两地8月都建议提前1-2周预订。以上客流数字均来自预测数据，仅供参考。",
+          "response_len": 484,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202608"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202608"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-12"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-35"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "南宁市": 2
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "根据现有预测数据，2026年8月桂林和南宁都处于暑期次高峰，两地客流都较大：\n\n- **桂林**：预计国内游客约1768.5万人次，同比增长+18.0%，主要受暑假亲子游、滨海避暑高峰带动。\n- **南宁**：预计国内游客约1898.3万人次，同比增长+15.0%，同样受暑假亲子游、滨海避暑高峰带动。\n\n**两地建议均提前1-2周预订，人流适中。**\n\n**推荐建议：**\n- 若你偏好**山水自然风光**，桂林更合适——8月虽热，但漓江、阳朔等山水体验是广西招牌。\n- 若你偏好**城市休闲+近郊森林避暑**，南宁更合适。可参考南宁三日线：第一天文博线（广西民族博物馆、广西科技馆、民歌湖），第二天山水线（青秀山、良凤江森林旅游区），第三天近郊线（园博园、万达茂等）。此外广西高峰森林公园森林覆盖率高，适合徒步康养；广西八桂田园适合亲子研学采摘。\n\n**综合来看**：8月两地客流相近，桂林同比增长更快（+18.0%），热度上升明显；南宁客流基数略大但增幅较缓。若想避开最拥挤的山水热点，南宁及近郊森林公园是不错的避暑替代方案。\n\n需要提醒的是，以上仅为2026年8月的月度预测，未覆盖具体日度客流，实际出行请以临近日期的实时信息为准。",
+          "response_len": 520,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202608"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202608"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-12"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-35"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "南宁市": 2
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_11",
+      "category": "B",
+      "query": "2026年7月想去广西，更推荐去北海还是桂林？",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "北海市"
+      ],
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "根据现有预测数据，2026年7月只覆盖了桂林，没有北海的7月预测，所以两地无法做同月份的客流对比。以下是我能给出的建议：\n\n**桂林（有7月预测数据）**：预计国内游客量约1842.2万人次，同比增长18.0%，属\"次高峰\"，主要受暑假亲子游带动。建议提前1-2周预订，人流适中。住宿方面，若以市区景点为主，可选中心广场、正阳步行街一带，餐饮密集、交通方便；若次日要去龙脊或兴安，桂林北站周边换乘更顺。\n\n**北海（7月无预测数据）**：该信息不在我的预测覆盖范围内。根据季节性常识，7月正值暑假，北海作为滨海城市通常进入避暑旺季，银滩、涠洲岛人流和房价可能偏高，建议提前预订船票与住宿。北海交通主要靠福成机场、北海站和国际客运港，去涠洲岛须从国际客运港出发。\n\n**综合建议**：如果偏好山水、市区游与成熟配套，7月选桂林更稳妥，且有人流预测可参考；如果更想玩海、上涠洲岛，可选北海，但需自行关注旺季预订压力。若时间充裕，也可两地联游——桂林动车可直达北海。",
+          "response_len": 430,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202607"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202608"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-54"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-36"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-09"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 2,
+              "北海市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "根据现有预测数据，2026年7月只覆盖了**桂林**：预计国内游客量约 **1842.2 万人次，同比增长 +18.0%**，属**次高峰**（暑假亲子游、滨海避暑），建议**提前1-2周预订**，人流适中。**北海7月没有对应的客流预测数据**，该信息不在我的预测覆盖范围内，因此无法给出两地的量化对比。\n\n基于常识的定性建议（非预测数据）：\n\n- **想玩山水、看漓江与喀斯特**：选桂林。7月虽是次高峰，但按预测仍属\"人流适中\"，提前1-2周订房即可。市区住宿可按需选：中心广场/正阳步行街一带适合不自驾、以市区景点为主；桂林北站周边适合次日一早去龙脊或兴安；七星公园与漓江东岸较安静、去磨盘山码头顺路。\n- **想赶海、上涠洲岛**：选北海。根据季节性常识，7月是滨海避暑旺季，银滩、涠洲岛通常人多、船票与住宿紧张，建议尽早预订；涠洲岛须从国际客运港出发，机场距市区约24公里、大巴约40分钟。\n\n综合看：若重视\"有数据支撑、人流可控\"，7月更推荐**桂林**；若目标是海岛度假，北海可行，但需自行承担旺季不确定性。",
+          "response_len": 462,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202607"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202608"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-54"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-36"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-09"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 2,
+              "北海市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_12",
+      "category": "B",
+      "query": "2026年国庆想去广西，北海市、桂林市哪个更值得去？",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "北海市"
+      ],
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "关于2026年国庆期间北海、桂林的客流预测，**该信息不在我的预测覆盖范围内**——现有数据仅覆盖北海2026年3月、桂林2026年3月和6月，没有国庆（10月）的数据。因此我无法给出国庆期间的具体客流数字或对比。\n\n不过基于常识和已有资料，可以给你一些定性参考：\n\n**季节与体验（根据季节性常识）**\n- 国庆是广西的秋季，两地气候都较舒适。桂林以山水（漓江、阳朔）为主，秋季少雨、江水清澈，是传统旺季；北海以滨海（银滩、涠洲岛）为主，10月海水仍可下水，但需注意台风尾季影响。\n- 国庆是全国性长假，两地大概率都是客流高峰，建议**尽早预订**机票、酒店和涠洲岛船票（船票尤其紧张）。\n\n**交通参考（来自景点资料）**\n- 北海：福成机场距市区约24公里，动车可达南宁、桂林、广州；去涠洲岛须从国际客运港出发。\n- 桂林：两江机场距市区约30公里，高铁往南宁约2.5小时、广州约3小时；去阳朔可乘班车或动车。\n\n**选择建议**\n- 想看山水、摄影、多景点串联 → 桂林（可延伸阳朔）。\n- 想休闲度假、海岛海滨 → 北海（涠洲岛是亮点）。\n\n若你能接受，我可以帮你查其他已覆盖时段（如3月、6月）的错峰性价比信息。国庆具体预测建议临近时再关注官方发布。",
+          "response_len": 531,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202606"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-36"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-09"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-53"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 2,
+              "北海市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "关于2026年国庆期间北海和桂林的客流预测，**该信息不在我的预测覆盖范围内**——现有数据仅覆盖2026年3月和6月，没有10月（国庆）的数据，因此我无法给出国庆期间的具体客流数字或对比。\n\n不过，基于常识和现有资料，可以给你一些参考：\n\n**季节性常识提示**：国庆是广西全年最旺的黄金周之一，桂林、北海都会迎来客流高峰，建议尽早预订机票、酒店和涠洲岛船票（旺季船票尤其紧张）。\n\n**两地特点对比**：\n- **桂林**：以山水风光为主，漓江、阳朔、龙脊梯田等，适合喜欢自然景观、摄影、慢游的游客。城市交通便利，两江机场、桂林北站/桂林站通达性好，去阳朔可乘动车或班车。\n- **北海**：以滨海度假为主，银滩、涠洲岛、老街、侨港，适合想玩海、吃海鲜的游客。对外靠福成机场、北海站和国际客运港，涠洲岛需从国际客运港乘船前往。\n\n**参考数据（非国庆）**：现有预测显示，2026年3月北海为淡季、游客较少、价格实惠；6月桂林为平季、性价比较高。这说明两地淡平季体验都不错，但国庆情况需另行判断。\n\n**建议**：想看山水选桂林，想玩海选北海；若时间充裕，两地可串联（桂林动车可直达北海）。国庆务必提前预订，具体客流请关注临近假期的官方预测。",
+          "response_len": 523,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202606"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-36"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-09"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-53"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 2,
+              "北海市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_13",
+      "category": "B",
+      "query": "2026年八月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "根据现有预测数据，2026年8月只有**桂林**有覆盖：预测国内游客量约1768.5万人次，同比增长+18.0%，属次高峰，主要事件为暑假亲子游、滨海避暑高峰，建议提前1-2周预订，人流适中（置信度medium）。**南宁、北海8月的客流预测不在我的覆盖范围内**，无法给出具体数字。\n\n基于常识的推荐（非预测数据）：\n\n**首选桂林 + 北海**。理由：8月广西普遍炎热，桂林有漓江、溶洞等山水避暑资源，北海有银滩滨海玩水，一山一海体验互补，且桂林8月预测为\"次高峰\"而非最高峰，人流相对可控。南宁以城市文博、公园为主，夏季户外体感偏热，可留待春秋（如三月三、赏花季）再访。\n\n行程建议：\n- **桂林**：漓江、阳朔、遇龙河，亲子避暑皆宜，按预测提前1-2周订酒店门票。\n- **北海**：银滩、涠洲岛、园博园（南珠大道与银滩大道交汇处，园路成环，可步行或乘观光车）。\n\n若你更偏好城市人文，也可把北海换成南宁，走\"两日城市线\"（青秀山—广西民族博物馆—民歌湖—三街两巷）。但综合8月气候与体验，仍推荐桂林+北海。具体客流请以出行前官方发布为准。",
+          "response_len": 475,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202608"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202604"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-41"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-09"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "n_target_cities": 3,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 0.6666666666666666,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 2,
+              "北海市": 0,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "根据现有预测数据，2026年8月只有**桂林**有覆盖数据：预计国内游客量约1768.5万人次，同比增长+18.0%，属**次高峰**（暑假亲子游、滨海避暑高峰），建议提前1-2周预订，人流适中。**南宁和北海的8月数据不在我的预测覆盖范围内**，无法给出具体客流数字。\n\n基于常识（非预测数据）给点参考：\n\n- **桂林**：8月是暑期旺季，山水景观（漓江、阳朔）此时水量充沛，观感好，但需提前订票订房。\n- **北海**：8月是滨海避暑旺季，银滩、涠洲岛适合玩水，但暑期也是台风高发期，出行前需关注天气；涠洲岛船票旺季紧张，务必提前抢订。\n- **南宁**：8月天气炎热，市区以文博、夜游为主，可作为中转，但避暑体验不如前两者。\n\n**推荐组合**：若想\"山水+海滨\"兼顾，选**桂林+北海**，一动一静、体验互补；若时间紧、只想深度玩一处，桂林8月景观最应季。南宁更适合作为交通枢纽顺带停留。\n\n由于南宁、北海8月无预测数据支撑，以上仅为季节性常识推断，具体请以实时天气和票务信息为准。",
+          "response_len": 446,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202608"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-41"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-09"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "n_target_cities": 3,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "北海市": 1,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_14",
+      "category": "B",
+      "query": "2026年五一想去广西玩，推荐南宁还是桂林？",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "南宁市"
+      ],
+      "months": [
+        5
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "根据预测数据，2026年5月两地情况如下：\n\n**桂林**：预计接待国内游客约2063.2万人次，同比增长+18.0%，属**高峰期**。主要受五一假期和研学游高峰影响。建议**提前2-4周预订**酒店和景区门票，避开热门时段，可选择错峰出行。\n\n**南宁**：预计接待国内游客约1568.2万人次，同比增长+15.0%，属**平季**。同样有五一假期和研学游，但整体建议是**性价比较高，提前几天预订即可**。\n\n**推荐建议**：\n\n- 若你**怕挤、想省钱**：优先选**南宁**。客流相对少、预订压力小，性价比更高。可安排广西规划馆、高峰森林公园等，市区轨道交通+公交覆盖方便，周边还可去吴圩机场或南宁东站中转。\n- 若你**追求经典山水、不介意人多**：选**桂林**。但务必提前2-4周订票订房，并尽量错峰（如避开5月1-3日高峰）。\n\n补充：南宁3月为次高峰（三月三、赏花游），若行程灵活，也可考虑避开五一、改期出行，体验会更从容。\n\n以上客流数字均来自预测模型，置信度为medium，仅供参考。",
+          "response_len": 455,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202605"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202605"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-16"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-48"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-35"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "南宁市": 2
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "根据预测数据，2026年五一假期广西两地情况如下：\n\n**桂林（5月）**：预测国内游客量约 **2063.2 万人次**，同比增长 **+18.0%**，季节性定位为**高峰期**，主要受五一假期和研学游高峰叠加影响。建议**提前2-4周预订**酒店和景区门票，并尽量避开热门时段、选择错峰出行。\n\n**南宁（5月）**：预测国内游客量约 **1568.2 万人次**，同比增长 **+15.0%**，季节性定位为**平季**，虽然也有五一假期和研学游，但整体性价比较高，**提前几天预订即可**。\n\n**建议**：\n- 若你**怕挤、想省心省钱**，优先选**南宁**。客流相对少、预订压力小，且市区轨道交通+密集公交覆盖主要景点，交通便利。可考虑广西规划馆（五象新区）、高峰森林公园（近郊、适合徒步露营）等。\n- 若你**执着于桂林山水**且能接受高峰人流，那就选**桂林**，但务必提前2-4周锁定酒店和门票，并错峰安排行程。\n\n简言之：**五一求舒适选南宁，求山水选桂林但需早订**。",
+          "response_len": 447,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202605"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202606"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202605"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-16"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-48"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-35"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 2,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_15",
+      "category": "B",
+      "query": "2026年4月想去广西，南宁和桂林哪个更值得去？",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "南宁市"
+      ],
+      "months": [
+        4
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "根据现有预测数据，2026年4月南宁有明确客流预测，桂林暂无4月数据，因此我只能就南宁给出量化参考，桂林部分仅作定性分析。\n\n**南宁（2026年4月）**：预测国内游客量约1733.2万人次，同比增长+15.0%，季节性定位为\"次高峰\"，主要事件为清明假期、踏青游。出行建议为提前1-2周预订，人流适中。相比3月的1980.8万人次，4月客流略有回落，体验会稍宽松一些。\n\n**桂林**：该信息不在我的预测覆盖范围内——现有数据只覆盖桂林2026年3月（约1400.0万人次，同比+18.0%，平季，性价比高，提前几天预订即可），没有4月预测。根据季节性常识，4月桂林进入春季，漓江、阳朔一带通常仍是热门时段，建议提前预订，但具体客流数字我无法给出。\n\n**怎么选**：\n- 想看城市文化+近郊森林，选南宁。三日线可走民族博物馆、青秀山、良凤江，或加武鸣伊岭岩溶洞；高峰森林公园适合徒步康养。交通上吴圩机场、南宁东站都很方便，高铁到桂林约2.5小时。\n- 想看山水甲天下，选桂林，但请以实际预订情况为准。\n\n若时间充裕，两地可串联：南宁进、桂林出，高铁衔接顺畅。综合看，4月南宁数据明确、人流适中，是稳妥之选。",
+          "response_len": 506,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202604"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-48"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-35"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "南宁市": 2
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "根据现有预测数据，2026年4月桂林处于**高峰期**，预测国内游客量约**1989.5万人次**，同比增长**18.0%**，主要受清明假期、阳朔油菜花季和踏青游带动。而南宁目前**没有4月的预测数据**，该信息不在我的预测覆盖范围内。\n\n**两地特点对比：**\n\n- **桂林**：4月山水+油菜花正当季，但客流高峰，建议**提前2-4周预订**酒店和景区门票，避开热门时段、错峰出行。\n- **南宁**：3月为次高峰（约1980.8万人次，同比+15%），4月数据缺失。根据季节性常识，清明后南宁通常人流回落，节奏更松弛。市区有青秀山、广西民族博物馆、民歌湖等，近郊可去高峰森林公园徒步、伊岭岩看溶洞，三日线安排从容。\n\n**建议：**\n- 想看**经典山水、油菜花**，选桂林，但务必提前订票、错峰；\n- 想**休闲慢游、避开人潮**，选南宁更舒适，交通也便利（高铁到桂林约2.5小时）。\n\n若时间充裕，也可桂林为主、南宁顺访。4月南宁具体客流我无法预测，建议临近时再关注实时信息。",
+          "response_len": 445,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202604"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-48"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-35"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 2,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_16",
+      "category": "B",
+      "query": "2026年11月想去广西，桂林和南宁去哪个最推荐？",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "南宁市"
+      ],
+      "months": [
+        11
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_10",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "根据预测数据，2026年11月桂林和南宁各有特点，帮你对比一下：\n\n**桂林（11月）**：预测国内游客量约1400万人次，同比增长18%，属**平季**。主要事件为错峰出游、康养游，性价比相对较高，**提前几天预订即可**。适合想安静赏山水、预算有限的游客。\n\n**南宁（11月）**：预测国内游客量约2228.4万人次，同比增长15%，属**高峰期**。建议**提前2-4周预订酒店和景区门票**，避开热门时段、错峰出行。人流明显多于桂林。\n\n**推荐建议**：\n- 若你**偏好清静、看重性价比**，选**桂林**更合适，11月平季体验舒适。\n- 若你**想去首府、兼顾城市与近郊游**，南宁可玩性也强——市区有青秀山、广西民族博物馆、民歌湖，近郊可去伊岭岩溶洞，交通靠吴圩机场、南宁东站及轨道交通，较便利。但需接受高峰期人流，务必提前2-4周订票订房。\n\n综合来看，**11月更推荐桂林**，平季人少价优；若行程偏城市休闲且不介意人多，南宁同样值得一去。以上均基于模型预测数据（置信度medium），实际请以出行前官方信息为准。",
+          "response_len": 468,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202611"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202611"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-48"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-41"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "南宁市": 2
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "根据预测数据，2026年11月桂林和南宁各有特点，帮你对比一下：\n\n**桂林（11月）**：预测国内游客量约1400万人次，同比增长18%，属平季。当月主打错峰出游、康养游，性价比相对较高，提前几天预订即可。适合想安静赏山水、预算有限的游客。\n\n**南宁（11月）**：预测国内游客量约2228.4万人次，同比增长15%，属高峰期。建议提前2-4周预订酒店和景区门票，避开热门时段，可选择错峰出行。南宁城市配套成熟，轨道交通+密集公交覆盖主要景区，三日线可走文博、山水、近郊，还能加武鸣伊岭岩溶洞，玩法更丰富。\n\n**推荐建议**：\n- 若追求**性价比和清静**，选桂林，平季人少、预订压力小。\n- 若喜欢**城市+多元玩法**（博物馆、森林、溶洞、美食街区），且能接受提前规划，选南宁。\n- 两者11月都适合康养错峰游，南宁客流更大、更热闹，桂林更松弛。\n\n综合来看，**首次去广西、想省心省钱选桂林；想深度体验城市与周边、不介意人多选南宁**。以上数据均来自预测模型，置信度中等，实际出行前建议再关注实时客流。",
+          "response_len": 458,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202611"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202611"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-48"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-41"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "南宁市": 2
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_17",
+      "category": "B",
+      "query": "2026年10月想去广西玩，推荐南宁还是桂林？",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "南宁市"
+      ],
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_14",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "关于2026年10月广西的客流预测，**该信息不在我的预测覆盖范围内**——现有数据只覆盖了2026年3月的南宁、桂林，以及2026年11月的桂林，没有10月的预测。\n\n不过基于常识和现有资料，可以给你一些参考：\n\n**从季节性看**（依据：季节性常识），10月包含国庆黄金周，广西整体处于秋高气爽的舒适期，通常是旅游旺季，桂林的漓江、龙脊梯田秋色正佳，南宁则气候温和。国庆期间两地人流都会明显上升，建议提前预订。\n\n**从可比数据参考**：现有预测显示，桂林在平季（如11月）游客量约1400万人次、性价比高、提前几天预订即可；而南宁在次高峰（如3月三月三）约1980.8万人次、需提前1-2周预订。这提示南宁节庆期间热度通常高于桂林平季，但10月情况需以实际为准。\n\n**选择建议**：\n- 想看山水、秋色、摄影 → **桂林**更合适；\n- 想城市休闲、近郊森林徒步 → **南宁**更合适，可参考高峰森林公园、青秀山、三日线等。\n\n由于10月无预测数据，具体客流和预订节奏请以临近时的官方信息为准。",
+          "response_len": 453,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202611"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-35"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-12"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 2,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "关于2026年10月的广西旅游，我需要先说明一个边界：**我的客流预测数据未覆盖2026年10月**，目前只有桂林2026年3月、11月，以及南宁2026年3月的预测，因此无法给出10月的具体客流数字或趋势判断。\n\n不过，基于常识和现有资料，可以给你一些参考：\n\n**从季节性看**（依据季节性常识）：10月含国庆黄金周，通常是广西全年客流高峰之一，桂林、南宁都会明显升温，建议尽早预订、错峰出行（如避开10月1—3日）。10月广西天气转凉、雨水减少，两地都较舒适。\n\n**桂林 vs 南宁怎么选：**\n- **桂林**：以山水风光为核心，漓江、阳朔、龙脊梯田等，10月秋高气爽，是观景黄金期，适合首次来广西、偏爱自然山水的游客。参考其11月平季预测（约1400万人次、同比+18%），可见秋季整体需求旺盛。\n- **南宁**：城市休闲+近郊森林游为主。可参考景点资料：广西高峰森林公园（森林康养、玻璃桥、露营）、南宁三日线（文博+青秀山+良凤江+园博园）、广西八桂田园（现代农业研学）。适合喜欢慢节奏、亲子研学、城市周边游的游客。\n\n**建议**：想看山水选桂林，想休闲研学选南宁；若时间充裕，可两地串联（南宁进出、动车至桂林约2小时）。10月属旺季，无论去哪都请提前预订。",
+          "response_len": 538,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202611"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-35"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-12"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 2,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_18",
+      "category": "B",
+      "query": "2026年2月想去广西，南宁和桂林哪个更值得去？",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "南宁市"
+      ],
+      "months": [
+        2
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_15",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "根据预测数据，2026年2月南宁和桂林都处于淡季，但情况有所不同：\n\n**南宁（2026年2月）**：预测国内游客量约1320.5万人次，同比增长+15.0%，季节性定位为淡季。主要事件为春节假期、情人节。建议关键字：游客较少、价格实惠，适合深度游和摄影。\n\n**桂林（2026年2月）**：预测国内游客量约1105.2万人次，同比增长+18.0%，同样为淡季，主要事件相同。建议关键字也是游客较少、价格实惠，适合深度游和摄影。\n\n**对比建议**：\n- 若偏好**城市人文+民族风情**，选南宁。可走两日城市线（青秀山、广西民族博物馆、民歌湖、三街两巷），交通便利，高铁往桂林约2.5小时。\n- 若偏好**山水自然风光**，选桂林。2月淡季游客少、价格实惠，适合摄影和深度游。\n- 两地2月均为淡季，游客较少、性价比高，建议提前预订以锁定优惠。\n\n**注意**：以上预测仅覆盖2026年2月，置信度为medium。若您计划其他月份出行，该信息不在我的预测覆盖范围内，可参考季节性常识（如暑假为旺季）提前规划。\n\n综合来看，2月两地都值得去，关键看您更偏爱城市人文还是山水风光。",
+          "response_len": 489,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202602"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202602"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-41"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-48"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "南宁市": 2
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "根据预测数据，2026年2月南宁和桂林都处于**淡季**，游客较少、价格实惠，适合深度游和摄影。具体来看：\n\n- **桂林**：预计国内游客量约 **1105.2 万人次**，同比增长 +18.0%。\n- **南宁**：预计国内游客量约 **1320.5 万人次**，同比增长 +15.0%。\n\n两地当月均有春节假期、情人节，氛围热闹但整体不算拥挤。**怎么选？**\n\n- 想看**山水风光、摄影出片**，选桂林（漓江、阳朔一线是经典）。\n- 想玩**城市休闲、文博美食**，选南宁更合适。南宁两日线可走青秀山—广西民族博物馆—民歌湖—三街两巷；三日线还能加良凤江、园博园或武鸣伊岭岩。交通上，南宁东站高铁到桂林约两个半小时，两地串联也方便。\n\n**时效建议**：2月是淡季，价格实惠，无需抢订，但春节假期前后局部时段仍会升温，建议错峰出行、提前关注票务。若行程灵活，也可考虑把南宁放在3月——预测显示3月为次高峰（约1980.8万人次），有三月三民族节和赏花游，但需提前1-2周预订。\n\n以上客流数字均来自预测数据，供参考。",
+          "response_len": 463,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202602"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202602"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-41"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-48"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "南宁市": 2
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_19",
+      "category": "B",
+      "query": "2026年6月想去广西，更推荐去南宁还是桂林？",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "南宁市"
+      ],
+      "months": [
+        6
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_11",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "根据现有预测数据，2026年6月只覆盖了**桂林**，没有南宁6月的预测数据，所以南宁6月的客流情况不在我的预测覆盖范围内，无法做数据对比。\n\n**就桂林而言**：预测2026年6月国内游客量约 **1547.4万人次**，同比增长 **+18.0%**，季节性定位为**平季**，当月有端午假期和毕业游起步。出行建议是**性价比较高，提前几天预订即可**。\n\n**南宁方面**：预测数据只覆盖到2026年3月（约1980.8万人次，次高峰，因三月三民族节、赏花游）。6月南宁的客流预测不在覆盖范围内，只能根据季节性常识判断——6月广西普遍进入雨季和高温期，南宁作为省会城市，暑期前的6月通常不算最旺，但具体客流数字我无法给出。\n\n**综合建议**：\n- 若看重**性价比和相对可控的人流**，6月桂林有明确预测支撑（平季、提前几天订即可），且山水景观在初夏雨季后更显青翠，是合适选择。\n- 若偏好**城市人文+近郊森林徒步**（如广西高峰森林公园、青秀山、三日文博线），南宁也值得考虑，但请以实际天气和临时客流为准，建议出行前关注降雨预报。\n\n由于南宁6月无预测数据，我无法给出两地的量化对比，以上仅为基于桂林预测和季节性常识的建议。",
+          "response_len": 518,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202606"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202607"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-35"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-48"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 2,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "根据现有预测数据，2026年6月只覆盖了桂林，没有南宁的6月预测，所以两地无法做同月份的客流对比。以下供参考：\n\n**桂林（2026年6月）**：预测国内游客量约1547.4万人次，同比增长18.0%，季节性定位为\"平季\"，当月有端午假期和毕业游起步。出行建议是性价比较高，提前几天预订即可。预测置信度medium。\n\n**南宁**：我的预测数据中没有2026年6月的南宁客流预测，该信息不在我的预测覆盖范围内。仅从季节性常识看，6月南宁天气炎热多雨，且非其民族节庆旺季（三月三在3月），通常不算客流高峰，但具体客流数字我无法给出。\n\n**综合建议**：\n- 若看重\"预测数据支持+性价比\"，6月桂林处于平季，1547.4万人次的量级相对7月次高峰（1842.2万）更宽松，适合错峰出行，提前几天订票订房即可。\n- 若偏好城市休闲、博物馆与近郊森林徒步，南宁的广西民族博物馆、青秀山、高峰森林公园等也值得一游，交通上南宁东站高铁到桂林约两个半小时，两地可串联。\n- 6月广西普遍高温多雨，无论去哪都建议备好雨具、避开正午户外。\n\n如需南宁6月的具体客流预测，目前不在我的覆盖范围内，建议临近时再查询。",
+          "response_len": 500,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202606"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202607"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-35"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-48"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 2,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_20",
+      "category": "B",
+      "query": "2026年12月想去广西，南宁市、桂林市哪个更值得去？",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "南宁市"
+      ],
+      "months": [
+        12
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_12",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "关于2026年12月南宁与桂林的客流预测，**该信息不在我的预测覆盖范围内**——现有数据只覆盖2026年3月、11月的南宁和11月的桂林，没有12月的预测。因此我不能给出12月的具体客流数字或增长趋势。\n\n不过，基于常识和已有资料，可以给你一些定性参考：\n\n**气候与景观（根据季节性常识）**\n- 12月广西整体进入干季，气温偏低但少雨。桂林以山水风光为主，冬季漓江水位偏低、雾气较多，山水意境仍在，但户外体感较冷；南宁纬度更南，气温通常比桂林高几度，更适合避寒式城市漫游。\n- 若你偏好山水摄影、漓江竹筏，桂林更对味；若想温暖舒适、逛城市与近郊，南宁更合适。\n\n**参考已有预测的规律**\n- 南宁11月被列为\"高峰期\"，建议提前2-4周预订；桂林11月为\"平季\"，性价比较高。12月通常紧接其后，桂林大概率仍比南宁更从容，但具体需以实际为准。\n\n**行程建议（据景点资料）**\n- 南宁可走三日线：文博线（民族博物馆、科技馆、民歌湖）、山水线（青秀山、良凤江）、近郊线（园博园、伊岭岩），交通靠轨道交通加公交较便利。\n- 若时间充裕，也可南宁+桂林联游，高铁约两个半小时。\n\n**结论**：想看山水选桂林，想避寒休闲选南宁。12月具体客流请以临近时的官方发布为准，建议提前关注并预订。",
+          "response_len": 546,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202611"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202611"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-48"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-12"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "南宁市": 2
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "根据现有预测数据，我无法直接对比2026年12月南宁与桂林的客流情况——**该信息不在我的预测覆盖范围内**（现有数据仅覆盖桂林2026年11月、南宁2026年3月和11月）。\n\n不过基于常识可以给你一些定性参考：\n\n**南宁（12月）**：根据季节性常识，12月属广西平季，气候温和（约12-20℃），适合城市漫游。可走\"三日线\"：文博线（广西民族博物馆、民歌湖）、山水线（青秀山、良凤江）、近郊线（园博园、伊岭岩）。交通便利，吴圩机场、南宁东站通达性好，适合休闲度假、亲子研学（如八桂田园的农业体验）。\n\n**桂林（12月）**：根据季节性常识，12月是传统淡季，漓江山水进入枯水期，但游客少、性价比高，适合喜欢清静和摄影的游客。需注意气温较低（约8-15℃），早晚偏凉。\n\n**建议**：\n- 若偏好**城市休闲、美食、交通便利**，选南宁；\n- 若偏好**自然山水、错峰清静**，选桂林。\n\n由于12月的具体客流预测数据缺失，无法给出精确的预订提前量。建议参考11月数据（桂林平季、南宁高峰）做保守估计：南宁12月可能仍有错峰客流，建议提前1-2周预订；桂林可提前几天预订即可。最终请以临近日期的实时信息为准。",
+          "response_len": 509,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202611"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202611"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-48"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-12"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "南宁市": 2
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_21",
+      "category": "B",
+      "query": "2026年1月想去广西，桂林和南宁去哪个最推荐？",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "南宁市"
+      ],
+      "months": [
+        1
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_10",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "根据我的预测数据覆盖范围，目前只有 **2026年3月和4月** 的南宁、桂林客流预测，**2026年1月的数据不在我的预测覆盖范围内**，因此无法给出具体的客流数字或同比趋势。\n\n不过基于常识可以给你一些定性参考（以下为季节性常识推断，非预测数据）：\n\n**1月属于广西冬季淡季**，天气偏凉（桂林约5-12℃，南宁约10-18℃），游客量通常为全年低位，酒店和机票价格相对友好，是错峰出行的好时机。\n\n**两地对比建议：**\n- **桂林**：1月是漓江、阳朔的枯水期，山水景观观赏性打折扣，但游客少、性价比高，适合喜欢清静的游客。\n- **南宁**：冬季气候更温暖，青秀山、广西民族博物馆、园博园等城市景点受季节影响小，绿城植被常青，冬季体验更稳定。参考景点资料，南宁两日/三日线可灵活安排文博、山水、近郊游。\n\n**综合推荐**：若1月出行，**南宁更稳妥**，气候舒适、景点受季节限制小；若执着于桂林山水，建议避开枯水期或做好景观预期管理。\n\n如需3-4月的具体客流数据，我可以为你提供参考。",
+          "response_len": 451,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202604"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-41"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-48"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "南宁市": 2
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "根据我的预测数据覆盖范围，目前只有**桂林和南宁2026年3月、4月**的客流预测，**没有2026年1月的数据**，因此无法给出1月的具体客流数字或对比结论。\n\n不过，基于常识可以给你一些定性建议（以下为季节性常识推断，非预测数据）：\n\n**1月属于广西冬季，整体是旅游淡季**，游客量通常低于3月\"三月三\"和清明前后。此时两地都不会太拥挤，性价比普遍较高。\n\n**桂林 vs 南宁怎么选：**\n- **看山水、怕冷不怕湿冷** → 选桂林。1月漓江、阳朔处于枯水期，水量偏少，但游客少、住宿便宜，遇上下雨会有烟雨漓江的意境；气温较低，需备厚外套。\n- **想避寒、逛城市、体验民族与美食** → 选南宁。南宁冬季相对温暖，青秀山、广西民族博物馆、三街两巷、民歌湖等城市线适合慢逛，交通便利（吴圩机场、南宁东站）。\n\n**实用提示：**\n- 若行程含桂林，1月建议关注漓江游船是否因水位调整班次。\n- 南宁可参考两日/三日城市线安排，市区轨道+公交覆盖主要景点。\n- 冬季为淡季，通常提前几天预订即可，无需像3月那样提前1-2周。\n\n如果你能告诉我具体日期和偏好（山水/城市/美食），我可以帮你细化行程。",
+          "response_len": 503,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202604"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-41"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-48"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "南宁市": 2
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_22",
+      "category": "B",
+      "query": "2026年1月想去广西，更推荐去北海还是桂林？",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "北海市"
+      ],
+      "months": [
+        1
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_11",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "关于 2026 年 1 月广西该去北海还是桂林，先说结论：**该月份的具体客流预测不在我的覆盖范围内**——现有预测数据只覆盖桂林 2026 年 7、8 月和北海 2026 年 3 月，无法给出 1 月的客流数字或对比。\n\n不过基于常识和已有资料，可以给你一些定性参考：\n\n**气候与体验（根据季节性常识）**\n- 1 月是广西冬季，桂林湿冷，气温常低于北海，漓江、龙脊一带体感偏冷，山水景观也偏枯水期；北海属海洋性气候，冬季相对温和，银滩、老街、侨港适合慢逛，但下海游泳基本不合适。\n- 若你怕冷、想避寒休闲，北海更舒适；若想看山水、接受阴冷天气，桂林仍可成行。\n\n**交通与住宿（据景点资料）**\n- 桂林：两江机场距市区约 30 公里，机场大巴约 1 小时；高铁往南宁约 2.5 小时、广州约 3 小时。住宿可选中心广场/正阳步行街（近象山、两江四湖）、桂林北站（换乘方便）、七星公园一带（安静）。\n- 北海：福成机场距市中心约 24 公里，大巴约 40 分钟；北海站动车直达南宁、桂林、广州；国际客运港是去涠洲岛的唯一始发港。市区公交覆盖银滩、侨港、老城。\n\n**建议**：1 月非旺季，两地住宿一般较宽松，但仍建议提前预订、关注涠洲岛船票（冬季受风浪影响可能停航）。想避寒选北海，想看山水选桂林。",
+          "response_len": 553,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202608"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202607"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-53"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-54"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-36"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 2,
+              "北海市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "关于2026年1月广西的行程，我需要先说明：**我的客流预测数据未覆盖2026年1月**，现有预测仅涉及桂林2026年7月、8月及北海2026年3月，因此无法给出1月的具体客流数字或趋势判断。以下为基于常识的定性建议。\n\n**1月两地特点（根据季节性常识）：**\n- **北海**：1月气温约12–20℃，是广西相对温暖的滨海城市，适合银滩、侨港、老街漫步，但海风较大、下水偏凉，涠洲岛可能受风浪影响船班。\n- **桂林**：1月湿冷，气温约5–12℃，山水进入枯水期，漓江水位偏低、竹筏体验打折，但游客少、价格实惠，适合看烟雨漓江、逛市区。\n\n**推荐倾向：**\n若你怕冷、想看海、以休闲美食为主，**更推荐北海**；若你不畏寒、想拍水墨山水、预算敏感，**桂林也可考虑**，但需接受阴冷和枯水。\n\n**交通提示（据景点资料）：**\n- 北海：福成机场距市区约24公里，机场大巴约40分钟；北海站动车可直达南宁、桂林、广州；去涠洲岛须从国际客运港出发。\n- 桂林：两江机场距市区约30公里，大巴约1小时；桂林北站、桂林站高铁往南宁约2.5小时、广州约3小时。\n\n**建议**：1月属淡季，两地住宿都不紧张，可提前1–2周预订即可；若去涠洲岛，务必关注船班与天气。",
+          "response_len": 532,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202608"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202607"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-53"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-54"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-36"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 2,
+              "北海市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_23",
+      "category": "B",
+      "query": "2026年4月想去广西，北海市、桂林市哪个更值得去？",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "北海市"
+      ],
+      "months": [
+        4
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_12",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "根据预测数据，2026年4月桂林处于**高峰期**，预计国内游客量约**1989.5万人次**，同比增长**18.0%**，恰逢清明假期、阳朔油菜花季和踏青游，建议**提前2-4周预订酒店和景区门票**，并尽量避开热门时段、选择错峰出行。\n\n需要说明的是，**北海市2026年4月的预测数据不在我的覆盖范围内**（现有数据仅覆盖北海2026年3月）。仅从季节性常识看，4月北海天气转暖，银滩、涠洲岛进入适宜出游期，但具体客流无法给出数字判断。\n\n综合建议：\n- **想看山水花海、体验成熟旅游配套**：选桂林。4月阳朔油菜花、漓江风光正值佳期，但人多价高，务必提前订票订房。\n- **想避开人潮、偏好海滨休闲**：可考虑北海。3月北海为淡季，游客较少、价格实惠；4月虽无预测数据，但通常比桂林高峰更从容，适合银滩、涠洲岛、侨港慢游。\n- **两地可串联**：北海与桂林间有动车直达，时间充裕可先桂林后北海，兼顾山水与海滨。\n\n若你更看重性价比和清静，北海更合适；若追求经典景致且能接受高峰人流，桂林更值得。",
+          "response_len": 453,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202604"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-36"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-09"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-53"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 2,
+              "北海市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "根据现有预测数据，2026年4月我只覆盖了**桂林市**的客流预测，**北海市4月的数据不在我的预测覆盖范围内**，因此无法对两地做同月份的量化对比。\n\n**桂林4月情况（有预测数据）：**\n- 预测国内游客量约 **1989.5万人次**，同比增长 **+18.0%**，季节性定位为**高峰期**。\n- 当月有清明假期、阳朔油菜花季、踏青游等热点。\n- 建议：**提前2-4周预订**酒店和景区门票，避开热门时段，尽量错峰出行。\n\n**北海情况（无4月预测数据）：**\n- 我只能提供3月数据作参考：预测约517.8万人次，同比+22.0%，定位为**淡季**，游客较少、价格实惠，适合深度游和摄影。\n- 但3月淡季不代表4月也淡。根据季节性常识，4月清明及\"五一\"前，北海银滩、涠洲岛通常也会升温，具体客流我无法给出数字。\n\n**综合建议：**\n- 若你偏爱**山水、赏花、踏青**，且能接受高峰人流并提前预订，**桂林**4月体验丰富，但需做好错峰规划。\n- 若你更想要**海滨、海岛、相对悠闲**的节奏，**北海**值得考虑，但请以实时预订情况为准，建议提前关注涠洲岛船票（经国际客运港出发）。\n- 两地交通都较便利：桂林有高铁通南宁、广州；北海动车可达南宁、桂林、广州，也可从桂林乘动车转往北海，串联游玩亦可。\n\n如需北海4月的具体预测，请告知，我可再确认是否在覆盖范围内。",
+          "response_len": 593,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202604"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-36"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-09"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-53"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 2,
+              "北海市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_24",
+      "category": "B",
+      "query": "2026年十二月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "months": [
+        12
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_13",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "关于2026年12月广西的客流预测，**该信息不在我的预测覆盖范围内**——现有数据只覆盖南宁2026年3月、桂林2026年3月和11月，没有12月的数据，因此我不能给出12月的具体客流数字。\n\n不过基于常识可以给你定性建议（以下为季节性常识推断，非预测数据）：\n\n**推荐南宁+桂林**，理由如下：\n\n- **南宁**：12月气候温和，适合走城市线。可参考两日线：首日青秀山（观光车+步行约半天）→广西民族博物馆→傍晚民歌湖或三街两巷；次日园博园或五象湖二选一，下午逛百益上河城。若时间充裕，第三天可去武鸣伊岭岩看溶洞，车程约一小时。\n- **桂林**：12月属淡季，山水景观清静，性价比通常较高。交通上两江机场距市区约30公里，机场大巴约一小时；桂林北站、桂林站在市区，高铁往南宁约2.5小时。去阳朔可在客运总站乘直达班车，或动车到阳朔站换乘。\n- **为何不选北海**：12月海边风大偏冷，亲海体验打折，且三城串联路线过长，南宁—桂林一线更顺。\n\n**提醒**：12月临近元旦，根据季节性常识，元旦前后可能迎来小高峰，建议提前关注票价与住宿。具体客流请以临近时的官方预测为准。",
+          "response_len": 491,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202611"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-41"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-53"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "n_target_cities": 3,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 0.6666666666666666,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 2,
+              "北海市": 0,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "关于2026年12月广西的客流预测，**该信息不在我的预测覆盖范围内**（现有数据仅覆盖桂林2026年11月、北海和南宁2026年3月）。以下建议基于常识和现有资料，供你参考：\n\n**推荐组合：南宁 + 桂林**\n\n理由：\n- **南宁**：作为首府，交通枢纽便利，城市游配套成熟。12月气候温和，适合走\"两日城市线\"——青秀山、广西民族博物馆、民歌湖、三街两巷，节奏轻松。\n- **桂林**：山水是广西招牌，12月虽非最佳观景季（漓江水量偏少），但游客相对少、性价比高。参考11月预测为\"平季、性价比较高、提前几天预订即可\"，12月通常延续这一趋势（根据季节性常识推断）。可安排市区+阳朔，动车往返方便。\n\n**为何不优先北海**：12月海边风大偏冷，下海体验受限，银滩等以夏季玩水为主的吸引力下降。若你偏爱暖冬海滨、摄影，也可把北海替换桂林，但综合体验桂林更稳。\n\n**行程建议**：南宁2天 + 桂林（含阳朔）3天，中间乘高铁约2.5小时衔接。\n\n**提醒**：12月具体客流、价格请以临近时的官方和平台实时信息为准，建议提前1-2周预订车票酒店。",
+          "response_len": 477,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202611"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-41"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-53"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "n_target_cities": 3,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "北海市": 1,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_25",
+      "category": "B",
+      "query": "2026年三月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+      "city_param": null,
+      "target_cities_detected": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_13",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "根据预测数据，2026年3月广西三城各有特点，帮你分析一下：\n\n**南宁**：预测国内游客量约1980.8万人次，同比增长+15.0%，季节性定位为**次高峰**，人流相对最多。当月有三月三民族节、赏花游等，建议提前1-2周预订。景点丰富，三日线、两日线都很成熟。\n\n**桂林**：预测约1400.0万人次，同比增长+18.0%，定位为**平季**，性价比较高，提前几天预订即可。交通便利，高铁通达，适合山水观光。\n\n**北海**：预测约517.8万人次，同比增长+22.0%，定位为**淡季**，游客较少、价格实惠，适合深度游和摄影。\n\n**推荐组合**：\n- 若想兼顾城市人文与山水，推荐**南宁+桂林**：南宁体验民族节庆与文博（民族博物馆、青秀山），桂林赏山水，两地高铁约2.5小时，衔接顺畅。\n- 若偏好清静、性价比，推荐**南宁+北海**：南宁感受节庆氛围，北海享受淡季海滩，人少价优。\n\n综合来看，**南宁+桂林**体验更丰富，但人流较多需早订；**南宁+北海**更悠闲实惠。你可根据偏好选择。",
+          "response_len": 454,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-41"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-53"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "n_target_cities": 3,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "北海市": 1,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "根据预测数据，2026年3月广西三城各有特点，帮你对比一下：\n\n**南宁**：预测国内游客量约1980.8万人次，同比增长+15.0%，季节性定位为\"次高峰\"，人流适中，建议提前1-2周预订。作为首府，交通枢纽便利，文博、山水、近郊线路丰富（青秀山、广西民族博物馆、园博园等），适合作为行程落脚点。\n\n**桂林**：预测约1400.0万人次，同比增长+18.0%，属\"平季\"，性价比较高，提前几天预订即可。山水风光是招牌，且高铁往南宁约2.5小时、往广州约3小时，衔接方便。\n\n**北海**：预测约517.8万人次，同比增长+22.0%，属\"淡季\"，游客较少、价格实惠，适合深度游和摄影。三城中客流压力最小。\n\n**推荐组合：南宁 + 桂林**。理由：南宁是次高峰但人流适中、配套成熟，桂林处平季、性价比高，两地高铁2.5小时直达，一动一静搭配合理，既能逛城市文博，又能赏山水。若你更偏好清静、想避开人流并控制预算，可换成**南宁 + 北海**，北海淡季体验更从容。\n\n三城3月均有\"三月三\"民族节和赏花游，氛围都不错。以上客流为模型预测（置信度medium），实际以出行前官方信息为准。",
+          "response_len": 494,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "桂林市",
+              "id": "forecast-桂林市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202603"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202603"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-51"
+            },
+            {
+              "type": "attraction",
+              "city": "南宁市",
+              "id": "static-nanning-41"
+            },
+            {
+              "type": "attraction",
+              "city": "桂林市",
+              "id": "static-guilin-53"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "n_target_cities": 3,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "桂林市",
+              "北海市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "桂林市": 1,
+              "北海市": 1,
+              "南宁市": 1
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    },
+    {
+      "id": "B_26",
+      "category": "B",
+      "query": "2026年8月去南宁避暑可行吗? 比北海如何?",
+      "city_param": null,
+      "target_cities_detected": [
+        "北海市",
+        "南宁市"
+      ],
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "legacy_id": "A_NN_05",
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "response": "**2026年8月南宁避暑：可行，但\"避暑\"效果有限；与北海相比各有取舍。**\n\n**南宁8月客流预测**：国内游客量约 **1898.3万人次**，同比增长 **+15.0%**，季节性定位为**次高峰**，主要受暑假亲子游带动。出行建议：**提前1-2周预订**，人流适中。\n\n**北海8月客流预测**：国内游客量约 **1003.1万人次**，同比增长 **+22.0%**，季节性定位为**高峰期**。出行建议：**提前2-4周预订酒店和景区门票**，避开热门时段，可选择错峰出行。\n\n**对比建议**：\n- **避暑体感**：南宁是内陆城市，8月闷热，虽有\"绿城\"之称，但避暑属性弱于北海的海风与滨海环境。若核心诉求是\"凉快\"，北海更合适。\n- **人流与成本**：北海8月是高峰期且增速更快（+22%），酒店、船票（尤其涠洲岛）紧张且涨价明显；南宁为次高峰，人流适中、性价比更好。\n- **玩法差异**：北海适合滨海度假，可安排市区一日线（老城—侨港—银滩）或涠洲岛三日线；上岛需预留登船安检时间，租电动车注意电量，礁石区建议穿溯溪鞋，岛上医疗取现条件有限，常用药随身带。\n\n**结论**：想真正避暑、玩海，选北海，但务必提前2-4周订票订房；想避开人潮、控制预算，南宁更从容，提前1-2周预订即可。",
+          "response_len": 556,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202608"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202607"
+            },
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202608"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-49"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-39"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-45"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "北海市",
+              "南宁市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "北海市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "北海市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "北海市": 1,
+              "南宁市": 2
+            },
+            "forecasts_per_other_city": {}
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "response": "根据预测数据，2026年8月南宁国内游客量约 **1898.3万人次**，同比增长 **+15.0%**，季节性定位为**次高峰**，建议提前 **1-2周** 预订，人流适中。同期北海约 **1003.1万人次**，同比增长 **+22.0%**，定位为**高峰期**，建议提前 **2-4周** 预订并错峰出行。\n\n**避暑可行性**：南宁8月本身也是炎热天气，并非传统避暑目的地，其\"避暑\"更多体现在周边山区（如大明山）及室内场馆。北海则靠海风与滨海活动降温，体感相对舒适，但8月是滨海亲子游高峰，银滩、涠洲岛人会非常多。\n\n**两地对比**：\n- **人流**：南宁次高峰、相对宽松；北海高峰、拥挤明显。\n- **预订压力**：北海需提前2-4周，南宁提前1-2周即可。\n- **体验**：北海适合赶海、上岛（涠洲岛需留足登船安检时间，租电动车注意电量与还车点）；南宁更适合城市休闲加周边山地。\n\n**建议**：若追求海边清凉、能接受人多，选北海并尽早订票订房；若想避开人潮、行程灵活，南宁更从容。两地8月都热，避暑效果有限，请以\"海滨玩水\"或\"山区纳凉\"的实际需求来选。",
+          "response_len": 490,
+          "n_retrieved": 6,
+          "retrieved_summary": [
+            {
+              "type": "forecast",
+              "city": "北海市",
+              "id": "forecast-北海市-202608"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202608"
+            },
+            {
+              "type": "forecast",
+              "city": "南宁市",
+              "id": "forecast-南宁市-202607"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-49"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-39"
+            },
+            {
+              "type": "attraction",
+              "city": "北海市",
+              "id": "static-beihai-45"
+            }
+          ],
+          "metrics": {
+            "target_cities": [
+              "北海市",
+              "南宁市"
+            ],
+            "n_target_cities": 2,
+            "city_coverage": 1.0,
+            "mentioned_cities": [
+              "北海市",
+              "南宁市"
+            ],
+            "city_number_coverage": 1.0,
+            "cities_with_number": [
+              "北海市",
+              "南宁市"
+            ],
+            "retrieved_target_coverage": 1.0,
+            "n_forecasts_retrieved": 3,
+            "forecasts_per_target_city": {
+              "北海市": 1,
+              "南宁市": 2
+            },
+            "forecasts_per_other_city": {}
+          }
+        }
+      }
+    }
+  ]
+}

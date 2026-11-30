@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "systems": [
+      "SystemA_PureLLM",
+      "SystemB_StaticRAG",
+      "SystemBplus_AdvancedRAG",
+      "SystemC_CA_ForecastRAG"
+    ],
+    "judge": "qwen-max",
+    "judge_base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "n_questions": 3,
+    "result_file": "data/results/R14_main/run1/comparison_run1.json",
+    "timestamp": "20261014_125110",
+    "note": "faithfulness 对 SystemA_PureLLM 无定义，论文标 N/A（已定决策）"
+  },
+  "summary": {
+    "SystemA_PureLLM": {
+      "faithfulness": 0.6538461538461539,
+      "answer_relevancy": 0.6289276657713303,
+      "n_failed": {
+        "faithfulness": 0,
+        "answer_relevancy": 0
+      }
+    },
+    "SystemB_StaticRAG": {
+      "faithfulness": 0.7874143736212701,
+      "answer_relevancy": 0.0,
+      "n_failed": {
+        "faithfulness": 0,
+        "answer_relevancy": 0
+      }
+    },
+    "SystemBplus_AdvancedRAG": {
+      "faithfulness": 0.7447619047619048,
+      "answer_relevancy": 0.3173679393492286,
+      "n_failed": {
+        "faithfulness": 0,
+        "answer_relevancy": 0
+      }
+    },
+    "SystemC_CA_ForecastRAG": {
+      "faithfulness": 0.7917603698150925,
+      "answer_relevancy": 0.796049161934563,
+      "n_failed": {
+        "faithfulness": 0,
+        "answer_relevancy": 0
+      }
+    }
+  },
+  "per_question": {
+    "SystemA_PureLLM": [
+      {
+        "query_id": "A_GL_01",
+        "query": "我打算2026年4月去桂林看油菜花, 需要做什么准备?",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_02",
+        "query": "2026年7月带家人去桂林玩, 需要提前做什么准备?",
+        "doc_ids": [],
+        "faithfulness": 0.9615384615384616,
+        "answer_relevancy": 0.9542394653020837
+      },
+      {
+        "query_id": "A_GL_03",
+        "query": "2026年10月国庆去桂林漓江合适吗? 人会不会太多?",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.9325435320119072
+      }
+    ],
+    "SystemB_StaticRAG": [
+      {
+        "query_id": "A_GL_01",
+        "query": "我打算2026年4月去桂林看油菜花, 需要做什么准备?",
+        "doc_ids": [
+          "static-guilin-55",
+          "static-guilin-54",
+          "static-guilin-43",
+          "static-guilin-57",
+          "static-guilin-32",
+          "static-guilin-45"
+        ],
+        "faithfulness": 0.8888888888888888,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_02",
+        "query": "2026年7月带家人去桂林玩, 需要提前做什么准备?",
+        "doc_ids": [
+          "static-guilin-54",
+          "static-guilin-57",
+          "static-guilin-50",
+          "static-guilin-56",
+          "static-guilin-44",
+          "static-guilin-01"
+        ],
+        "faithfulness": 0.6551724137931034,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_03",
+        "query": "2026年10月国庆去桂林漓江合适吗? 人会不会太多?",
+        "doc_ids": [
+          "static-guilin-21",
+          "static-guilin-01",
+          "static-guilin-54",
+          "static-guilin-41",
+          "static-guilin-44",
+          "static-guilin-42"
+        ],
+        "faithfulness": 0.8181818181818182,
+        "answer_relevancy": 0.0
+      }
+    ],
+    "SystemBplus_AdvancedRAG": [
+      {
+        "query_id": "A_GL_01",
+        "query": "我打算2026年4月去桂林看油菜花, 需要做什么准备?",
+        "doc_ids": [
+          "static-guilin-53",
+          "static-guilin-54",
+          "static-guilin-59",
+          "static-guilin-44",
+          "static-guilin-02",
+          "static-guilin-17"
+        ],
+        "faithfulness": 0.52,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_02",
+        "query": "2026年7月带家人去桂林玩, 需要提前做什么准备?",
+        "doc_ids": [
+          "static-guilin-54",
+          "static-guilin-47",
+          "static-guilin-56",
+          "static-guilin-44",
+          "static-guilin-57",
+          "static-guilin-05"
+        ],
+        "faithfulness": 0.7142857142857143,
+        "answer_relevancy": 0.9521038180476857
+      },
+      {
+        "query_id": "A_GL_03",
+        "query": "2026年10月国庆去桂林漓江合适吗? 人会不会太多?",
+        "doc_ids": [
+          "static-guilin-01",
+          "static-guilin-41",
+          "static-guilin-44",
+          "static-guilin-42",
+          "static-guilin-54",
+          "static-guilin-02"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      }
+    ],
+    "SystemC_CA_ForecastRAG": [
+      {
+        "query_id": "A_GL_01",
+        "query": "我打算2026年4月去桂林看油菜花, 需要做什么准备?",
+        "doc_ids": [
+          "forecast-桂林市-202604",
+          "forecast-桂林市-202606",
+          "forecast-桂林市-202602",
+          "static-guilin-55",
+          "static-guilin-54",
+          "static-guilin-43"
+        ],
+        "faithfulness": 0.6551724137931034,
+        "answer_relevancy": 0.707626477247486
+      },
+      {
+        "query_id": "A_GL_02",
+        "query": "2026年7月带家人去桂林玩, 需要提前做什么准备?",
+        "doc_ids": [
+          "forecast-桂林市-202607",
+          "forecast-桂林市-202608",
+          "forecast-桂林市-202604",
+          "static-guilin-54",
+          "static-guilin-57",
+          "static-guilin-50"
+        ],
+        "faithfulness": 0.782608695652174,
+        "answer_relevancy": 0.7544237345938513
+      },
+      {
+        "query_id": "A_GL_03",
+        "query": "2026年10月国庆去桂林漓江合适吗? 人会不会太多?",
+        "doc_ids": [
+          "forecast-桂林市-202610",
+          "forecast-桂林市-202608",
+          "forecast-桂林市-202607",
+          "static-guilin-21",
+          "static-guilin-01",
+          "static-guilin-54"
+        ],
+        "faithfulness": 0.9375,
+        "answer_relevancy": 0.9260972739623515
+      }
+    ]
+  }
+}

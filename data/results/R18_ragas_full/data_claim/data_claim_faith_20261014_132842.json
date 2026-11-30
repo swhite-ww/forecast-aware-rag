@@ -1,0 +1,4833 @@
+{
+  "meta": {
+    "traces": "data/results/R18_ragas_full/main/ragas_qwenmax_116q_20261014_125640_traces.json",
+    "result_file": "data/results/R14_main/run1/comparison_run1.json",
+    "definition": "MEMO_R10 第八节；data-claim 正则见脚本 DATA_CLAIM_PATTERNS；statement 级 micro",
+    "ratio_systems": [
+      "SystemC_CA_ForecastRAG"
+    ],
+    "timestamp": "20261014_132842"
+  },
+  "summary": {
+    "SystemA_PureLLM": {
+      "ratio_defined": false,
+      "n_questions": 116,
+      "n_statements": 2715,
+      "n_data_claim": 0,
+      "n_data_claim_v1": 0,
+      "n_questions_with_claim": 0,
+      "data_claim_faithfulness": null,
+      "hist_n_data_claim_per_question": {
+        "0": 116
+      },
+      "zero_verdict_claims": []
+    },
+    "SystemB_StaticRAG": {
+      "ratio_defined": false,
+      "n_questions": 116,
+      "n_statements": 2649,
+      "n_data_claim": 0,
+      "n_data_claim_v1": 0,
+      "n_questions_with_claim": 0,
+      "data_claim_faithfulness": null,
+      "hist_n_data_claim_per_question": {
+        "0": 116
+      },
+      "zero_verdict_claims": []
+    },
+    "SystemBplus_AdvancedRAG": {
+      "ratio_defined": false,
+      "n_questions": 116,
+      "n_statements": 2622,
+      "n_data_claim": 0,
+      "n_data_claim_v1": 0,
+      "n_questions_with_claim": 0,
+      "data_claim_faithfulness": null,
+      "hist_n_data_claim_per_question": {
+        "0": 116
+      },
+      "zero_verdict_claims": []
+    },
+    "SystemC_CA_ForecastRAG": {
+      "ratio_defined": true,
+      "n_questions": 116,
+      "n_statements": 2592,
+      "n_data_claim": 279,
+      "n_data_claim_v1": 277,
+      "n_questions_with_claim": 96,
+      "data_claim_faithfulness": 0.992831541218638,
+      "hist_n_data_claim_per_question": {
+        "0": 20,
+        "1": 5,
+        "2": 39,
+        "3": 22,
+        "4": 23,
+        "5": 4,
+        "6": 3
+      },
+      "zero_verdict_claims": [
+        {
+          "query_id": "B_08",
+          "statement": "北海4月预测为平季（约614.9万人次），性价比更高。",
+          "reason": "上下文提到北海4月为平季，且建议提前几天预订即可，但没有直接说明性价比更高。性价比是一个综合评价，不能仅凭这些信息得出结论。",
+          "verdict": 0
+        },
+        {
+          "query_id": "F_05",
+          "statement": "11月客流比6月少约147万人次，且无假期叠加，更适合8人团队错峰出行、住宿和包车都更好谈。",
+          "reason": "虽然11月的游客量确实比6月少约147万人次，且没有假期叠加，但是否更适合8人团队错峰出行、住宿和包车都更好谈，这是基于推测而不是直接从文本中得出的结论。",
+          "verdict": 0
+        }
+      ]
+    }
+  },
+  "per_question": {
+    "SystemA_PureLLM": [
+      {
+        "query_id": "A_GL_01",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_02",
+        "n_statements": 27,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_03",
+        "n_statements": 33,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_05",
+        "n_statements": 27,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_06",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_01",
+        "n_statements": 26,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_02",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_04",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_05",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_06",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_01",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_03",
+        "n_statements": 20,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_04",
+        "n_statements": 20,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_06",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_07",
+        "n_statements": 20,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_08",
+        "n_statements": 12,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_09",
+        "n_statements": 30,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_10",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_07",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_08",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_09",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_10",
+        "n_statements": 27,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_07",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_08",
+        "n_statements": 33,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_09",
+        "n_statements": 21,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_11",
+        "n_statements": 29,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_12",
+        "n_statements": 28,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_13",
+        "n_statements": 31,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_14",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_11",
+        "n_statements": 26,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_12",
+        "n_statements": 17,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_13",
+        "n_statements": 15,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_14",
+        "n_statements": 17,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_10",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_11",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_12",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_01",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_02",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_03",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_04",
+        "n_statements": 14,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_05",
+        "n_statements": 20,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_06",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_07",
+        "n_statements": 26,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_08",
+        "n_statements": 21,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_09",
+        "n_statements": 16,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_10",
+        "n_statements": 28,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_11",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_12",
+        "n_statements": 27,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_13",
+        "n_statements": 17,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_14",
+        "n_statements": 21,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_15",
+        "n_statements": 17,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_16",
+        "n_statements": 28,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_17",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_18",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_19",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_20",
+        "n_statements": 31,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_21",
+        "n_statements": 21,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_22",
+        "n_statements": 37,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_23",
+        "n_statements": 27,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_24",
+        "n_statements": 30,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_25",
+        "n_statements": 31,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_26",
+        "n_statements": 37,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_01",
+        "n_statements": 15,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_02",
+        "n_statements": 27,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_03",
+        "n_statements": 12,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_04",
+        "n_statements": 17,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_07",
+        "n_statements": 15,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_08",
+        "n_statements": 21,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_09",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_10",
+        "n_statements": 27,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_11",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_12",
+        "n_statements": 29,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_13",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_14",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_15",
+        "n_statements": 33,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_16",
+        "n_statements": 28,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_17",
+        "n_statements": 14,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_18",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_19",
+        "n_statements": 29,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_20",
+        "n_statements": 30,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_01",
+        "n_statements": 37,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_02",
+        "n_statements": 37,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_03",
+        "n_statements": 26,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_04",
+        "n_statements": 27,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_05",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_06",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_07",
+        "n_statements": 15,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_08",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_09",
+        "n_statements": 20,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_10",
+        "n_statements": 12,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_11",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_12",
+        "n_statements": 40,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_13",
+        "n_statements": 39,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_14",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_15",
+        "n_statements": 33,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_01",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_02",
+        "n_statements": 16,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_03",
+        "n_statements": 28,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_04",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_05",
+        "n_statements": 21,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_06",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_07",
+        "n_statements": 20,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_08",
+        "n_statements": 20,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_09",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_10",
+        "n_statements": 17,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_11",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_12",
+        "n_statements": 17,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_01",
+        "n_statements": 29,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_02",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_03",
+        "n_statements": 14,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_04",
+        "n_statements": 20,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_05",
+        "n_statements": 20,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_06",
+        "n_statements": 28,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_07",
+        "n_statements": 31,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_08",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_09",
+        "n_statements": 21,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      }
+    ],
+    "SystemB_StaticRAG": [
+      {
+        "query_id": "A_GL_01",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_02",
+        "n_statements": 29,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_03",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_05",
+        "n_statements": 27,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_06",
+        "n_statements": 15,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_01",
+        "n_statements": 31,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_02",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_04",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_05",
+        "n_statements": 28,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_06",
+        "n_statements": 28,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_01",
+        "n_statements": 20,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_03",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_04",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_06",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_07",
+        "n_statements": 21,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_08",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_09",
+        "n_statements": 34,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_10",
+        "n_statements": 27,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_07",
+        "n_statements": 29,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_08",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_09",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_10",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_07",
+        "n_statements": 27,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_08",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_09",
+        "n_statements": 17,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_11",
+        "n_statements": 14,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_12",
+        "n_statements": 27,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_13",
+        "n_statements": 20,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_14",
+        "n_statements": 13,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_11",
+        "n_statements": 16,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_12",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_13",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_14",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_10",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_11",
+        "n_statements": 15,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_12",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_01",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_02",
+        "n_statements": 21,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_03",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_04",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_05",
+        "n_statements": 42,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_06",
+        "n_statements": 26,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_07",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_08",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_09",
+        "n_statements": 12,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_10",
+        "n_statements": 16,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_11",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_12",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_13",
+        "n_statements": 14,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_14",
+        "n_statements": 16,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_15",
+        "n_statements": 33,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_16",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_17",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_18",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_19",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_20",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_21",
+        "n_statements": 14,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_22",
+        "n_statements": 32,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_23",
+        "n_statements": 34,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_24",
+        "n_statements": 21,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_25",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_26",
+        "n_statements": 27,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_01",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_02",
+        "n_statements": 13,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_03",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_04",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_07",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_08",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_09",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_10",
+        "n_statements": 21,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_11",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_12",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_13",
+        "n_statements": 27,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_14",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_15",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_16",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_17",
+        "n_statements": 33,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_18",
+        "n_statements": 21,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_19",
+        "n_statements": 28,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_20",
+        "n_statements": 27,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_01",
+        "n_statements": 34,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_02",
+        "n_statements": 17,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_03",
+        "n_statements": 28,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_04",
+        "n_statements": 32,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_05",
+        "n_statements": 26,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_06",
+        "n_statements": 15,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_07",
+        "n_statements": 30,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_08",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_09",
+        "n_statements": 37,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_10",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_11",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_12",
+        "n_statements": 48,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_13",
+        "n_statements": 29,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_14",
+        "n_statements": 13,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_15",
+        "n_statements": 36,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_01",
+        "n_statements": 13,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_02",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_03",
+        "n_statements": 17,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_04",
+        "n_statements": 11,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_05",
+        "n_statements": 11,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_06",
+        "n_statements": 26,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_07",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_08",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_09",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_10",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_11",
+        "n_statements": 20,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_12",
+        "n_statements": 28,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_01",
+        "n_statements": 17,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_02",
+        "n_statements": 31,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_03",
+        "n_statements": 33,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_04",
+        "n_statements": 16,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_05",
+        "n_statements": 16,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_06",
+        "n_statements": 20,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_07",
+        "n_statements": 28,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_08",
+        "n_statements": 14,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_09",
+        "n_statements": 15,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      }
+    ],
+    "SystemBplus_AdvancedRAG": [
+      {
+        "query_id": "A_GL_01",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_02",
+        "n_statements": 14,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_03",
+        "n_statements": 21,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_05",
+        "n_statements": 34,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_06",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_01",
+        "n_statements": 16,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_02",
+        "n_statements": 14,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_04",
+        "n_statements": 27,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_05",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_06",
+        "n_statements": 26,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_01",
+        "n_statements": 21,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_03",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_04",
+        "n_statements": 17,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_06",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_07",
+        "n_statements": 30,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_08",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_09",
+        "n_statements": 26,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_10",
+        "n_statements": 26,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_07",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_08",
+        "n_statements": 13,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_09",
+        "n_statements": 29,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_10",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_07",
+        "n_statements": 16,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_08",
+        "n_statements": 16,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_09",
+        "n_statements": 17,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_11",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_12",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_13",
+        "n_statements": 28,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_14",
+        "n_statements": 12,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_11",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_12",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_13",
+        "n_statements": 28,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_14",
+        "n_statements": 26,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_10",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_11",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_12",
+        "n_statements": 17,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_01",
+        "n_statements": 28,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_02",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_03",
+        "n_statements": 17,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_04",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_05",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_06",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_07",
+        "n_statements": 15,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_08",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_09",
+        "n_statements": 27,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_10",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_11",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_12",
+        "n_statements": 26,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_13",
+        "n_statements": 15,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_14",
+        "n_statements": 20,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_15",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_16",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_17",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_18",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_19",
+        "n_statements": 31,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_20",
+        "n_statements": 17,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_21",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_22",
+        "n_statements": 29,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_23",
+        "n_statements": 21,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_24",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_25",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_26",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_01",
+        "n_statements": 12,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_02",
+        "n_statements": 16,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_03",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_04",
+        "n_statements": 20,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_07",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_08",
+        "n_statements": 29,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_09",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_10",
+        "n_statements": 29,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_11",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_12",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_13",
+        "n_statements": 32,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_14",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_15",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_16",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_17",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_18",
+        "n_statements": 20,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_19",
+        "n_statements": 21,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "C_20",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_01",
+        "n_statements": 29,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_02",
+        "n_statements": 42,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_03",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_04",
+        "n_statements": 41,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_05",
+        "n_statements": 30,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_06",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_07",
+        "n_statements": 39,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_08",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_09",
+        "n_statements": 43,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_10",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_11",
+        "n_statements": 10,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_12",
+        "n_statements": 40,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_13",
+        "n_statements": 34,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_14",
+        "n_statements": 14,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_15",
+        "n_statements": 34,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_01",
+        "n_statements": 15,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_02",
+        "n_statements": 16,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_03",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_04",
+        "n_statements": 10,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_05",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_06",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_07",
+        "n_statements": 29,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_08",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_09",
+        "n_statements": 21,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_10",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_11",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_12",
+        "n_statements": 23,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_01",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_02",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_03",
+        "n_statements": 15,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_04",
+        "n_statements": 30,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_05",
+        "n_statements": 20,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_06",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_07",
+        "n_statements": 33,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_08",
+        "n_statements": 34,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_09",
+        "n_statements": 9,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      }
+    ],
+    "SystemC_CA_ForecastRAG": [
+      {
+        "query_id": "A_GL_01",
+        "n_statements": 17,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "2026年4月预计国内游客量约1989.5万人次。",
+            "reason": "文中直接提到2026年4月预测国内游客量约为1989.5万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年4月的游客量同比增长18.0%。",
+            "reason": "文本中明确说明了2026年4月的游客量同比增长率为+18.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_GL_02",
+        "n_statements": 23,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "2026年7月桂林预计接待国内游客约1842.2万人次。",
+            "reason": "根据上下文，2026年7月桂林市的预测国内游客量为约1842.2万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年7月桂林的游客数量同比增长18.0%。",
+            "reason": "根据上下文，2026年7月桂林市的游客数量同比增长率为+18.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_GL_03",
+        "n_statements": 18,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "根据预测数据，桂林市2026年10月国内游客量约2210.5万人次。",
+            "reason": "上下文中明确提到了2026年10月桂林市的国内游客量约为2210.5万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "桂林市2026年10月国内游客量同比增长18.0%。",
+            "reason": "上下文中明确提到了2026年10月桂林市的国内游客量同比增长18.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_GL_05",
+        "n_statements": 25,
+        "n_data_claim": 1,
+        "n_data_claim_v1": 1,
+        "data_claim_statements": [
+          {
+            "statement": "参考1月预测（淡季，约958万人次，游客较少、价格实惠），根据季节性常识，12月通常也属淡季。",
+            "reason": "上下文提到1月是淡季，结合常识，12月也很可能是淡季。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_GL_06",
+        "n_statements": 28,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "2026年9月桂林国内游客量约为1400.0万人次。",
+            "reason": "根据上下文，2026年9月桂林的预测国内游客量确实为约1400.0万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年9月桂林国内游客量同比增长+18.0%。",
+            "reason": "根据上下文，2026年9月桂林的国内游客量同比增长确实是+18.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_BH_01",
+        "n_statements": 23,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "预计2026年8月国内游客量约1003.1万人次。",
+            "reason": "上下文中直接提到了2026年8月的预测国内游客量为约1003.1万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年8月的游客量同比增长22.0%。",
+            "reason": "上下文中明确指出2026年8月的游客量同比增长22.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_BH_02",
+        "n_statements": 14,
+        "n_data_claim": 3,
+        "n_data_claim_v1": 3,
+        "data_claim_statements": [
+          {
+            "statement": "2026年2月预测国内游客量约550.1万人次。",
+            "reason": "上下文中直接提到了2026年2月的预测国内游客量约为550.1万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年2月的游客量同比增长+22.0%。",
+            "reason": "上下文中提到2026年2月的游客量同比增长为+22.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "2月的客流会比1月（约453.0万人次）明显上升。",
+            "reason": "上下文提供了2月和1月的游客量数据，分别为550.1万人次和453.0万人次，可以推断出2月的客流确实比1月有所上升。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_BH_04",
+        "n_statements": 28,
+        "n_data_claim": 3,
+        "n_data_claim_v1": 3,
+        "data_claim_statements": [
+          {
+            "statement": "根据预测，北海1月为淡季，约453.0万人次。",
+            "reason": "原文明确提到1月为淡季，游客量约为453.0万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "根据预测，北海6月为次高峰，约744.3万人次。",
+            "reason": "原文明确提到6月为次高峰，游客量约为744.3万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "根据预测，北海7月为高峰期，约1003.1万人次。",
+            "reason": "原文明确提到7月为高峰期，游客量约为1003.1万人次。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_BH_05",
+        "n_statements": 21,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "根据预测数据，2026年11月北海国内游客量约517.8万人次。",
+            "reason": "上下文中明确提到2026年11月的预测国内游客量为约517.8万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年11月北海国内游客量同比增长+22.0%。",
+            "reason": "上下文中明确提到2026年11月的国内游客量同比增长为+22.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_BH_06",
+        "n_statements": 28,
+        "n_data_claim": 3,
+        "n_data_claim_v1": 3,
+        "data_claim_statements": [
+          {
+            "statement": "根据预测数据，北海2026年6月国内游客量约为744.3万人次。",
+            "reason": "文中明确提到2026年6月的国内游客量预测为约744.3万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "北海2026年6月国内游客量同比增长22.0%。",
+            "reason": "文中明确提到2026年6月的国内游客量同比增长22.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "7、8月的游客量预计约1003.1万人次。",
+            "reason": "文中明确提到2026年7月和8月的国内游客量预测均为约1003.1万人次。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_NN_01",
+        "n_statements": 18,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "根据预测数据，2026年3月南宁国内游客量约为1980.8万人次。",
+            "reason": "上下文直接提供了这一数据。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年3月南宁国内游客量同比增长+15.0%。",
+            "reason": "上下文直接提供了这一增长率。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_NN_03",
+        "n_statements": 24,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "2026年11月国内游客量预计约2228.4万人次。",
+            "reason": "上下文中直接提到了2026年11月预测的国内游客量约为2228.4万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年11月国内游客量同比增长+15.0%。",
+            "reason": "上下文中明确提到2026年11月国内游客量同比增长+15.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_NN_04",
+        "n_statements": 16,
+        "n_data_claim": 3,
+        "n_data_claim_v1": 3,
+        "data_claim_statements": [
+          {
+            "statement": "2026年5月南宁预计接待国内游客约1568.2万人次。",
+            "reason": "根据上下文，2026年5月南宁市的预测国内游客量为约1568.2万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年5月南宁的游客数量同比增长15.0%。",
+            "reason": "上下文中明确指出2026年5月南宁市的游客数量同比增长+15.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "4月因为清明节会达到次高峰，预测约1733.2万人次。",
+            "reason": "上下文提到2026年4月的预测国内游客量约为1733.2万人次，并且当月主要事件包括清明假期，定位为次高峰。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_NN_06",
+        "n_statements": 19,
+        "n_data_claim": 3,
+        "n_data_claim_v1": 3,
+        "data_claim_statements": [
+          {
+            "statement": "根据预测数据，2026年2月南宁预计接待国内游客约1320.5万人次。",
+            "reason": "文中明确提到2026年2月的预测国内游客量约为1320.5万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年2月南宁接待的国内游客数量同比增长+15.0%。",
+            "reason": "文中明确指出2026年2月的国内游客量同比增长+15.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "虽然当月有春节假期和情人节，但整体游客量仍低于4月次高峰（约1733.2万人次）。",
+            "reason": "文中提到2月的游客量为1320.5万人次，而4月的游客量为1733.2万人次，且4月被定位为次高峰。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_GL_07",
+        "n_statements": 15,
+        "n_data_claim": 1,
+        "n_data_claim_v1": 1,
+        "data_claim_statements": [
+          {
+            "statement": "根据预测数据，2026年9月桂林国内游客量约1400万人次，同比增长18%。",
+            "reason": "上下文明确提到2026年9月桂林国内游客量约为1400万人次，同比增长18%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_GL_08",
+        "n_statements": 26,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "2026年三月三期间，桂林国内游客量预计约为1400.0万人次。",
+            "reason": "根据上下文，2026年3月的预测国内游客量为约1400.0万人次，而三月三是当月的主要事件之一，因此可以推断出该月份的游客量包括了三月三期间的游客。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年3月的游客量相比前一年增长了约18.0%。",
+            "reason": "上下文中明确提到2026年3月的国内游客量同比增长+18.0%，这与陈述一致。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_GL_09",
+        "n_statements": 27,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "根据预测数据，桂林2026年10月国内游客量约为2210.5万人次。",
+            "reason": "文中明确指出2026年10月预测国内游客量为约2210.5万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "桂林2026年10月国内游客量同比增长18.0%。",
+            "reason": "文中明确指出2026年10月国内游客量同比增长+18.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "预测11月游客量约为1400.0万人次。",
+            "reason": "文中明确指出2026年11月预测国内游客量为约1400.0万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "若追求清静和实惠，12月约1179.0万人次。",
+            "reason": "文中提到12月游客较少、价格实惠，且预测国内游客量为约1179.0万人次。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_GL_10",
+        "n_statements": 25,
+        "n_data_claim": 3,
+        "n_data_claim_v1": 3,
+        "data_claim_statements": [
+          {
+            "statement": "根据预测数据，桂林2026年5月国内游客量约为2063.2万人次。",
+            "reason": "上下文明确提到2026年5月国内游客量约为2063.2万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "桂林2026年5月国内游客量同比增长18.0%。",
+            "reason": "上下文明确提到2026年5月国内游客量同比增长18.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "6月预测约1547.4万人次，属于平季。",
+            "reason": "上下文明确提到6月国内游客量约为1547.4万人次，季节性定位为平季。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_BH_07",
+        "n_statements": 28,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_08",
+        "n_statements": 16,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_09",
+        "n_statements": 16,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "2026年国庆期间北海市预计接待国内游客约776.6万人次。",
+            "reason": "根据上下文，2026年10月的预测国内游客量为约776.6万人次，而10月的主要事件包括国庆黄金周。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年国庆期间北海市接待的国内游客数量同比增长22.0%。",
+            "reason": "上下文提到2026年10月的国内游客量同比增长+22.0%，这涵盖了国庆黄金周期间。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_BH_10",
+        "n_statements": 15,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_NN_07",
+        "n_statements": 26,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "2026年7月南宁预计接待国内游客约1815.7万人次。",
+            "reason": "The context explicitly states that the predicted number of domestic tourists for July 2026 in Nanning is about 1815.7 million.",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年7月南宁的游客数量同比增长15.0%。",
+            "reason": "The context mentions a year-on-year growth rate of +15.0% for the predicted number of domestic tourists in July 2026.",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_NN_08",
+        "n_statements": 29,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "根据预测数据，当月国内游客量约1568.2万人次。",
+            "reason": "直接从文本中获取的信息，明确指出9月预测国内游客量约为1568.2万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "根据预测数据，当月国内游客量同比增长+15.0%。",
+            "reason": "同样地，文本直接提供了这一增长率信息。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_NN_09",
+        "n_statements": 19,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "2026年4月南宁的国内游客量预计约1733.2万人次。",
+            "reason": "根据上下文，2026年4月南宁的国内游客量确实预测为约1733.2万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年4月南宁的国内游客量同比增长+15.0%。",
+            "reason": "根据上下文，2026年4月南宁的国内游客量同比增长确实是+15.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_GL_11",
+        "n_statements": 27,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "2026年1月桂林预计接待国内游客约958.0万人次。",
+            "reason": "根据上下文，2026年1月桂林预计接待国内游客量为约958.0万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年1月桂林的游客数量同比增长18.0%。",
+            "reason": "根据上下文，2026年1月桂林的游客数量同比增长18.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_GL_12",
+        "n_statements": 29,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "根据预测数据，桂林2026年6月国内游客量约为1547.4万人次。",
+            "reason": "上下文明确指出桂林2026年6月国内游客量约为1547.4万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "桂林2026年6月国内游客量同比增长18.0%。",
+            "reason": "上下文明确指出桂林2026年6月国内游客量同比增长18.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_GL_13",
+        "n_statements": 22,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "2026年8月桂林国内游客量约1768.5万人次。",
+            "reason": "根据上下文，2026年8月桂林的国内游客量预测为约1768.5万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年8月桂林国内游客量同比增长+18.0%。",
+            "reason": "根据上下文，2026年8月桂林的国内游客量同比增长率为+18.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "7月预测游客量为1842.2万人次。",
+            "reason": "根据上下文，2026年7月桂林的国内游客量预测为约1842.2万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "6月平季预测游客量为1547.4万人次。",
+            "reason": "根据上下文，2026年6月桂林的国内游客量预测为约1547.4万人次。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_GL_14",
+        "n_statements": 26,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "2026年11月桂林预测国内游客量约1400.0万人次。",
+            "reason": "上下文明确指出2026年11月桂林的预测国内游客量为约1400.0万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年11月桂林游客量同比增长+18.0%。",
+            "reason": "上下文明确指出2026年11月桂林的游客量同比增长为+18.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_BH_11",
+        "n_statements": 20,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "2026年1月北海的国内游客量约为453.0万人次。",
+            "reason": "根据上下文，2026年1月北海的预测国内游客量确实为约453.0万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年1月北海的国内游客量同比增长+22.0%。",
+            "reason": "上下文中明确指出2026年1月北海的国内游客量同比增长+22.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_BH_12",
+        "n_statements": 21,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_BH_13",
+        "n_statements": 31,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "2026年5月北海国内游客量约711.9万人次。",
+            "reason": "The context explicitly states that the predicted domestic tourist volume for May 2026 in Beihai is about 711.9 million visits.",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年5月北海国内游客量同比增长+22.0%。",
+            "reason": "The context explicitly states that the predicted domestic tourist volume for May 2026 in Beihai will grow by +22.0% year-over-year.",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_BH_14",
+        "n_statements": 18,
+        "n_data_claim": 3,
+        "n_data_claim_v1": 3,
+        "data_claim_statements": [
+          {
+            "statement": "预测2026年7月北海的国内游客量约为1003.1万人次。",
+            "reason": "文中直接提到了2026年7月的预计国内游客量为约1003.1万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年7月北海的国内游客量同比增长+22.0%。",
+            "reason": "文本中明确指出了2026年7月的国内游客量同比增长率为+22.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "6月的游客量约为744.3万人次。",
+            "reason": "文中直接给出了2026年6月的预计国内游客量为约744.3万人次。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_NN_10",
+        "n_statements": 25,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "2026年2月南宁国内游客量约1320.5万人次。",
+            "reason": "根据上下文，2026年2月南宁的预测国内游客量确实是约1320.5万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年2月南宁国内游客量同比增长+15.0%。",
+            "reason": "根据上下文，2026年2月南宁的国内游客量同比增长确实为+15.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_NN_11",
+        "n_statements": 24,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "2026年6月去南宁，根据预测数据，当月国内游客量约为1485.6万人次。",
+            "reason": "上下文明确提到2026年6月的预测国内游客量为约1485.6万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年6月的游客量同比增长预计为+15.0%。",
+            "reason": "上下文明确提到2026年6月的游客量同比增长预计为+15.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_NN_12",
+        "n_statements": 18,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "2026年10月南宁国内游客量约1898.3万人次。",
+            "reason": "上下文明确指出2026年10月南宁国内游客量约为1898.3万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年10月南宁国内游客量同比增长+15.0%。",
+            "reason": "上下文明确指出2026年10月南宁国内游客量同比增长为+15.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "B_01",
+        "n_statements": 27,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "桂林2026年7月预测国内游客量约1842.2万人次。",
+            "reason": "上下文明确指出桂林市2026年7月的预测国内游客量为约1842.2万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "桂林2026年7月同比增长+18.0%。",
+            "reason": "上下文明确指出桂林市2026年7月的同比增长率为+18.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "B_02",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_03",
+        "n_statements": 12,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "桂林4月的预测国内游客量约1989.5万人次，同比增长+18.0%。",
+            "reason": "上下文中明确指出桂林市2026年4月的预测国内游客量为约1989.5万人次，同比增长+18.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "只有南宁3月的数据，显示约1980.8万人次，属于次高峰，建议提前1-2周预订。",
+            "reason": "上下文确实提到了南宁市2026年3月的预测国内游客量约为1980.8万人次，且其季节性定位为次高峰，同时建议提前1-2周预订。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "B_04",
+        "n_statements": 15,
+        "n_data_claim": 5,
+        "n_data_claim_v1": 5,
+        "data_claim_statements": [
+          {
+            "statement": "桂林预计国内游客约2210.5万人次，同比增长18.0%，季节性定位为高峰期，含国庆黄金周与秋游高峰。",
+            "reason": "上下文明确提到桂林市2026年10月的旅游需求预测，包括国内游客量、同比增长率、季节性定位以及当月主要事件。",
+            "verdict": 1
+          },
+          {
+            "statement": "南宁预计约1898.3万人次，同比增长15.0%，定位次高峰。",
+            "reason": "上下文明确提到南宁市2026年10月的旅游需求预测，包括国内游客量、同比增长率和季节性定位。",
+            "verdict": 1
+          },
+          {
+            "statement": "北海预计约776.6万人次，同比增长22.0%，定位次高峰。",
+            "reason": "上下文明确提到北海市2026年10月的旅游需求预测，包括国内游客量、同比增长率和季节性定位。",
+            "verdict": 1
+          },
+          {
+            "statement": "从绝对客流看，北海约776.6万远低于桂林和南宁，是三者中相对最不挤的选择。",
+            "reason": "从绝对客流看，北海约776.6万人次远低于桂林的2210.5万人次和南宁的1898.3万人次。虽然北海的同比增长率最高，但其总游客量最少，因此可以推断北海相对最不拥挤。",
+            "verdict": 1
+          },
+          {
+            "statement": "需注意北海同比增速达22.0%，为三城最高，说明热度上升较快，仍建议提前1-2周预订。",
+            "reason": "上下文明确提到北海的同比增长率为22.0%，是三城中最高的，并且建议提前1-2周预订。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "B_05",
+        "n_statements": 27,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "根据现有预测数据，2026年8月桂林预计国内游客约1768.5万人次。",
+            "reason": "上下文明确提到2026年8月桂林市的国内游客量约为1768.5万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年8月桂林的游客数量同比增长18.0%。",
+            "reason": "上下文明确提到2026年8月桂林市的游客数量同比增长为+18.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "根据现有预测数据，2026年8月北海预计国内游客约1003.1万人次。",
+            "reason": "上下文明确提到2026年8月北海市的国内游客量约为1003.1万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年8月北海的游客数量同比增长22.0%。",
+            "reason": "上下文明确提到2026年8月北海市的游客数量同比增长为+22.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "B_06",
+        "n_statements": 22,
+        "n_data_claim": 3,
+        "n_data_claim_v1": 3,
+        "data_claim_statements": [
+          {
+            "statement": "北海预测客流约517.8万人次，同比增长22%。",
+            "reason": "根据上下文，北海市2026年3月的国内游客量确实预测为约517.8万人次，同比增长22.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "桂林预测约1400万人次。",
+            "reason": "根据上下文，桂林市2026年3月的国内游客量确实预测为约1400.0万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "南宁预测约1980.8万人次。",
+            "reason": "根据上下文，南宁市2026年3月的国内游客量确实预测为约1980.8万人次。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "B_07",
+        "n_statements": 21,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "预测桂林2026年12月国内游客量约1179.0万人次。",
+            "reason": "上下文明确指出桂林市2026年12月的国内游客量预测为约1179.0万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "桂林2026年12月的游客量同比增长+18.0%。",
+            "reason": "上下文明确提到桂林2026年12月的游客量同比增长为+18.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "B_08",
+        "n_statements": 23,
+        "n_data_claim": 5,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "根据现有预测数据，2026年5月桂林的国内游客量约2063.2万人次。",
+            "reason": "上下文明确提到2026年5月桂林的国内游客量约为2063.2万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年5月桂林的游客量同比增长+18.0%。",
+            "reason": "上下文明确提到2026年5月桂林的游客量同比增长为+18.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "根据现有预测数据，2026年5月北海的国内游客量约711.9万人次。",
+            "reason": "上下文明确提到2026年5月北海的国内游客量约为711.9万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年5月北海的游客量同比增长+22.0%。",
+            "reason": "上下文明确提到2026年5月北海的游客量同比增长为+22.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "北海4月预测为平季（约614.9万人次），性价比更高。",
+            "reason": "上下文提到北海4月为平季，且建议提前几天预订即可，但没有直接说明性价比更高。性价比是一个综合评价，不能仅凭这些信息得出结论。",
+            "verdict": 0
+          }
+        ]
+      },
+      {
+        "query_id": "B_09",
+        "n_statements": 13,
+        "n_data_claim": 1,
+        "n_data_claim_v1": 1,
+        "data_claim_statements": [
+          {
+            "statement": "3月南宁为次高峰（约1980.8万人次），北海为淡季（约517.8万人次），桂林为平季（约1400.0万人次）。",
+            "reason": "上下文明确给出了3月这三个城市的游客量及季节定位。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "B_10",
+        "n_statements": 24,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "桂林预计国内游客量约1768.5万人次。",
+            "reason": "文中明确提到桂林市2026年8月预测国内游客量约为1768.5万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "桂林同比增长+18.0%。",
+            "reason": "文中提到桂林市2026年8月的游客量同比增长为+18.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "南宁预计国内游客量约1898.3万人次。",
+            "reason": "文中明确提到南宁市2026年8月预测国内游客量约为1898.3万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "南宁同比增长+15.0%。",
+            "reason": "文中提到南宁市2026年8月的游客量同比增长为+15.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "B_11",
+        "n_statements": 24,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "桂林预测国内游客量约1842.2万人次。",
+            "reason": "上下文明确指出桂林市2026年7月的预测国内游客量为约1842.2万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "桂林同比增长+18.0%。",
+            "reason": "上下文明确指出桂林市2026年7月的同比增长率为+18.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "B_12",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_13",
+        "n_statements": 23,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "2026年8月桂林预计国内游客量约1768.5万人次。",
+            "reason": "根据上下文，2026年8月桂林预计国内游客量约为1768.5万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年8月桂林预计国内游客量同比增长18.0%。",
+            "reason": "根据上下文，2026年8月桂林预计国内游客量同比增长18.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "B_14",
+        "n_statements": 21,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "根据现有预测数据，2026年五一假期桂林的国内游客量约2063.2万人次。",
+            "reason": "上下文提到2026年5月桂林市的国内游客量约为2063.2万人次，并且当月主要事件包括五一假期。因此可以推断出这个数字涵盖了五一假期的游客量。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年五一假期桂林的国内游客量同比增长+18.0%。",
+            "reason": "上下文提到2026年5月桂林市的国内游客量同比增长为+18.0%，但没有具体说明这一增长是否仅针对五一假期。不过，由于五一假期是当月的主要事件之一，可以合理推测该增长率适用于整个五月，包括五一假期。",
+            "verdict": 1
+          },
+          {
+            "statement": "根据现有预测数据，2026年五一假期南宁的国内游客量约1568.2万人次。",
+            "reason": "上下文提到2026年5月南宁市的国内游客量约为1568.2万人次，并且当月主要事件包括五一假期。因此可以推断出这个数字涵盖了五一假期的游客量。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年五一假期南宁的国内游客量同比增长+15.0%。",
+            "reason": "上下文提到2026年5月南宁市的国内游客量同比增长为+15.0%，但没有具体说明这一增长是否仅针对五一假期。不过，由于五一假期是当月的主要事件之一，可以合理推测该增长率适用于整个五月，包括五一假期。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "B_15",
+        "n_statements": 25,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "预测2026年4月桂林的国内游客量约为1989.5万人次。",
+            "reason": "文中直接提到了2026年4月桂林市预计接待国内游客约1989.5万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年4月桂林的游客量同比增长18.0%。",
+            "reason": "文本中提到2026年4月桂林市游客量同比增长率为+18.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "B_16",
+        "n_statements": 27,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "根据现有预测数据，2026年11月桂林的国内游客量约1400万人次。",
+            "reason": "上下文明确提到2026年11月桂林的国内游客量约为1400.0万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年11月桂林的国内游客量同比增长18%。",
+            "reason": "上下文明确提到2026年11月桂林的国内游客量同比增长+18.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "根据现有预测数据，2026年11月南宁的国内游客量约2228.4万人次。",
+            "reason": "上下文明确提到2026年11月南宁的国内游客量约为2228.4万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年11月南宁的国内游客量同比增长15%。",
+            "reason": "上下文明确提到2026年11月南宁的国内游客量同比增长+15.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "B_17",
+        "n_statements": 15,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "桂林2026年3月和11月均为平季，预测国内游客量约1400万人次。",
+            "reason": "上下文中确实指出桂林在2026年3月和11月都是平季，并且预测的国内游客量都是约1400万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "南宁2026年3月为次高峰，预测约1980.8万人次。",
+            "reason": "上下文明确指出南宁2026年3月是次高峰，预测国内游客量约为1980.8万人次。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "B_18",
+        "n_statements": 26,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "桂林2026年2月预测国内游客量约1105.2万人次。",
+            "reason": "文中明确指出桂林市2026年2月的预测国内游客量约为1105.2万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "桂林2026年2月游客量同比增长+18.0%。",
+            "reason": "文中提到桂林市2026年2月的游客量同比增长率为+18.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "南宁2026年2月预测国内游客量约1320.5万人次。",
+            "reason": "文中明确指出南宁市2026年2月的预测国内游客量约为1320.5万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "南宁2026年2月游客量同比增长+15.0%。",
+            "reason": "文中提到南宁市2026年2月的游客量同比增长率为+15.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "B_19",
+        "n_statements": 23,
+        "n_data_claim": 3,
+        "n_data_claim_v1": 3,
+        "data_claim_statements": [
+          {
+            "statement": "桂林2026年6月（预测数据）国内游客量约1547.4万人次。",
+            "reason": "上下文直接给出了这一具体数字。",
+            "verdict": 1
+          },
+          {
+            "statement": "桂林2026年6月同比增长+18.0%。",
+            "reason": "增长百分比也在上下文中被明确指出。",
+            "verdict": 1
+          },
+          {
+            "statement": "南宁2026年3月约1980.8万人次。",
+            "reason": "这个数字在上下文中被明确给出。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "B_20",
+        "n_statements": 25,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "桂林2026年11月预测国内游客量约1400万人次。",
+            "reason": "文中明确指出桂林2026年11月的预测国内游客量为约1400.0万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "桂林2026年11月同比增长18%。",
+            "reason": "文中提到桂林2026年11月的游客量同比增长+18.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "南宁2026年11月预测国内游客量约2228.4万人次。",
+            "reason": "文中明确指出南宁2026年11月的预测国内游客量为约2228.4万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "南宁2026年11月同比增长15%。",
+            "reason": "文中提到南宁2026年11月的游客量同比增长+15.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "B_21",
+        "n_statements": 19,
+        "n_data_claim": 1,
+        "n_data_claim_v1": 1,
+        "data_claim_statements": [
+          {
+            "statement": "从3月数据看，南宁客流约1980.8万人次，明显高于桂林约1400.0万人次。",
+            "reason": "上下文明确提供了3月的南宁和桂林的游客量数据，南宁约为1980.8万人次，桂林约为1400.0万人次。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "B_22",
+        "n_statements": 19,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_23",
+        "n_statements": 26,
+        "n_data_claim": 3,
+        "n_data_claim_v1": 3,
+        "data_claim_statements": [
+          {
+            "statement": "桂林在2026年4月的预测国内游客量约为1989.5万人次。",
+            "reason": "文中明确指出2026年4月桂林的预测国内游客量为约1989.5万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "桂林在2026年4月的游客量同比增长为+18.0%。",
+            "reason": "文中提到2026年4月桂林的游客量同比增长率为+18.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "仅有北海在2026年3月的数据：约517.8万人次，属于淡季，游客少、价格实惠。",
+            "reason": "文中确实提到了北海2026年3月的预测数据，以及其作为淡季的特点。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "B_24",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "B_25",
+        "n_statements": 25,
+        "n_data_claim": 3,
+        "n_data_claim_v1": 3,
+        "data_claim_statements": [
+          {
+            "statement": "南宁预测国内游客量约1980.8万人次，同比增长+15.0%。",
+            "reason": "该信息直接来源于上下文中的数据。",
+            "verdict": 1
+          },
+          {
+            "statement": "桂林预测约1400.0万人次，同比增长+18.0%。",
+            "reason": "该信息直接来源于上下文中的数据。",
+            "verdict": 1
+          },
+          {
+            "statement": "北海预测约517.8万人次，同比增长+22.0%。",
+            "reason": "该信息直接来源于上下文中的数据。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "B_26",
+        "n_statements": 26,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "2026年8月南宁国内游客量约1898.3万人次。",
+            "reason": "The context explicitly states that the predicted domestic tourist volume for Nanning in August 2026 is about 1898.3 million person-trips.",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年8月南宁国内游客量同比增长+15.0%。",
+            "reason": "The context clearly mentions that the year-on-year growth rate for Nanning in August 2026 is +15.0%.",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年8月北海预测游客量约1003.1万人次。",
+            "reason": "The context explicitly states that the predicted domestic tourist volume for Beihai in August 2026 is about 1003.1 million person-trips.",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年8月北海预测游客量同比增长+22.0%。",
+            "reason": "The context clearly mentions that the year-on-year growth rate for Beihai in August 2026 is +22.0%.",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "C_01",
+        "n_statements": 18,
+        "n_data_claim": 6,
+        "n_data_claim_v1": 6,
+        "data_claim_statements": [
+          {
+            "statement": "2026年4月预测国内游客量约1989.5万人次。",
+            "reason": "直接从给定的信息中提到2026年4月预测国内游客量为约1989.5万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年4月同比增长+18.0%。",
+            "reason": "信息明确指出2026年4月的同比增长率为+18.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年10月预测国内游客量约2210.5万人次。",
+            "reason": "直接从给定的信息中提到2026年10月预测国内游客量为约2210.5万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年10月同比增长+18.0%。",
+            "reason": "信息明确指出2026年10月的同比增长率为+18.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "10月比4月多约221万人次。",
+            "reason": "通过计算2026年10月（2210.5万）与4月（1989.5万）的差值，确实约为221万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "11月预测游客量约1400万人次。",
+            "reason": "直接从给定的信息中提到2026年11月预测国内游客量为约1400万人次。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "C_02",
+        "n_statements": 25,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "根据现有预测数据，北海2026年7月的国内游客量约1003.1万人次。",
+            "reason": "上下文明确指出2026年7月的国内游客量约为1003.1万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "北海2026年7月的国内游客量同比增长+22.0%。",
+            "reason": "上下文明确指出2026年7月的国内游客量同比增长为+22.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "根据现有预测数据，北海2026年8月的国内游客量同样约1003.1万人次。",
+            "reason": "上下文明确指出2026年8月的国内游客量约为1003.1万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "北海2026年8月的国内游客量同比增长+22.0%。",
+            "reason": "上下文明确指出2026年8月的国内游客量同比增长为+22.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "C_03",
+        "n_statements": 22,
+        "n_data_claim": 5,
+        "n_data_claim_v1": 5,
+        "data_claim_statements": [
+          {
+            "statement": "2026年11月的国内游客量预计约为2228.4万人次。",
+            "reason": "上下文明确指出2026年11月的国内游客量预测为约2228.4万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年11月的国内游客量同比增长率为15.0%。",
+            "reason": "上下文明确提到2026年11月的国内游客量同比增长率为+15.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年3月的国内游客量预计约为1980.8万人次。",
+            "reason": "上下文明确指出2026年3月的国内游客量预测为约1980.8万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年3月的国内游客量同比增长率为15.0%。",
+            "reason": "上下文明确提到2026年3月的国内游客量同比增长率为+15.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "从数据看，2026年11月的客流比3月多出约247.6万人次。",
+            "reason": "通过计算2228.4万人次（11月）- 1980.8万人次（3月）= 247.6万人次，可以得出这个结论。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "C_04",
+        "n_statements": 16,
+        "n_data_claim": 3,
+        "n_data_claim_v1": 3,
+        "data_claim_statements": [
+          {
+            "statement": "4月约有1989.5万人次，同比增加18.0%，期间包括清明假期和油菜花季。",
+            "reason": "上下文明确指出4月的国内游客量约为1989.5万人次，同比增长18.0%，并且提到当月主要事件包括清明假期和阳朔油菜花季。",
+            "verdict": 1
+          },
+          {
+            "statement": "5月约有2063.2万人次，同比增加18.0%，期间包括五一假期和研学游高峰。",
+            "reason": "上下文明确指出5月的国内游客量约为2063.2万人次，同比增长18.0%，并且提到当月主要事件包括五一假期和研学游高峰。",
+            "verdict": 1
+          },
+          {
+            "statement": "10月约有2210.5万人次，同比增加18.0%，期间包括国庆黄金周和秋游高峰。",
+            "reason": "上下文明确指出10月的国内游客量约为2210.5万人次，同比增长18.0%，并且提到当月主要事件包括国庆黄金周和秋游高峰。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "C_07",
+        "n_statements": 23,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "9月的国内游客量预测约为1400.0万人次。",
+            "reason": "文中明确指出2026年9月的国内游客量预测为约1400.0万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "9月的国内游客量同比增长预计为+18.0%。",
+            "reason": "文中明确指出2026年9月的国内游客量同比增长预计为+18.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "C_08",
+        "n_statements": 20,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "预测国内游客量约1003.1万人次。",
+            "reason": "上下文提到2026年8月和7月的预测国内游客量均为约1003.1万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "同比增长+22.0%。",
+            "reason": "上下文明确指出2026年8月、7月和9月的同比增长率都是+22.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "C_09",
+        "n_statements": 20,
+        "n_data_claim": 3,
+        "n_data_claim_v1": 3,
+        "data_claim_statements": [
+          {
+            "statement": "6月为平季，预测国内游客量约1485.6万人次，同比增长15.0%。",
+            "reason": "根据上下文，6月确实被定位为平季，预测的国内游客量和同比增长率也与陈述一致。",
+            "verdict": 1
+          },
+          {
+            "statement": "11月为高峰期，预测游客量约2228.4万人次，同比增长15.0%。",
+            "reason": "根据上下文，11月确实被定位为高峰期，预测的国内游客量和同比增长率也与陈述一致。",
+            "verdict": 1
+          },
+          {
+            "statement": "3月为次高峰，预测游客量约1980.8万人次，同比增长15.0%。",
+            "reason": "根据上下文，3月确实被定位为次高峰，预测的国内游客量和同比增长率也与陈述一致。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "C_10",
+        "n_statements": 22,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "预测显示7月、8月国内游客量均约1003.1万人次。",
+            "reason": "文中直接提到了7月和8月的预测国内游客量均为约1003.1万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "与前一年相比，7月、8月游客量增长了22.0%。",
+            "reason": "对于7月和8月，文中明确指出了同比增长率为+22.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "预测数据显示11月国内游客量约为517.8万人次。",
+            "reason": "文中直接给出了11月的预测国内游客量为约517.8万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "与前一年相比，11月游客量增长了22.0%。",
+            "reason": "文中提到11月的同比增长率也是+22.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "C_11",
+        "n_statements": 20,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "南宁2026年9月预测国内游客量约1568.2万人次。",
+            "reason": "文中明确指出南宁市2026年9月的预测国内游客量为约1568.2万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "南宁2026年9月同比增长+15.0%。",
+            "reason": "文中提到南宁市2026年9月的国内游客量同比增长率为+15.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "C_12",
+        "n_statements": 11,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "2026年8月为次高峰，预测国内游客量约1768.5万人次，同比增长+18.0%。",
+            "reason": "根据上下文，2026年8月被定位为次高峰，预测的国内游客量确实是约1768.5万人次，同比增长+18.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年10月为高峰期，预测国内游客量约2210.5万人次，同比增长+18.0%。",
+            "reason": "根据上下文，2026年10月被定位为高峰期，预测的国内游客量确实是约2210.5万人次，同比增长+18.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "若怕人多、想省心，选8月。客流比10月少约440万人次，预订压力小，提前1-2周即可。",
+            "reason": "上下文提供了8月和10月的游客量数据，8月确实比10月少约440万人次，且建议提前1-2周预订，这表明8月相对更轻松。",
+            "verdict": 1
+          },
+          {
+            "statement": "如果时间灵活，9月是平季，预测客流约1400万人次，性价比最高，提前几天预订即可（依据预测数据）。",
+            "reason": "上下文明确指出2026年9月为平季，预测国内游客量约1400万人次，且建议提前几天预订，性价比高。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "C_13",
+        "n_statements": 20,
+        "n_data_claim": 5,
+        "n_data_claim_v1": 5,
+        "data_claim_statements": [
+          {
+            "statement": "2026年2月的国内游客量预计约为550.1万人次。",
+            "reason": "上下文直接给出了2026年2月的国内游客量预测数字。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年2月的国内游客量同比增长22.0%。",
+            "reason": "上下文明确提到2026年2月的国内游客量同比增长率为+22.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年6月的国内游客量预计约为744.3万人次。",
+            "reason": "上下文直接给出了2026年6月的国内游客量预测数字。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年6月的国内游客量同比增长22.0%。",
+            "reason": "上下文明确提到2026年6月的国内游客量同比增长率为+22.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "6月的客流比2月多约200万人次。",
+            "reason": "上下文分别给出了6月和2月的游客量预测，通过计算可以得出6月比2月多约200万人次。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "C_14",
+        "n_statements": 16,
+        "n_data_claim": 3,
+        "n_data_claim_v1": 3,
+        "data_claim_statements": [
+          {
+            "statement": "2026年3月，桂林预计接待约1400万人次，同比增长18%，属于平季。",
+            "reason": "根据上下文，3月的预测国内游客量为约1400.0万人次，同比增长+18.0%，且季节性定位为平季。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年4月，桂林预计接待约1989.5万人次，同比增长18%，属于高峰期。",
+            "reason": "根据上下文，4月的预测国内游客量为约1989.5万人次，同比增长+18.0%，且季节性定位为高峰期。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年5月，桂林预计接待约2063.2万人次，同比增长18%，属于高峰期。",
+            "reason": "根据上下文，5月的预测国内游客量为约2063.2万人次，同比增长+18.0%，且季节性定位为高峰期。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "C_15",
+        "n_statements": 12,
+        "n_data_claim": 3,
+        "n_data_claim_v1": 3,
+        "data_claim_statements": [
+          {
+            "statement": "3月（淡季）：预测国内游客量约517.8万人次，同比增长22.0%。",
+            "reason": "该信息在上下文中明确给出。",
+            "verdict": 1
+          },
+          {
+            "statement": "6月（次高峰）：预测约744.3万人次，同比增长22.0%。",
+            "reason": "该信息在上下文中明确给出。",
+            "verdict": 1
+          },
+          {
+            "statement": "7月（高峰期）：预测约1003.1万人次，同比增长22.0%。",
+            "reason": "该信息在上下文中明确给出。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "C_16",
+        "n_statements": 23,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "2026年2月的游客数量约为1105.2万人次。",
+            "reason": "上下文明确指出2026年2月的国内游客量约为1105.2万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年7月的游客数量约为1842.2万人次。",
+            "reason": "上下文明确指出2026年7月的国内游客量约为1842.2万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年8月的游客数量约为1768.5万人次。",
+            "reason": "上下文明确指出2026年8月的国内游客量约为1768.5万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "7、8月虽为次高峰，但客流基数大，均超过1700万人次。",
+            "reason": "上下文明确指出7月和8月的游客数量分别为1842.2万人次和1768.5万人次，均超过1700万人次。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "C_17",
+        "n_statements": 15,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "7—8月属于高峰时段，预测国内游客量约1003.1万人次，同比增长22.0%，属暑期亲子游与滨海避暑高峰。",
+            "reason": "上下文明确指出7月和8月的游客量均为约1003.1万人次，同比增长22.0%，并且提到主要事件包括暑假亲子游和滨海避暑高峰。",
+            "verdict": 1
+          },
+          {
+            "statement": "12月属于淡季，预测游客量约453.0万人次，同比增长22.0%。",
+            "reason": "上下文明确指出12月为淡季，游客量约为453.0万人次，同比增长22.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "C_18",
+        "n_statements": 20,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "2026年1月预测国内游客量约1237.9万人次。",
+            "reason": "上下文明确指出2026年1月预测国内游客量约为1237.9万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年1月同比增长+15.0%。",
+            "reason": "上下文明确指出2026年1月同比增长+15.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年5月约1568.2万人次。",
+            "reason": "上下文明确指出2026年5月预测国内游客量约为1568.2万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年12月约1650.8万人次。",
+            "reason": "上下文明确指出2026年12月预测国内游客量约为1650.8万人次。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "C_19",
+        "n_statements": 31,
+        "n_data_claim": 6,
+        "n_data_claim_v1": 6,
+        "data_claim_statements": [
+          {
+            "statement": "根据现有预测数据，2026年桂林4月的国内游客量约1989.5万人次。",
+            "reason": "上下文明确提到2026年4月桂林的国内游客量约为1989.5万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年桂林4月的游客量同比增长18.0%。",
+            "reason": "上下文明确提到2026年4月桂林的游客量同比增长18.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年桂林5月的国内游客量约2063.2万人次。",
+            "reason": "上下文明确提到2026年5月桂林的国内游客量约为2063.2万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年桂林5月的游客量同比增长18.0%。",
+            "reason": "上下文明确提到2026年5月桂林的游客量同比增长18.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年桂林7月的国内游客量约1842.2万人次。",
+            "reason": "上下文明确提到2026年7月桂林的国内游客量约为1842.2万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年桂林7月的游客量同比增长18.0%。",
+            "reason": "上下文明确提到2026年7月桂林的游客量同比增长18.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "C_20",
+        "n_statements": 16,
+        "n_data_claim": 3,
+        "n_data_claim_v1": 3,
+        "data_claim_statements": [
+          {
+            "statement": "2026年桂林4月的国内游客量预测约为1989.5万人次，同比增长18.0%，属于高峰期。",
+            "reason": "根据上下文，确实提到2026年4月桂林的国内游客量预测为约1989.5万人次，同比增长18.0%，且季节性定位为高峰期。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年桂林11月的国内游客量预测约为1400.0万人次，同比增长18.0%，属于平季。",
+            "reason": "根据上下文，确实提到2026年11月桂林的国内游客量预测为约1400.0万人次，同比增长18.0%，且季节性定位为平季。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年桂林1月的国内游客量预测约为958.0万人次，同比增长18.0%，属于淡季。",
+            "reason": "根据上下文，确实提到2026年1月桂林的国内游客量预测为约958.0万人次，同比增长18.0%，且季节性定位为淡季。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "D_01",
+        "n_statements": 30,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_02",
+        "n_statements": 38,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_03",
+        "n_statements": 26,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_04",
+        "n_statements": 26,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_05",
+        "n_statements": 26,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "2月预测国内游客量约550.1万人次。",
+            "reason": "文中明确提到2月预测国内游客量: 约 550.1 万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "1月预测国内游客量约453.0万人次。",
+            "reason": "文中明确提到1月预测国内游客量: 约 453.0 万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "11月预测国内游客量约517.8万人次。",
+            "reason": "文中明确提到11月预测国内游客量: 约 517.8 万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "同比均增长约22.0%。",
+            "reason": "文中提到1月、2月和11月的同比增长均为 +22.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "D_06",
+        "n_statements": 27,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "根据预测数据，2026年3月南宁预计接待国内游客约1980.8万人次。",
+            "reason": "文中提供了这一具体的预测数字。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年3月南宁接待国内游客数量同比增长+15.0%。",
+            "reason": "文中给出了这个增长百分比。",
+            "verdict": 1
+          },
+          {
+            "statement": "2月预计接待国内游客约1320.5万人次。",
+            "reason": "文中提供了这一具体的预测数字。",
+            "verdict": 1
+          },
+          {
+            "statement": "9月预计接待国内游客约1568.2万人次。",
+            "reason": "文中提供了这一具体的预测数字。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "D_07",
+        "n_statements": 33,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "11月预测国内游客量约1400万人次。",
+            "reason": "文中明确指出'预测国内游客量: 约 1400.0 万人次'。",
+            "verdict": 1
+          },
+          {
+            "statement": "11月同比+18%。",
+            "reason": "文中明确指出'同比增长 +18.0%'。",
+            "verdict": 1
+          },
+          {
+            "statement": "1月预测约958万人次。",
+            "reason": "文中明确指出'预测国内游客量: 约 958.0 万人次'。",
+            "verdict": 1
+          },
+          {
+            "statement": "12月预测约1179万人次。",
+            "reason": "文中明确指出'预测国内游客量: 约 1179.0 万人次'。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "D_08",
+        "n_statements": 29,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_09",
+        "n_statements": 39,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "预计国内游客量约1989.5万人次。",
+            "reason": "上下文提到2026年4月预测国内游客量约1989.5万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "游客量同比增长18.0%。",
+            "reason": "上下文提到2026年4月游客量同比增长+18.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "预计各约1400.0万人次。",
+            "reason": "上下文提到2026年9月和11月预测国内游客量均为约1400.0万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "游客量同比增长18.0%。",
+            "reason": "上下文提到2026年9月和11月游客量同比增长+18.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "D_10",
+        "n_statements": 16,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "根据预测数据，北海2026年7月和8月为旅游高峰期，国内游客量均约为1003.1万人次，同比增长22.0%。",
+            "reason": "文中明确给出了7月和8月的数据，与该陈述完全一致。",
+            "verdict": 1
+          },
+          {
+            "statement": "11月为淡季，游客数量约为517.8万人次，游客较少且价格实惠，适合深度游和摄影。",
+            "reason": "文中明确指出了11月为淡季，游客数量及特点。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "D_11",
+        "n_statements": 31,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "2026年7月和8月预计国内游客量均约1003.1万人次。",
+            "reason": "上下文明确指出2026年7月和8月的预测国内游客量均为约1003.1万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年7月和8月的游客量同比增长+22.0%。",
+            "reason": "上下文提到2026年7月和8月的游客量同比增长均为+22.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年11月预测游客量约517.8万人次。",
+            "reason": "上下文明确指出2026年11月的预测国内游客量为约517.8万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年11月的游客量同比增长同样为+22.0%。",
+            "reason": "上下文提到2026年11月的游客量同比增长为+22.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "D_12",
+        "n_statements": 38,
+        "n_data_claim": 3,
+        "n_data_claim_v1": 3,
+        "data_claim_statements": [
+          {
+            "statement": "2026年1月预计国内游客约453.0万人次。",
+            "reason": "文中提到'预测国内游客量: 约 453.0 万人次'。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年7月预计国内游客约1003.1万人次。",
+            "reason": "文中提到'预测国内游客量: 约 1003.1 万人次'。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年8月预计国内游客约1003.1万人次。",
+            "reason": "文中提到'预测国内游客量: 约 1003.1 万人次'。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "D_13",
+        "n_statements": 34,
+        "n_data_claim": 6,
+        "n_data_claim_v1": 6,
+        "data_claim_statements": [
+          {
+            "statement": "若计划2026年11月前往南宁，预测国内游客量约为2228.4万人次。",
+            "reason": "文中明确提到2026年11月预测国内游客量约为2228.4万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年11月的游客量同比增长15.0%。",
+            "reason": "文中明确提到2026年11月游客量同比增长+15.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "若计划2026年12月前往南宁，预测游客量约为1650.8万人次。",
+            "reason": "文中明确提到2026年12月预测国内游客量约为1650.8万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年12月的游客量同比增加15.0%。",
+            "reason": "文中明确提到2026年12月游客量同比增长+15.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "若计划2026年1月前往南宁，预测游客量约为1237.9万人次。",
+            "reason": "文中明确提到2026年1月预测国内游客量约为1237.9万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年1月的游客量同比增加15.0%。",
+            "reason": "文中明确提到2026年1月游客量同比增长+15.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "D_14",
+        "n_statements": 13,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "D_15",
+        "n_statements": 41,
+        "n_data_claim": 3,
+        "n_data_claim_v1": 3,
+        "data_claim_statements": [
+          {
+            "statement": "若计划2026年4月前往，据预测当月国内游客量约1733.2万人次。",
+            "reason": "文中明确提到“【南宁市 2026年4月旅游需求预测】\\n预测国内游客量: 约 1733.2 万人次”。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年5月约1568.2万人次。",
+            "reason": "文中明确提到“【南宁市 2026年5月旅游需求预测】\\n预测国内游客量: 约 1568.2 万人次”。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年11月约2228.4万人次。",
+            "reason": "文中明确提到“【南宁市 2026年11月旅游需求预测】\\n预测国内游客量: 约 2228.4 万人次”。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "E_01",
+        "n_statements": 18,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_02",
+        "n_statements": 19,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "目前只有北海2026年6月整月的预测：国内游客量约744.3万人次。",
+            "reason": "上下文确实提供了2026年6月整月的预测数据，即国内游客量约为744.3万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "北海2026年6月的国内游客量同比增长+22.0%。",
+            "reason": "上下文明确指出2026年6月的国内游客量同比增长为+22.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "E_03",
+        "n_statements": 21,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "有南宁2026年6月（平季）的预测——国内游客量约1485.6万人次。",
+            "reason": "上下文明确提到南宁2026年6月的国内游客量约为1485.6万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "南宁2026年6月的游客量同比增长15.0%。",
+            "reason": "上下文明确提到南宁2026年6月的游客量同比增长15.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "E_04",
+        "n_statements": 10,
+        "n_data_claim": 3,
+        "n_data_claim_v1": 3,
+        "data_claim_statements": [
+          {
+            "statement": "2026年1月预测国内游客量约958.0万人次，同比增长+18.0%。",
+            "reason": "上下文直接给出了这一具体预测数据。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年2月预测国内游客量约1105.2万人次，同比增长+18.0%。",
+            "reason": "上下文直接给出了这一具体预测数据。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年12月预测国内游客量约1179.0万人次，同比增长+18.0%。",
+            "reason": "上下文直接给出了这一具体预测数据。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "E_05",
+        "n_statements": 17,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "根据预测，2026年3月南宁国内游客量约1980.8万人次。",
+            "reason": "上下文明确指出2026年3月南宁预计接待国内游客约1980.8万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年3月南宁国内游客量同比增加15.0%。",
+            "reason": "上下文也指出了2026年3月南宁国内游客量同比增长率为+15.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年6月为平季，游客量约1485.6万人次。",
+            "reason": "上下文显示2026年6月被定为平季，且预计接待国内游客约1485.6万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年12月也为平季，游客量约1650.8万人次。",
+            "reason": "根据上下文，2026年12月同样被定义为平季，预计接待国内游客约1650.8万人次。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "E_06",
+        "n_statements": 21,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "北海2026年8月预测国内游客量约1003.1万人次。",
+            "reason": "上下文明确提到2026年8月的预测国内游客量为约1003.1万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "北海2026年8月的国内游客量同比增长+22.0%。",
+            "reason": "上下文明确提到2026年8月的国内游客量同比增长+22.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "E_07",
+        "n_statements": 11,
+        "n_data_claim": 3,
+        "n_data_claim_v1": 3,
+        "data_claim_statements": [
+          {
+            "statement": "2026年5月桂林国内游客量约2063.2万人次，同比增加18.0%，定位为高峰期。",
+            "reason": "根据上下文，桂林市2026年5月的预测国内游客量确实是约2063.2万人次，同比增长18.0%，且季节性定位为高峰期。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年5月北海国内游客量约711.9万人次，同比增加22.0%，定位为次高峰。",
+            "reason": "根据上下文，北海市2026年5月的预测国内游客量确实是约711.9万人次，同比增长22.0%，且季节性定位为次高峰。",
+            "verdict": 1
+          },
+          {
+            "statement": "按预测，北海5月仅711.9万人次，人流适中，海边体验性价比不错。",
+            "reason": "根据上下文，北海市2026年5月的预测国内游客量确实是约711.9万人次，且出行建议关键字提到人流适中，可以推断海边体验性价比较高。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "E_08",
+        "n_statements": 24,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "6月国内游客量约1485.6万人次。",
+            "reason": "文中明确指出2026年6月预测国内游客量约为1485.6万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "6月同比增长+15.0%。",
+            "reason": "文中提到2026年6月国内游客量同比增长率为+15.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "9月国内游客量约1568.2万人次。",
+            "reason": "文中明确指出2026年9月预测国内游客量约为1568.2万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "9月同比增长+15.0%。",
+            "reason": "文中提到2026年9月国内游客量同比增长率为+15.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "E_09",
+        "n_statements": 15,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "国内游客量约1989.5万人次。",
+            "reason": "文本中明确提到2026年4月的国内游客量约为1989.5万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "同比增长18.0%。",
+            "reason": "文本中明确提到2026年4月的同比增长率为18.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "若行程灵活，3月为平季（约1400万人次），性价比更高，提前几天预订即可。",
+            "reason": "文本中确实提到3月为平季，国内游客量约为1400万人次，性价比较高，提前几天预订即可。",
+            "verdict": 1
+          },
+          {
+            "statement": "8月为次高峰（约1768.5万人次），建议提前1-2周预订。",
+            "reason": "文本中明确提到8月为次高峰，国内游客量约为1768.5万人次，建议提前1-2周预订。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "E_10",
+        "n_statements": 24,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_11",
+        "n_statements": 16,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "E_12",
+        "n_statements": 17,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "参考已覆盖时段：桂林6月约1547.4万人次，同比增加18.0%，属于平季，性价比高。",
+            "reason": "上下文提供了桂林6月的数据，并描述了其为平季且性价比较高。",
+            "verdict": 1
+          },
+          {
+            "statement": "北海3月约517.8万人次，同比增加22.0%，属于淡季，游客少、价格实惠。",
+            "reason": "上下文提供了北海3月的数据，并描述了其为淡季且游客较少、价格实惠。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "F_01",
+        "n_statements": 22,
+        "n_data_claim": 1,
+        "n_data_claim_v1": 1,
+        "data_claim_statements": [
+          {
+            "statement": "预计国内游客量约2063.2万人次，同比增长18.0%。",
+            "reason": "上下文明确提到2026年5月的国内游客量预测为约2063.2万人次，同比增长18.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "F_02",
+        "n_statements": 16,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_03",
+        "n_statements": 20,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "2026年7月南宁国内游客量约1815.7万人次。",
+            "reason": "根据上下文，2026年7月南宁市的预测国内游客量确实是约1815.7万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年7月南宁国内游客量同比增长+15.0%。",
+            "reason": "根据上下文，2026年7月南宁市的预测国内游客量同比增长确实为+15.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "F_04",
+        "n_statements": 27,
+        "n_data_claim": 4,
+        "n_data_claim_v1": 4,
+        "data_claim_statements": [
+          {
+            "statement": "2026年1月国内游客量约958.0万人次。",
+            "reason": "预测显示2026年1月国内游客量约为958.0万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年1月游客量同比增长18.0%。",
+            "reason": "预测显示2026年1月游客量同比增长为+18.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年2月预测约1105.2万人次。",
+            "reason": "预测显示2026年2月国内游客量约为1105.2万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年12月预测约1179.0万人次。",
+            "reason": "预测显示2026年12月国内游客量约为1179.0万人次。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "F_05",
+        "n_statements": 17,
+        "n_data_claim": 3,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "2026年11月桂林预测国内游客量约1400.0万人次，同比增长+18.0%。",
+            "reason": "根据提供的信息，2026年11月桂林市的国内游客量预测确实是约1400.0万人次，同比增长+18.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年6月桂林预测国内游客量约1547.4万人次，同比增长+18.0%。",
+            "reason": "根据提供的信息，2026年6月桂林市的国内游客量预测确实是约1547.4万人次，同比增长+18.0%。",
+            "verdict": 1
+          },
+          {
+            "statement": "11月客流比6月少约147万人次，且无假期叠加，更适合8人团队错峰出行、住宿和包车都更好谈。",
+            "reason": "虽然11月的游客量确实比6月少约147万人次，且没有假期叠加，但是否更适合8人团队错峰出行、住宿和包车都更好谈，这是基于推测而不是直接从文本中得出的结论。",
+            "verdict": 0
+          }
+        ]
+      },
+      {
+        "query_id": "F_06",
+        "n_statements": 18,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "2026年暑假桂林国内游客量在7月约1842.2万人次，在8月约1768.5万人次。",
+            "reason": "根据上下文，2026年7月的预测国内游客量为约1842.2万人次，8月的预测国内游客量为约1768.5万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年7月和8月的游客量均为次高峰，同比增长约18%。",
+            "reason": "上下文明确指出7月和8月的季节性定位都是次高峰，并且同比增长率均为+18.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "F_07",
+        "n_statements": 39,
+        "n_data_claim": 3,
+        "n_data_claim_v1": 3,
+        "data_claim_statements": [
+          {
+            "statement": "若计划暑假（7—8月）前往，根据预测数据，桂林2026年7月国内游客量约1842.2万人次。",
+            "reason": "文中明确提到2026年7月国内游客量约1842.2万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "8月约1768.5万人次。",
+            "reason": "文中明确提到2026年8月国内游客量约1768.5万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "若4月出行，预测约1989.5万人次。",
+            "reason": "文中明确提到2026年4月国内游客量约1989.5万人次。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "F_08",
+        "n_statements": 28,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "F_09",
+        "n_statements": 20,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      }
+    ]
+  }
+}

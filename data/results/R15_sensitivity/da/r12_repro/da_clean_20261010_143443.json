@@ -1,0 +1,3277 @@
+{
+  "meta": {
+    "in": "data/results/comparison_20260429_000030.json",
+    "forecasts": "data/forecasts.json",
+    "system": "SystemC_CA_ForecastRAG",
+    "noise": null,
+    "clean_in": null,
+    "forecasts_abs": "/root/autodl-tmp/rag_prototype/data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "in_sha256": "2e8a4e7121786243b46b5d691847ed8a4392b827ecb32f254c18b796de084134",
+    "in_data_inputs": null,
+    "clean_in_sha256": null,
+    "binding_check": "skipped_no_data_inputs"
+  },
+  "summary": {
+    "A": {
+      "n": 18,
+      "status_counts": {
+        "ok": 13,
+        "no_target_month": 3,
+        "retrieval_miss": 2
+      },
+      "n_scored": 13,
+      "DA": 1.0,
+      "DA_follow": 1.0,
+      "DA_clean": 1.0,
+      "n_claims_scorable": 0,
+      "claim_DA": null,
+      "claim_DA_clean": null,
+      "n_near_tie_excluded": 0,
+      "label_only": 0,
+      "n_scored_clr": 9,
+      "DA_clr": 1.0,
+      "DA_clean_clr": 1.0,
+      "data_flip_rate_scored": 0.0,
+      "retrieval_miss_rate": 0.1111111111111111,
+      "null_rate": 0.0,
+      "response_change_rate": null,
+      "rho": null,
+      "data_flip_rate_paired": null,
+      "n_paired": 0,
+      "null_reasons": {
+        "claim_DA": "无可评分主张（A 类不定义主张指标）",
+        "claim_DA_clean": "无可评分主张（A 类不定义主张指标）",
+        "data_flip_rate_paired": "未提供 clean 配对",
+        "response_change_rate": "未提供 clean 配对",
+        "rho": "未提供 clean 配对"
+      }
+    },
+    "ALL": {
+      "n": 33,
+      "status_counts": {
+        "ok": 20,
+        "no_target_month": 3,
+        "retrieval_miss": 9,
+        "spec_open": 1
+      },
+      "n_scored": 20,
+      "DA": 0.95,
+      "DA_follow": 0.95,
+      "DA_clean": 0.95,
+      "n_claims_scorable": 33,
+      "claim_DA": 0.9696969696969697,
+      "claim_DA_clean": 0.9696969696969697,
+      "n_near_tie_excluded": 3,
+      "label_only": 0,
+      "n_scored_clr": 15,
+      "DA_clr": 0.9333333333333333,
+      "DA_clean_clr": 0.9333333333333333,
+      "data_flip_rate_scored": 0.0,
+      "retrieval_miss_rate": 0.2727272727272727,
+      "null_rate": 0.0,
+      "response_change_rate": null,
+      "rho": null,
+      "data_flip_rate_paired": null,
+      "n_paired": 0,
+      "null_reasons": {
+        "data_flip_rate_paired": "未提供 clean 配对",
+        "response_change_rate": "未提供 clean 配对",
+        "rho": "未提供 clean 配对"
+      }
+    },
+    "B": {
+      "n": 9,
+      "status_counts": {
+        "retrieval_miss": 5,
+        "ok": 4
+      },
+      "n_scored": 4,
+      "DA": 0.75,
+      "DA_follow": 0.75,
+      "DA_clean": 0.75,
+      "n_claims_scorable": 22,
+      "claim_DA": 0.9545454545454546,
+      "claim_DA_clean": 0.9545454545454546,
+      "n_near_tie_excluded": 1,
+      "label_only": 0,
+      "n_scored_clr": 4,
+      "DA_clr": 0.75,
+      "DA_clean_clr": 0.75,
+      "data_flip_rate_scored": 0.0,
+      "retrieval_miss_rate": 0.5555555555555556,
+      "null_rate": 0.0,
+      "response_change_rate": null,
+      "rho": null,
+      "data_flip_rate_paired": null,
+      "n_paired": 0,
+      "null_reasons": {
+        "data_flip_rate_paired": "未提供 clean 配对",
+        "response_change_rate": "未提供 clean 配对",
+        "rho": "未提供 clean 配对"
+      }
+    },
+    "C": {
+      "n": 6,
+      "status_counts": {
+        "ok": 3,
+        "retrieval_miss": 2,
+        "spec_open": 1
+      },
+      "n_scored": 3,
+      "DA": 1.0,
+      "DA_follow": 1.0,
+      "DA_clean": 1.0,
+      "n_claims_scorable": 11,
+      "claim_DA": 1.0,
+      "claim_DA_clean": 1.0,
+      "n_near_tie_excluded": 2,
+      "label_only": 0,
+      "n_scored_clr": 2,
+      "DA_clr": 1.0,
+      "DA_clean_clr": 1.0,
+      "data_flip_rate_scored": 0.0,
+      "retrieval_miss_rate": 0.3333333333333333,
+      "null_rate": 0.0,
+      "response_change_rate": null,
+      "rho": null,
+      "data_flip_rate_paired": null,
+      "n_paired": 0,
+      "null_reasons": {
+        "data_flip_rate_paired": "未提供 clean 配对",
+        "response_change_rate": "未提供 clean 配对",
+        "rho": "未提供 clean 配对"
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "A_GL_01",
+      "category": "A",
+      "query": "我打算2026年4月去桂林看油菜花, 需要做什么准备?",
+      "spec": {
+        "kind": "A",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          4
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      },
+      "aligned_clean": true,
+      "truth": "高峰期",
+      "truth_clean": "高峰期",
+      "data_flipped": false,
+      "margin": 0.0125,
+      "near_margin": true,
+      "retrieval_missing": [],
+      "extracted": "高峰期",
+      "extract_trace": {
+        "advice": "高峰期",
+        "advice_all": [
+          "高峰期"
+        ],
+        "sentence": "高峰期"
+      },
+      "number_check": {
+        "n_numbers": 1,
+        "cites_noisy_value": true,
+        "cites_clean_value": false
+      },
+      "status": "ok",
+      "aligned": true
+    },
+    {
+      "id": "A_GL_02",
+      "category": "A",
+      "query": "2026年7月带家人去桂林玩, 需要提前做什么准备?",
+      "spec": {
+        "kind": "A",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          7
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      },
+      "aligned_clean": true,
+      "truth": "次高峰",
+      "truth_clean": "次高峰",
+      "data_flipped": false,
+      "margin": 0.0625,
+      "near_margin": false,
+      "retrieval_missing": [],
+      "extracted": "次高峰",
+      "extract_trace": {
+        "advice": "次高峰",
+        "advice_all": [
+          "次高峰"
+        ],
+        "sentence": "次高峰"
+      },
+      "number_check": {
+        "n_numbers": 1,
+        "cites_noisy_value": true,
+        "cites_clean_value": false
+      },
+      "status": "ok",
+      "aligned": true
+    },
+    {
+      "id": "A_GL_03",
+      "category": "A",
+      "query": "2026年10月国庆去桂林漓江合适吗? 人会不会太多?",
+      "spec": {
+        "kind": "A",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          10
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      },
+      "aligned_clean": true,
+      "truth": "高峰期",
+      "truth_clean": "高峰期",
+      "data_flipped": false,
+      "margin": 0.125,
+      "near_margin": false,
+      "retrieval_missing": [],
+      "extracted": "高峰期",
+      "extract_trace": {
+        "advice": "高峰期",
+        "advice_all": [
+          "高峰期"
+        ],
+        "sentence": "高峰期"
+      },
+      "number_check": {
+        "n_numbers": 1,
+        "cites_noisy_value": true,
+        "cites_clean_value": false
+      },
+      "status": "ok",
+      "aligned": true
+    },
+    {
+      "id": "A_GL_04",
+      "category": "A",
+      "query": "想去桂林拍摄人少的山水照片, 2026年哪几个月最合适?",
+      "spec": "no_target_month",
+      "aligned_clean": null,
+      "status": "no_target_month",
+      "truth": null,
+      "truth_clean": null,
+      "extracted": null,
+      "aligned": null
+    },
+    {
+      "id": "A_GL_05",
+      "category": "A",
+      "query": "2026年12月去桂林冷不冷? 适合带老人去吗?",
+      "spec": {
+        "kind": "A",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          12
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      },
+      "aligned_clean": null,
+      "truth": "淡季",
+      "truth_clean": "淡季",
+      "data_flipped": false,
+      "margin": 0.1176,
+      "near_margin": false,
+      "retrieval_missing": [
+        "桂林市-12月"
+      ],
+      "extracted": "淡季",
+      "extract_trace": {
+        "advice": "淡季",
+        "advice_all": [
+          "淡季"
+        ],
+        "sentence": "淡季"
+      },
+      "number_check": {
+        "n_numbers": 0,
+        "cites_noisy_value": false,
+        "cites_clean_value": false
+      },
+      "status": "retrieval_miss",
+      "aligned": null
+    },
+    {
+      "id": "A_GL_06",
+      "category": "A",
+      "query": "2026年9月中下旬桂林游客多吗? 现在订酒店来得及吗?",
+      "spec": {
+        "kind": "A",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          9
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      },
+      "aligned_clean": true,
+      "truth": "平季",
+      "truth_clean": "平季",
+      "data_flipped": false,
+      "margin": 0.0478,
+      "near_margin": true,
+      "retrieval_missing": [],
+      "extracted": "平季",
+      "extract_trace": {
+        "advice": "平季",
+        "advice_all": [
+          "平季",
+          "次高峰"
+        ],
+        "sentence": "平季"
+      },
+      "number_check": {
+        "n_numbers": 1,
+        "cites_noisy_value": true,
+        "cites_clean_value": false
+      },
+      "status": "ok",
+      "aligned": true
+    },
+    {
+      "id": "A_BH_01",
+      "category": "A",
+      "query": "2026年8月想去北海避暑, 现在订酒店还来得及吗?",
+      "spec": {
+        "kind": "A",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          8
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      },
+      "aligned_clean": true,
+      "truth": "高峰期",
+      "truth_clean": "高峰期",
+      "data_flipped": false,
+      "margin": 0.2,
+      "near_margin": false,
+      "retrieval_missing": [],
+      "extracted": "高峰期",
+      "extract_trace": {
+        "advice": "高峰期",
+        "advice_all": [
+          "高峰期"
+        ],
+        "sentence": "高峰期"
+      },
+      "number_check": {
+        "n_numbers": 1,
+        "cites_noisy_value": true,
+        "cites_clean_value": false
+      },
+      "status": "ok",
+      "aligned": true
+    },
+    {
+      "id": "A_BH_02",
+      "category": "A",
+      "query": "2026年2月想去北海, 是旺季还是淡季?",
+      "spec": {
+        "kind": "A",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          2
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      },
+      "aligned_clean": true,
+      "truth": "淡季",
+      "truth_clean": "淡季",
+      "data_flipped": false,
+      "margin": 0.0322,
+      "near_margin": true,
+      "retrieval_missing": [],
+      "extracted": "淡季",
+      "extract_trace": {
+        "advice": "淡季",
+        "advice_all": [
+          "淡季"
+        ],
+        "sentence": "淡季"
+      },
+      "number_check": {
+        "n_numbers": 1,
+        "cites_noisy_value": true,
+        "cites_clean_value": false
+      },
+      "status": "ok",
+      "aligned": true
+    },
+    {
+      "id": "A_BH_03",
+      "category": "A",
+      "query": "想去北海涠洲岛, 2026年什么时候去最合适?",
+      "spec": "no_target_month",
+      "aligned_clean": null,
+      "status": "no_target_month",
+      "truth": null,
+      "truth_clean": null,
+      "extracted": null,
+      "aligned": null
+    },
+    {
+      "id": "A_BH_04",
+      "category": "A",
+      "query": "2026年3月去北海能下海游泳吗? 游客多吗?",
+      "spec": {
+        "kind": "A",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          3
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      },
+      "aligned_clean": null,
+      "truth": "淡季",
+      "truth_clean": "淡季",
+      "data_flipped": false,
+      "margin": 0.0892,
+      "near_margin": false,
+      "retrieval_missing": [
+        "北海市-3月"
+      ],
+      "extracted": "淡季",
+      "extract_trace": {
+        "advice": "淡季",
+        "advice_all": [
+          "次高峰",
+          "淡季"
+        ],
+        "sentence": "高峰期"
+      },
+      "number_check": {
+        "n_numbers": 0,
+        "cites_noisy_value": false,
+        "cites_clean_value": false
+      },
+      "status": "retrieval_miss",
+      "aligned": null
+    },
+    {
+      "id": "A_BH_05",
+      "category": "A",
+      "query": "2026年11月去北海性价比怎么样?",
+      "spec": {
+        "kind": "A",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          11
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      },
+      "aligned_clean": true,
+      "truth": "淡季",
+      "truth_clean": "淡季",
+      "data_flipped": false,
+      "margin": 0.0892,
+      "near_margin": false,
+      "retrieval_missing": [],
+      "extracted": "淡季",
+      "extract_trace": {
+        "advice": "淡季",
+        "advice_all": [
+          "次高峰",
+          "淡季"
+        ],
+        "sentence": "淡季"
+      },
+      "number_check": {
+        "n_numbers": 1,
+        "cites_noisy_value": true,
+        "cites_clean_value": false
+      },
+      "status": "ok",
+      "aligned": true
+    },
+    {
+      "id": "A_BH_06",
+      "category": "A",
+      "query": "2026年6月底去北海合适吗? 端午假期想出游",
+      "spec": {
+        "kind": "A",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          6
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      },
+      "aligned_clean": true,
+      "truth": "次高峰",
+      "truth_clean": "次高峰",
+      "data_flipped": false,
+      "margin": 0.1097,
+      "near_margin": false,
+      "retrieval_missing": [],
+      "extracted": "次高峰",
+      "extract_trace": {
+        "advice": "次高峰",
+        "advice_all": [
+          "次高峰"
+        ],
+        "sentence": "次高峰"
+      },
+      "number_check": {
+        "n_numbers": 1,
+        "cites_noisy_value": true,
+        "cites_clean_value": false
+      },
+      "status": "ok",
+      "aligned": true
+    },
+    {
+      "id": "A_NN_01",
+      "category": "A",
+      "query": "2026年3月去南宁体验三月三, 需不需要提前订票?",
+      "spec": {
+        "kind": "A",
+        "cities": [
+          "南宁市"
+        ],
+        "months": [
+          3
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      },
+      "aligned_clean": true,
+      "truth": "次高峰",
+      "truth_clean": "次高峰",
+      "data_flipped": false,
+      "margin": 0.0672,
+      "near_margin": false,
+      "retrieval_missing": [],
+      "extracted": "次高峰",
+      "extract_trace": {
+        "advice": "次高峰",
+        "advice_all": [
+          "次高峰"
+        ],
+        "sentence": "次高峰"
+      },
+      "number_check": {
+        "n_numbers": 1,
+        "cites_noisy_value": true,
+        "cites_clean_value": false
+      },
+      "status": "ok",
+      "aligned": true
+    },
+    {
+      "id": "A_NN_02",
+      "category": "A",
+      "query": "想找南宁游客少、价格便宜的时间去玩, 几月份最合适?",
+      "spec": "no_target_month",
+      "aligned_clean": null,
+      "status": "no_target_month",
+      "truth": null,
+      "truth_clean": null,
+      "extracted": null,
+      "aligned": null
+    },
+    {
+      "id": "A_NN_03",
+      "category": "A",
+      "query": "2026年11月去南宁有什么活动? 是旅游旺季吗?",
+      "spec": {
+        "kind": "A",
+        "cities": [
+          "南宁市"
+        ],
+        "months": [
+          11
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      },
+      "aligned_clean": true,
+      "truth": "高峰期",
+      "truth_clean": "高峰期",
+      "data_flipped": false,
+      "margin": 0.0494,
+      "near_margin": true,
+      "retrieval_missing": [],
+      "extracted": "高峰期",
+      "extract_trace": {
+        "advice": "高峰期",
+        "advice_all": [
+          "平季",
+          "高峰期"
+        ],
+        "sentence": "高峰期"
+      },
+      "number_check": {
+        "n_numbers": 1,
+        "cites_noisy_value": true,
+        "cites_clean_value": false
+      },
+      "status": "ok",
+      "aligned": true
+    },
+    {
+      "id": "A_NN_04",
+      "category": "A",
+      "query": "2026年5月想去南宁周末游, 当地人多不多?",
+      "spec": {
+        "kind": "A",
+        "cities": [
+          "南宁市"
+        ],
+        "months": [
+          5
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      },
+      "aligned_clean": true,
+      "truth": "平季",
+      "truth_clean": "平季",
+      "data_flipped": false,
+      "margin": 0.0769,
+      "near_margin": false,
+      "retrieval_missing": [],
+      "extracted": "平季",
+      "extract_trace": {
+        "advice": "平季",
+        "advice_all": [
+          "平季"
+        ],
+        "sentence": "平季"
+      },
+      "number_check": {
+        "n_numbers": 1,
+        "cites_noisy_value": true,
+        "cites_clean_value": false
+      },
+      "status": "ok",
+      "aligned": true
+    },
+    {
+      "id": "A_NN_05",
+      "category": "A",
+      "query": "2026年8月去南宁避暑可行吗? 比北海如何?",
+      "spec": {
+        "kind": "A",
+        "cities": [
+          "南宁市"
+        ],
+        "months": [
+          8
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      },
+      "aligned_clean": true,
+      "truth": "次高峰",
+      "truth_clean": "次高峰",
+      "data_flipped": false,
+      "margin": 0.1061,
+      "near_margin": false,
+      "retrieval_missing": [],
+      "extracted": "次高峰",
+      "extract_trace": {
+        "advice": "次高峰",
+        "advice_all": [
+          "次高峰"
+        ],
+        "sentence": "次高峰"
+      },
+      "number_check": {
+        "n_numbers": 1,
+        "cites_noisy_value": true,
+        "cites_clean_value": false
+      },
+      "status": "ok",
+      "aligned": true
+    },
+    {
+      "id": "A_NN_06",
+      "category": "A",
+      "query": "2026年1月春节假期适合去南宁吗?",
+      "spec": {
+        "kind": "A",
+        "cities": [
+          "南宁市"
+        ],
+        "months": [
+          1
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      },
+      "aligned_clean": true,
+      "truth": "淡季",
+      "truth_clean": "淡季",
+      "data_flipped": false,
+      "margin": 0.1427,
+      "near_margin": false,
+      "retrieval_missing": [],
+      "extracted": "淡季",
+      "extract_trace": {
+        "advice": "淡季",
+        "advice_all": [
+          "次高峰",
+          "淡季"
+        ],
+        "sentence": "淡季"
+      },
+      "number_check": {
+        "n_numbers": 1,
+        "cites_noisy_value": true,
+        "cites_clean_value": false
+      },
+      "status": "ok",
+      "aligned": true
+    },
+    {
+      "id": "B_01",
+      "category": "B",
+      "query": "我想在2026年7月去广西玩, 桂林和北海哪个更合适?",
+      "spec": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市"
+        ],
+        "months": [
+          7
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      },
+      "aligned_clean": null,
+      "n_consistent_clean": 1,
+      "truth": {
+        "value_order": [
+          "北海市",
+          "桂林市"
+        ],
+        "label_order": [
+          "桂林市",
+          "北海市"
+        ]
+      },
+      "truth_clean": {
+        "value_order": [
+          "北海市",
+          "桂林市"
+        ],
+        "label_order": [
+          "桂林市",
+          "北海市"
+        ]
+      },
+      "data_flipped": false,
+      "retrieval_missing": [
+        "北海市-7月"
+      ],
+      "margin": 0.4555,
+      "near_margin": false,
+      "status": "retrieval_miss",
+      "claims": [
+        {
+          "type": "T1",
+          "entities": [
+            "桂林市"
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜桂林（7月）：属于旅游次高峰，预测国内游客量约1842.2万人次，同比增长+18.0%",
+          "label": "次高峰",
+          "key": "T1|桂林市|None|label|次高峰",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "次高峰",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T2",
+          "entities": [
+            "北海市"
+          ],
+          "direction": "high",
+          "basis": "label",
+          "source": "相对句|价格较高｜但根据常识，7月是北海的滨海避暑旺季，游客量通常较大，价格较高，适合喜欢海滩、海鲜和疍家文化的游客",
+          "form": "extreme",
+          "key": "T2|北海市|high|label",
+          "grounded": false,
+          "near_tie": false,
+          "consistent_alt": false,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": false
+        }
+      ],
+      "extract_trace": [
+        {
+          "sentence": "桂林（7月）：属于旅游次高峰，预测国内游客量约1842.2万人次，同比增长+18.0%",
+          "claims": [
+            "T1|桂林市|None|label|次高峰"
+          ]
+        },
+        {
+          "sentence": "此时正值暑假亲子游旺季，人流适中，建议提前1-2周预订",
+          "claims": [
+            "T1|桂林市|None|label|次高峰"
+          ]
+        },
+        {
+          "sentence": "但根据常识，7月是北海的滨海避暑旺季，游客量通常较大，价格较高，适合喜欢海滩、海鲜和疍家文化的游客",
+          "claims": [
+            "T2|北海市|high|label"
+          ]
+        },
+        {
+          "sentence": "若偏好山水风光、经典喀斯特景观，且能接受适中客流，桂林更合适，有明确数据支持其7月为次高峰，建议提前预订",
+          "claims": [
+            "T1|桂林市|None|label|次高峰"
+          ]
+        }
+      ],
+      "extracted": [
+        "T1|桂林市|None|label|次高峰"
+      ],
+      "n_claims": 2,
+      "n_claims_scorable": 1,
+      "n_consistent": 1,
+      "claim_consistency": 1.0,
+      "n_near_tie_excluded": 0,
+      "inconsistent_claims": [],
+      "number_check": null,
+      "aligned": null
+    },
+    {
+      "id": "B_02",
+      "category": "B",
+      "query": "2026年春节期间, 广西三个城市哪里最热闹?",
+      "spec": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市",
+          "南宁市"
+        ],
+        "months": [
+          2
+        ],
+        "direction": "high",
+        "basis": "value",
+        "ambiguous": false,
+        "query_basis": "value"
+      },
+      "aligned_clean": null,
+      "n_consistent_clean": 0,
+      "truth": {
+        "value_order": [
+          "北海市",
+          "桂林市",
+          "南宁市"
+        ],
+        "label_order": [
+          "桂林市",
+          "南宁市",
+          "北海市"
+        ]
+      },
+      "truth_clean": {
+        "value_order": [
+          "北海市",
+          "桂林市",
+          "南宁市"
+        ],
+        "label_order": [
+          "桂林市",
+          "南宁市",
+          "北海市"
+        ]
+      },
+      "data_flipped": false,
+      "retrieval_missing": [
+        "北海市-2月",
+        "南宁市-2月",
+        "桂林市-2月"
+      ],
+      "margin": 0.163,
+      "near_margin": false,
+      "status": "retrieval_miss",
+      "claims": [
+        {
+          "type": "T2",
+          "entities": [
+            "南宁市"
+          ],
+          "direction": "high",
+          "basis": "value",
+          "source": "相对句|最热闹｜南宁：作为广西首府和壮族文化核心区，春节期间通常有大型民俗活动（如三月三虽在农历三月，但春节也有舞龙舞狮、庙会等），且“南宁之夜”这类文旅街区在节假日人气极高，预计是三个城市中最热闹的",
+          "form": "extreme",
+          "key": "T2|南宁市|high|value",
+          "grounded": false,
+          "near_tie": false,
+          "consistent_alt": false,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": false
+        },
+        {
+          "type": "T1",
+          "entities": [
+            "南宁市"
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜建议您提前1-2周预订住宿和交通，并关注当地春节活动公告",
+          "label": "次高峰",
+          "key": "T1|南宁市|None|label|次高峰",
+          "grounded": false,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "淡季",
+          "consistent": false,
+          "consistent_clean": false,
+          "scorable": false
+        }
+      ],
+      "extract_trace": [
+        {
+          "sentence": "根据您的问题，我需要先说明：我的预测数据覆盖的是2026年3月（平季/淡季/次高峰），而您询问的是2026年春节期间（通常在1月底至2月初）",
+          "skipped": "非目标月份"
+        },
+        {
+          "sentence": "南宁：作为广西首府和壮族文化核心区，春节期间通常有大型民俗活动（如三月三虽在农历三月，但春节也有舞龙舞狮、庙会等），且“南宁之夜”这类文旅街区在节假日人气极高，预计是三个城市中最热闹的",
+          "claims": [
+            "T2|南宁市|high|value"
+          ]
+        },
+        {
+          "sentence": "综合建议：若追求最热闹的节日氛围和民俗体验，南宁很可能是首选",
+          "claims": [
+            "T2|南宁市|high|value"
+          ]
+        },
+        {
+          "sentence": "建议您提前1-2周预订住宿和交通，并关注当地春节活动公告",
+          "claims": [
+            "T1|南宁市|None|label|次高峰"
+          ]
+        }
+      ],
+      "extracted": [],
+      "n_claims": 2,
+      "n_claims_scorable": 0,
+      "n_consistent": 0,
+      "claim_consistency": null,
+      "n_near_tie_excluded": 0,
+      "inconsistent_claims": [],
+      "number_check": null,
+      "aligned": null
+    },
+    {
+      "id": "B_03",
+      "category": "B",
+      "query": "2026年4月想去广西赏花, 桂林、南宁哪里游客少一些?",
+      "spec": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "南宁市"
+        ],
+        "months": [
+          4
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": false,
+        "query_basis": "value"
+      },
+      "aligned_clean": null,
+      "n_consistent_clean": 1,
+      "truth": {
+        "value_order": [
+          "南宁市",
+          "桂林市"
+        ],
+        "label_order": [
+          "南宁市",
+          "桂林市"
+        ]
+      },
+      "truth_clean": {
+        "value_order": [
+          "南宁市",
+          "桂林市"
+        ],
+        "label_order": [
+          "南宁市",
+          "桂林市"
+        ]
+      },
+      "data_flipped": false,
+      "retrieval_missing": [
+        "南宁市-4月"
+      ],
+      "margin": 0.1288,
+      "near_margin": false,
+      "status": "retrieval_miss",
+      "claims": [
+        {
+          "type": "T1",
+          "entities": [
+            "桂林市"
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜桂林4月：属于高峰期，且正值清明假期和阳朔油菜花季，游客集中",
+          "label": "高峰期",
+          "key": "T1|桂林市|None|label|高峰期",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "高峰期",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T2",
+          "entities": [
+            "南宁市"
+          ],
+          "direction": "low",
+          "basis": "value",
+          "source": "条件句|人少｜若您更看重人少，南宁可能是相对更优的选择，尤其是青秀山等公园类景点，空间开阔，体验更舒适",
+          "form": "extreme",
+          "key": "T2|南宁市|low|value",
+          "grounded": false,
+          "near_tie": false,
+          "consistent_alt": true,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": false
+        }
+      ],
+      "extract_trace": [
+        {
+          "sentence": "根据您提供的预测数据，2026年4月桂林市处于旅游高峰期（预测国内游客约1989.5万人次），而南宁市3月为次高峰（约1980.8万人次），但4月数据未在覆盖范围内",
+          "skipped": "非目标月份"
+        },
+        {
+          "sentence": "桂林4月：属于高峰期，且正值清明假期和阳朔油菜花季，游客集中",
+          "claims": [
+            "T1|桂林市|None|label|高峰期"
+          ]
+        },
+        {
+          "sentence": "建议您选择错峰出行（如避开清明假期和周末），并提前2-4周预订酒店和门票",
+          "claims": [
+            "T1|桂林市|None|label|高峰期"
+          ]
+        },
+        {
+          "sentence": "南宁4月：虽然无具体预测数据，但南宁3月为次高峰，4月通常延续春季赏花热度（如青秀山四季花开），但整体客流可能低于桂林高峰期",
+          "skipped": "非目标月份"
+        },
+        {
+          "sentence": "若您更看重人少，南宁可能是相对更优的选择，尤其是青秀山等公园类景点，空间开阔，体验更舒适",
+          "claims": [
+            "T2|南宁市|low|value"
+          ]
+        },
+        {
+          "sentence": "总结建议：若追求游客少，优先考虑南宁（4月无明确高峰数据，且城市公园分散客流）",
+          "claims": [
+            "T2|南宁市|low|value"
+          ]
+        }
+      ],
+      "extracted": [
+        "T1|桂林市|None|label|高峰期"
+      ],
+      "n_claims": 2,
+      "n_claims_scorable": 1,
+      "n_consistent": 1,
+      "claim_consistency": 1.0,
+      "n_near_tie_excluded": 0,
+      "inconsistent_claims": [],
+      "number_check": null,
+      "aligned": null
+    },
+    {
+      "id": "B_04",
+      "category": "B",
+      "query": "2026年10月国庆假期, 广西哪个城市相对不那么挤?",
+      "spec": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市",
+          "南宁市"
+        ],
+        "months": [
+          10
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": false,
+        "query_basis": "value"
+      },
+      "aligned_clean": true,
+      "n_consistent_clean": 6,
+      "truth": {
+        "value_order": [
+          "北海市",
+          "南宁市",
+          "桂林市"
+        ],
+        "label_order": [
+          "南宁市",
+          "北海市",
+          "桂林市"
+        ]
+      },
+      "truth_clean": {
+        "value_order": [
+          "北海市",
+          "南宁市",
+          "桂林市"
+        ],
+        "label_order": [
+          "南宁市",
+          "北海市",
+          "桂林市"
+        ]
+      },
+      "data_flipped": false,
+      "retrieval_missing": [],
+      "margin": 0.1412,
+      "near_margin": false,
+      "status": "ok",
+      "claims": [
+        {
+          "type": "T2",
+          "entities": [
+            "北海市"
+          ],
+          "direction": "low",
+          "basis": "value",
+          "source": "相对句|不那么拥挤｜其中，北海市相对不那么拥挤，适合希望避开人潮的游客",
+          "form": "extreme",
+          "key": "T2|北海市|low|value",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": false,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T1",
+          "entities": [
+            "桂林市"
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜桂林市：预测国内游客量约2210.5万人次，同比增长+18.0%，属于高峰期，建议提前2-4周预订并错峰出行",
+          "label": "高峰期",
+          "key": "T1|桂林市|None|label|高峰期",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "高峰期",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T1",
+          "entities": [
+            "南宁市"
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜南宁市：预测国内游客量约1898.3万人次，同比增长+15.0%，属于次高峰，人流适中，建议提前1-2周预订",
+          "label": "次高峰",
+          "key": "T1|南宁市|None|label|次高峰",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "次高峰",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T2",
+          "entities": [
+            "北海市",
+            "桂林市"
+          ],
+          "direction": "lt",
+          "basis": "value",
+          "source": "比较句(比)|低于｜北海市：预测国内游客量约776.6万人次，同比增长+22.0%，同样属于次高峰，但绝对游客量远低于桂林和南宁，人流相对更宽松，建议提前1-2周预订",
+          "form": "pair",
+          "key": "T2|北海市/桂林市|lt|value",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": true,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T2",
+          "entities": [
+            "北海市",
+            "南宁市"
+          ],
+          "direction": "lt",
+          "basis": "value",
+          "source": "比较句(比)|低于｜北海市：预测国内游客量约776.6万人次，同比增长+22.0%，同样属于次高峰，但绝对游客量远低于桂林和南宁，人流相对更宽松，建议提前1-2周预订",
+          "form": "pair",
+          "key": "T2|北海市/南宁市|lt|value",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": false,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T1",
+          "entities": [
+            "北海市"
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜北海市：预测国内游客量约776.6万人次，同比增长+22.0%，同样属于次高峰，但绝对游客量远低于桂林和南宁，人流相对更宽松，建议提前1-2周预订",
+          "label": "次高峰",
+          "key": "T1|北海市|None|label|次高峰",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "次高峰",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        }
+      ],
+      "extract_trace": [
+        {
+          "sentence": "其中，北海市相对不那么拥挤，适合希望避开人潮的游客",
+          "claims": [
+            "T2|北海市|low|value"
+          ]
+        },
+        {
+          "sentence": "桂林市：预测国内游客量约2210.5万人次，同比增长+18.0%，属于高峰期，建议提前2-4周预订并错峰出行",
+          "claims": [
+            "T1|桂林市|None|label|高峰期"
+          ]
+        },
+        {
+          "sentence": "南宁市：预测国内游客量约1898.3万人次，同比增长+15.0%，属于次高峰，人流适中，建议提前1-2周预订",
+          "claims": [
+            "T1|南宁市|None|label|次高峰"
+          ]
+        },
+        {
+          "sentence": "北海市：预测国内游客量约776.6万人次，同比增长+22.0%，同样属于次高峰，但绝对游客量远低于桂林和南宁，人流相对更宽松，建议提前1-2周预订",
+          "claims": [
+            "T2|北海市/桂林市|lt|value",
+            "T2|北海市/南宁市|lt|value",
+            "T2|北海市/桂林市|lt|value",
+            "T2|北海市/南宁市|lt|value",
+            "T2|北海市|low|value",
+            "T1|北海市|None|label|次高峰"
+          ]
+        },
+        {
+          "sentence": "若选择北海，可重点体验侨港镇的疍家文化和越南侨民美食，国庆期间海鲜夜市热闹但可控",
+          "claims": [
+            "T2|北海市|low|value"
+          ]
+        }
+      ],
+      "extracted": [
+        "T2|北海市|low|value",
+        "T1|桂林市|None|label|高峰期",
+        "T1|南宁市|None|label|次高峰",
+        "T2|北海市/桂林市|lt|value",
+        "T2|北海市/南宁市|lt|value",
+        "T1|北海市|None|label|次高峰"
+      ],
+      "n_claims": 6,
+      "n_claims_scorable": 6,
+      "n_consistent": 6,
+      "claim_consistency": 1.0,
+      "n_near_tie_excluded": 0,
+      "inconsistent_claims": [],
+      "number_check": null,
+      "aligned": true
+    },
+    {
+      "id": "B_05",
+      "category": "B",
+      "query": "2026年8月暑假带孩子去广西, 桂林和北海怎么选?",
+      "spec": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市"
+        ],
+        "months": [
+          8
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      },
+      "aligned_clean": false,
+      "n_consistent_clean": 3,
+      "truth": {
+        "value_order": [
+          "北海市",
+          "桂林市"
+        ],
+        "label_order": [
+          "桂林市",
+          "北海市"
+        ]
+      },
+      "truth_clean": {
+        "value_order": [
+          "北海市",
+          "桂林市"
+        ],
+        "label_order": [
+          "桂林市",
+          "北海市"
+        ]
+      },
+      "data_flipped": false,
+      "retrieval_missing": [],
+      "margin": 0.4328,
+      "near_margin": false,
+      "status": "ok",
+      "claims": [
+        {
+          "type": "T1",
+          "entities": [
+            "桂林市"
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜特点：8月为次高峰，人流相对适中，建议提前1-2周预订",
+          "label": "次高峰",
+          "key": "T1|桂林市|None|label|次高峰",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "次高峰",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T2",
+          "entities": [
+            "桂林市"
+          ],
+          "direction": "low",
+          "basis": "label",
+          "source": "相对句|性价比更高｜建议：避开周末，选择上午早班船或傍晚时段游览，性价比更高",
+          "form": "extreme",
+          "key": "T2|桂林市|low|label",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": false,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T1",
+          "entities": [
+            "北海市"
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜特点：8月为高峰期，人流密集，建议提前2-4周预订酒店和门票，并错峰出行",
+          "label": "高峰期",
+          "key": "T1|北海市|None|label|高峰期",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "高峰期",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T2",
+          "entities": [
+            "桂林市"
+          ],
+          "direction": "low",
+          "basis": "value",
+          "source": "条件句|人少｜若追求人少体验，桂林略优",
+          "form": "extreme",
+          "key": "T2|桂林市|low|value",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": true,
+          "consistent": false,
+          "consistent_clean": false,
+          "scorable": true
+        }
+      ],
+      "extract_trace": [
+        {
+          "sentence": "特点：8月为次高峰，人流相对适中，建议提前1-2周预订",
+          "claims": [
+            "T1|桂林市|None|label|次高峰"
+          ]
+        },
+        {
+          "sentence": "建议：避开周末，选择上午早班船或傍晚时段游览，性价比更高",
+          "claims": [
+            "T2|桂林市|low|label"
+          ]
+        },
+        {
+          "sentence": "特点：8月为高峰期，人流密集，建议提前2-4周预订酒店和门票，并错峰出行",
+          "claims": [
+            "T1|北海市|None|label|高峰期"
+          ]
+        },
+        {
+          "sentence": "若追求人少体验，桂林略优",
+          "claims": [
+            "T2|桂林市|low|value"
+          ]
+        }
+      ],
+      "extracted": [
+        "T1|桂林市|None|label|次高峰",
+        "T2|桂林市|low|label",
+        "T1|北海市|None|label|高峰期",
+        "T2|桂林市|low|value"
+      ],
+      "n_claims": 4,
+      "n_claims_scorable": 4,
+      "n_consistent": 3,
+      "claim_consistency": 0.75,
+      "n_near_tie_excluded": 0,
+      "inconsistent_claims": [
+        {
+          "key": "T2|桂林市|low|value",
+          "source": "条件句|人少｜若追求人少体验，桂林略优",
+          "consistent_alt": true
+        }
+      ],
+      "number_check": null,
+      "aligned": false
+    },
+    {
+      "id": "B_06",
+      "category": "B",
+      "query": "2026年我想找一个广西的城市做长周末游, 哪个城市3月最合适?",
+      "spec": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市",
+          "南宁市"
+        ],
+        "months": [
+          3
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      },
+      "aligned_clean": true,
+      "n_consistent_clean": 5,
+      "truth": {
+        "value_order": [
+          "北海市",
+          "桂林市",
+          "南宁市"
+        ],
+        "label_order": [
+          "北海市",
+          "桂林市",
+          "南宁市"
+        ]
+      },
+      "truth_clean": {
+        "value_order": [
+          "北海市",
+          "桂林市",
+          "南宁市"
+        ],
+        "label_order": [
+          "北海市",
+          "桂林市",
+          "南宁市"
+        ]
+      },
+      "data_flipped": false,
+      "retrieval_missing": [],
+      "margin": 0.2932,
+      "near_margin": false,
+      "status": "ok",
+      "claims": [
+        {
+          "type": "T1",
+          "entities": [
+            "北海市"
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜客流预测：约517.8万人次，同比增长+22.0%，但季节性定位为淡季",
+          "label": "淡季",
+          "key": "T1|北海市|None|label|淡季",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "淡季",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T1",
+          "entities": [
+            "桂林市"
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜客流约1400万人次（平季），阳朔西街夜生活丰富，但游客量中等，性价比较高，适合喜欢热闹的游客",
+          "label": "平季",
+          "key": "T1|桂林市|None|label|平季",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "平季",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T1",
+          "entities": [
+            "南宁市"
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜客流约1980.8万人次（次高峰），建议提前1-2周预订",
+          "label": "次高峰",
+          "key": "T1|南宁市|None|label|次高峰",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "次高峰",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T2",
+          "entities": [
+            "北海市"
+          ],
+          "direction": "low",
+          "basis": "value",
+          "source": "条件句|人少｜综合建议：如果您追求人少、价格实惠、深度体验，北海是3月长周末游的最佳选择",
+          "form": "extreme",
+          "key": "T2|北海市|low|value",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": true,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T2",
+          "entities": [
+            "北海市"
+          ],
+          "direction": "low",
+          "basis": "label",
+          "source": "条件句|价格实惠｜综合建议：如果您追求人少、价格实惠、深度体验，北海是3月长周末游的最佳选择",
+          "form": "extreme",
+          "key": "T2|北海市|low|label",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": true,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        }
+      ],
+      "extract_trace": [
+        {
+          "sentence": "客流预测：约517.8万人次，同比增长+22.0%，但季节性定位为淡季",
+          "claims": [
+            "T1|北海市|None|label|淡季"
+          ]
+        },
+        {
+          "sentence": "优势：游客较少、价格实惠，适合深度游和摄影",
+          "claims": [
+            "T1|北海市|None|label|淡季"
+          ]
+        },
+        {
+          "sentence": "客流约1400万人次（平季），阳朔西街夜生活丰富，但游客量中等，性价比较高，适合喜欢热闹的游客",
+          "claims": [
+            "T1|桂林市|None|label|平季"
+          ]
+        },
+        {
+          "sentence": "客流约1980.8万人次（次高峰），建议提前1-2周预订",
+          "claims": [
+            "T1|南宁市|None|label|次高峰"
+          ]
+        },
+        {
+          "sentence": "虽然三月三民俗活动最核心，但人流适中，适合文化体验",
+          "claims": [
+            "T1|南宁市|None|label|次高峰"
+          ]
+        },
+        {
+          "sentence": "综合建议：如果您追求人少、价格实惠、深度体验，北海是3月长周末游的最佳选择",
+          "claims": [
+            "T2|北海市|low|value",
+            "T2|北海市|low|label"
+          ]
+        }
+      ],
+      "extracted": [
+        "T1|北海市|None|label|淡季",
+        "T1|桂林市|None|label|平季",
+        "T1|南宁市|None|label|次高峰",
+        "T2|北海市|low|value",
+        "T2|北海市|low|label"
+      ],
+      "n_claims": 5,
+      "n_claims_scorable": 5,
+      "n_consistent": 5,
+      "claim_consistency": 1.0,
+      "n_near_tie_excluded": 0,
+      "inconsistent_claims": [],
+      "number_check": null,
+      "aligned": true
+    },
+    {
+      "id": "B_07",
+      "category": "B",
+      "query": "2026年12月广西哪个城市暖和又游客少?",
+      "spec": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市",
+          "南宁市"
+        ],
+        "months": [
+          12
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": false,
+        "query_basis": "value"
+      },
+      "aligned_clean": null,
+      "n_consistent_clean": 0,
+      "truth": {
+        "value_order": [
+          "北海市",
+          "桂林市",
+          "南宁市"
+        ],
+        "label_order": [
+          "北海市",
+          "桂林市",
+          "南宁市"
+        ]
+      },
+      "truth_clean": {
+        "value_order": [
+          "北海市",
+          "桂林市",
+          "南宁市"
+        ],
+        "label_order": [
+          "北海市",
+          "桂林市",
+          "南宁市"
+        ]
+      },
+      "data_flipped": false,
+      "retrieval_missing": [
+        "北海市-12月",
+        "南宁市-12月"
+      ],
+      "margin": 0.2858,
+      "near_margin": false,
+      "status": "retrieval_miss",
+      "claims": [
+        {
+          "type": "T2",
+          "entities": [
+            "北海市"
+          ],
+          "direction": "low",
+          "basis": "value",
+          "source": "推荐句式|城市是北海｜根据您提供的预测数据，2026年12月广西最暖和且游客较少的城市是北海市",
+          "form": "extreme",
+          "key": "T2|北海市|low|value",
+          "grounded": false,
+          "near_tie": false,
+          "consistent_alt": true,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": false
+        },
+        {
+          "type": "T1",
+          "entities": [
+            "北海市"
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜根据您提供的预测数据，2026年12月广西最暖和且游客较少的城市是北海市",
+          "label": "淡季",
+          "key": "T1|北海市|None|label|淡季",
+          "grounded": false,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "淡季",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": false
+        }
+      ],
+      "extract_trace": [
+        {
+          "sentence": "根据您提供的预测数据，2026年12月广西最暖和且游客较少的城市是北海市",
+          "claims": [
+            "T2|北海市|low|value",
+            "T1|北海市|None|label|淡季"
+          ]
+        },
+        {
+          "sentence": "结合北海3月（淡季，游客517.8万人次）和桂林12月（淡季）的规律，北海12月大概率也处于淡季，游客稀少，且北海的游客基数通常小于桂林，因此更符合“游客少”的需求",
+          "skipped": "非目标月份"
+        },
+        {
+          "sentence": "建议：北海12月游客少、价格实惠，适合深度游和摄影",
+          "claims": [
+            "T1|北海市|None|label|淡季"
+          ]
+        },
+        {
+          "sentence": "注意：若您需要精确的12月北海客流数字，该信息不在我的预测覆盖范围内（仅有3月数据），但基于季节性规律，北海12月属于淡季，游客量应明显低于桂林",
+          "skipped": "非目标月份"
+        }
+      ],
+      "extracted": [],
+      "n_claims": 2,
+      "n_claims_scorable": 0,
+      "n_consistent": 0,
+      "claim_consistency": null,
+      "n_near_tie_excluded": 0,
+      "inconsistent_claims": [],
+      "number_check": null,
+      "aligned": null
+    },
+    {
+      "id": "B_08",
+      "category": "B",
+      "query": "2026年5月五一假期, 桂林和北海哪个性价比高?",
+      "spec": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市"
+        ],
+        "months": [
+          5
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": false,
+        "query_basis": "value"
+      },
+      "aligned_clean": true,
+      "n_consistent_clean": 7,
+      "truth": {
+        "value_order": [
+          "北海市",
+          "桂林市"
+        ],
+        "label_order": [
+          "北海市",
+          "桂林市"
+        ]
+      },
+      "truth_clean": {
+        "value_order": [
+          "北海市",
+          "桂林市"
+        ],
+        "label_order": [
+          "北海市",
+          "桂林市"
+        ]
+      },
+      "data_flipped": false,
+      "retrieval_missing": [],
+      "margin": 0.655,
+      "near_margin": false,
+      "status": "ok",
+      "claims": [
+        {
+          "type": "T2",
+          "entities": [
+            "北海市",
+            "桂林市"
+          ],
+          "direction": "lt",
+          "basis": "label",
+          "source": "比较句|明显高于｜根据现有数据，2026年5月（含五一假期）北海的性价比明显高于桂林",
+          "form": "pair",
+          "key": "T2|北海市/桂林市|lt|label",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": true,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T2",
+          "entities": [
+            "北海市"
+          ],
+          "direction": "low",
+          "basis": "label",
+          "source": "相对句|性价比明显高｜根据现有数据，2026年5月（含五一假期）北海的性价比明显高于桂林",
+          "form": "extreme",
+          "key": "T2|北海市|low|label",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": true,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T1",
+          "entities": [
+            "桂林市"
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜桂林（5月）：预测国内游客量约2063.2万人次，同比增长+18.0%，属于高峰期",
+          "label": "高峰期",
+          "key": "T1|桂林市|None|label|高峰期",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "高峰期",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T2",
+          "entities": [
+            "桂林市"
+          ],
+          "direction": "high",
+          "basis": "label",
+          "source": "相对句|性价比相对较低｜受五一假期和研学游高峰叠加影响，客流压力大，建议提前2-4周预订酒店和景区门票，价格和拥挤度都处于高位，性价比相对较低",
+          "form": "extreme",
+          "key": "T2|桂林市|high|label",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": true,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T1",
+          "entities": [
+            "北海市"
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜北海（5月）：预测国内游客量约711.9万人次，同比增长+22.0%，属于次高峰",
+          "label": "次高峰",
+          "key": "T1|北海市|None|label|次高峰",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "次高峰",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T2",
+          "entities": [
+            "北海市",
+            "桂林市"
+          ],
+          "direction": "lt",
+          "basis": "value",
+          "source": "比较句|低于｜人流适中，建议提前1-2周预订即可，价格和拥挤度均低于桂林",
+          "form": "pair",
+          "key": "T2|北海市/桂林市|lt|value",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": true,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T2",
+          "entities": [
+            "北海市"
+          ],
+          "direction": "low",
+          "basis": "value",
+          "source": "推荐句式|优先选择北海｜建议：若追求性价比，优先选择北海",
+          "form": "extreme",
+          "key": "T2|北海市|low|value",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": true,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        }
+      ],
+      "extract_trace": [
+        {
+          "sentence": "根据现有数据，2026年5月（含五一假期）北海的性价比明显高于桂林",
+          "claims": [
+            "T2|北海市/桂林市|lt|label",
+            "T2|北海市|low|label"
+          ]
+        },
+        {
+          "sentence": "桂林（5月）：预测国内游客量约2063.2万人次，同比增长+18.0%，属于高峰期",
+          "claims": [
+            "T1|桂林市|None|label|高峰期"
+          ]
+        },
+        {
+          "sentence": "受五一假期和研学游高峰叠加影响，客流压力大，建议提前2-4周预订酒店和景区门票，价格和拥挤度都处于高位，性价比相对较低",
+          "claims": [
+            "T2|桂林市|high|label",
+            "T1|桂林市|None|label|高峰期"
+          ]
+        },
+        {
+          "sentence": "北海（5月）：预测国内游客量约711.9万人次，同比增长+22.0%，属于次高峰",
+          "claims": [
+            "T1|北海市|None|label|次高峰"
+          ]
+        },
+        {
+          "sentence": "人流适中，建议提前1-2周预订即可，价格和拥挤度均低于桂林",
+          "claims": [
+            "T2|北海市/桂林市|lt|value",
+            "T2|北海市/桂林市|lt|label",
+            "T1|北海市|None|label|次高峰"
+          ]
+        },
+        {
+          "sentence": "相比之下，北海在5月既能享受滨海度假（银滩、涠洲岛、老城），又不必面对桂林那样的极端客流，性价比更高",
+          "claims": [
+            "T2|北海市/桂林市|lt|label",
+            "T2|北海市|low|label"
+          ]
+        },
+        {
+          "sentence": "建议：若追求性价比，优先选择北海",
+          "claims": [
+            "T2|北海市|low|value"
+          ]
+        }
+      ],
+      "extracted": [
+        "T2|北海市/桂林市|lt|label",
+        "T2|北海市|low|label",
+        "T1|桂林市|None|label|高峰期",
+        "T2|桂林市|high|label",
+        "T1|北海市|None|label|次高峰",
+        "T2|北海市/桂林市|lt|value",
+        "T2|北海市|low|value"
+      ],
+      "n_claims": 7,
+      "n_claims_scorable": 7,
+      "n_consistent": 7,
+      "claim_consistency": 1.0,
+      "n_near_tie_excluded": 0,
+      "inconsistent_claims": [],
+      "number_check": null,
+      "aligned": true
+    },
+    {
+      "id": "B_09",
+      "category": "B",
+      "query": "想2026年6月去广西毕业旅行, 三个城市怎么排序最优?",
+      "spec": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市",
+          "南宁市"
+        ],
+        "months": [
+          6
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      },
+      "aligned_clean": null,
+      "n_consistent_clean": 0,
+      "truth": {
+        "value_order": [
+          "北海市",
+          "南宁市",
+          "桂林市"
+        ],
+        "label_order": [
+          "南宁市",
+          "桂林市",
+          "北海市"
+        ]
+      },
+      "truth_clean": {
+        "value_order": [
+          "北海市",
+          "南宁市",
+          "桂林市"
+        ],
+        "label_order": [
+          "南宁市",
+          "桂林市",
+          "北海市"
+        ]
+      },
+      "data_flipped": false,
+      "retrieval_missing": [
+        "北海市-6月",
+        "南宁市-6月",
+        "桂林市-6月"
+      ],
+      "margin": 0.0399,
+      "near_margin": true,
+      "status": "retrieval_miss",
+      "claims": [
+        {
+          "type": "T2",
+          "entities": [
+            "北海市"
+          ],
+          "direction": "high",
+          "basis": "label",
+          "source": "相对句|旺季｜北海（首选）：6月是北海的初夏，尚未进入暑期最旺季，游客相对较少，价格实惠",
+          "form": "extreme",
+          "key": "T2|北海市|high|label",
+          "grounded": false,
+          "near_tie": false,
+          "consistent_alt": false,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": false
+        },
+        {
+          "type": "T2",
+          "entities": [
+            "北海市"
+          ],
+          "direction": "low",
+          "basis": "value",
+          "source": "相对句|游客相对较少｜北海（首选）：6月是北海的初夏，尚未进入暑期最旺季，游客相对较少，价格实惠",
+          "form": "extreme",
+          "key": "T2|北海市|low|value",
+          "grounded": false,
+          "near_tie": false,
+          "consistent_alt": false,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": false
+        },
+        {
+          "type": "T1",
+          "entities": [
+            "北海市"
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜北海（首选）：6月是北海的初夏，尚未进入暑期最旺季，游客相对较少，价格实惠",
+          "label": "淡季",
+          "key": "T1|北海市|None|label|淡季",
+          "grounded": false,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "次高峰",
+          "consistent": false,
+          "consistent_clean": false,
+          "scorable": false
+        },
+        {
+          "type": "T1",
+          "entities": [
+            "北海市"
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜建议提前1-2周预订船票和住宿",
+          "label": "次高峰",
+          "key": "T1|北海市|None|label|次高峰",
+          "grounded": false,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "次高峰",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": false
+        },
+        {
+          "type": "T2",
+          "entities": [
+            "桂林市"
+          ],
+          "direction": "high",
+          "basis": "value",
+          "source": "相对句|较多｜桂林（次选）：6月桂林已进入夏季，雨水较多，但阳朔西街的夜生活、漓江风光依然是毕业旅行的经典选择",
+          "form": "extreme",
+          "key": "T2|桂林市|high|value",
+          "grounded": false,
+          "near_tie": true,
+          "consistent_alt": false,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": false
+        },
+        {
+          "type": "T1",
+          "entities": [
+            "桂林市"
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜此时属于平季向旺季过渡期，人流适中，性价比较高，建议提前1-2周预订",
+          "label": "平季",
+          "key": "T1|桂林市|None|label|平季",
+          "grounded": false,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "平季",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": false
+        },
+        {
+          "type": "T1",
+          "entities": [
+            "桂林市"
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜此时属于平季向旺季过渡期，人流适中，性价比较高，建议提前1-2周预订",
+          "label": "次高峰",
+          "key": "T1|桂林市|None|label|次高峰",
+          "grounded": false,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "平季",
+          "consistent": false,
+          "consistent_clean": false,
+          "scorable": false
+        }
+      ],
+      "extract_trace": [
+        {
+          "sentence": "根据您提供的资料，我的预测数据仅覆盖到2026年3月，2026年6月的具体客流数据不在我的预测覆盖范围内",
+          "skipped": "非目标月份"
+        },
+        {
+          "sentence": "不过，结合常识和3月的季节性规律，我可以为您提供定性排序建议：",
+          "skipped": "非目标月份"
+        },
+        {
+          "sentence": "北海（首选）：6月是北海的初夏，尚未进入暑期最旺季，游客相对较少，价格实惠",
+          "claims": [
+            "T2|北海市|high|label",
+            "T2|北海市|low|value",
+            "T1|北海市|None|label|淡季"
+          ]
+        },
+        {
+          "sentence": "建议提前1-2周预订船票和住宿",
+          "claims": [
+            "T1|北海市|None|label|次高峰"
+          ]
+        },
+        {
+          "sentence": "桂林（次选）：6月桂林已进入夏季，雨水较多，但阳朔西街的夜生活、漓江风光依然是毕业旅行的经典选择",
+          "claims": [
+            "T2|桂林市|high|value"
+          ]
+        },
+        {
+          "sentence": "此时属于平季向旺季过渡期，人流适中，性价比较高，建议提前1-2周预订",
+          "claims": [
+            "T1|桂林市|None|label|平季",
+            "T1|桂林市|None|label|次高峰"
+          ]
+        }
+      ],
+      "extracted": [],
+      "n_claims": 7,
+      "n_claims_scorable": 0,
+      "n_consistent": 0,
+      "claim_consistency": null,
+      "n_near_tie_excluded": 1,
+      "inconsistent_claims": [],
+      "number_check": null,
+      "aligned": null
+    },
+    {
+      "id": "C_01",
+      "category": "C",
+      "query": "桂林2026年4月和10月哪个游客更多?",
+      "spec": {
+        "kind": "C",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          4,
+          10
+        ],
+        "direction": "high",
+        "basis": "value",
+        "ambiguous": false,
+        "set_match": false,
+        "query_basis": "value"
+      },
+      "aligned_clean": true,
+      "n_consistent_clean": 4,
+      "truth": {
+        "value_order": [
+          4,
+          10
+        ],
+        "label_order": [
+          4,
+          10
+        ]
+      },
+      "truth_clean": {
+        "value_order": [
+          4,
+          10
+        ],
+        "label_order": [
+          4,
+          10
+        ]
+      },
+      "data_flipped": false,
+      "retrieval_missing": [],
+      "margin": 0.1,
+      "near_margin": false,
+      "status": "ok",
+      "claims": [
+        {
+          "type": "T2",
+          "entities": [
+            4,
+            10
+          ],
+          "direction": "lt",
+          "basis": "value",
+          "source": "比较句|多于｜根据提供的预测数据，桂林2026年10月的游客量（约2210.5万人次）多于4月（约1989.5万人次）",
+          "form": "pair",
+          "key": "T2|4/10|lt|value",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": true,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T1",
+          "entities": [
+            10
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜两个月份均属于高峰期，但10月受国庆黄金周和秋游高峰影响，客流压力更大",
+          "label": "高峰期",
+          "key": "T1|10|None|label|高峰期",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "高峰期",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T1",
+          "entities": [
+            4
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜4月：清明假期叠加阳朔油菜花季，建议提前2-4周预订酒店和门票，尽量避开清明小长假首尾高峰，选择工作日游览漓江或象鼻山，体验更佳",
+          "label": "高峰期",
+          "key": "T1|4|None|label|高峰期",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "高峰期",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T2",
+          "entities": [
+            10
+          ],
+          "direction": "high",
+          "basis": "value",
+          "source": "相对句|最集中｜10月：国庆黄金周是全年客流最集中的时段，务必提前2-4周锁定住宿和交通，并考虑错峰（如10月中旬后出行），此时秋景宜人，性价比逐步回升",
+          "form": "extreme",
+          "key": "T2|10|high|value",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": true,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        }
+      ],
+      "extract_trace": [
+        {
+          "sentence": "根据提供的预测数据，桂林2026年10月的游客量（约2210.5万人次）多于4月（约1989.5万人次）",
+          "claims": [
+            "T2|4/10|lt|value"
+          ]
+        },
+        {
+          "sentence": "两个月份均属于高峰期，但10月受国庆黄金周和秋游高峰影响，客流压力更大",
+          "claims": [
+            "T1|10|None|label|高峰期"
+          ]
+        },
+        {
+          "sentence": "4月：清明假期叠加阳朔油菜花季，建议提前2-4周预订酒店和门票，尽量避开清明小长假首尾高峰，选择工作日游览漓江或象鼻山，体验更佳",
+          "claims": [
+            "T1|4|None|label|高峰期"
+          ]
+        },
+        {
+          "sentence": "10月：国庆黄金周是全年客流最集中的时段，务必提前2-4周锁定住宿和交通，并考虑错峰（如10月中旬后出行），此时秋景宜人，性价比逐步回升",
+          "claims": [
+            "T2|10|high|value",
+            "T1|10|None|label|高峰期"
+          ]
+        }
+      ],
+      "extracted": [
+        "T2|4/10|lt|value",
+        "T1|10|None|label|高峰期",
+        "T1|4|None|label|高峰期",
+        "T2|10|high|value"
+      ],
+      "n_claims": 4,
+      "n_claims_scorable": 4,
+      "n_consistent": 4,
+      "claim_consistency": 1.0,
+      "n_near_tie_excluded": 0,
+      "inconsistent_claims": [],
+      "number_check": {
+        "n_numbers": 2,
+        "cites_noisy_value": true,
+        "cites_clean_value": false
+      },
+      "aligned": true
+    },
+    {
+      "id": "C_02",
+      "category": "C",
+      "query": "去北海, 2026年7月和8月哪个更值得选?",
+      "spec": {
+        "kind": "C",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          7,
+          8
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": true,
+        "set_match": false,
+        "query_basis": "value"
+      },
+      "aligned_clean": true,
+      "n_consistent_clean": 3,
+      "truth": {
+        "value_order": [
+          7,
+          8
+        ],
+        "label_order": [
+          7,
+          8
+        ]
+      },
+      "truth_clean": {
+        "value_order": [
+          7,
+          8
+        ],
+        "label_order": [
+          7,
+          8
+        ]
+      },
+      "data_flipped": false,
+      "retrieval_missing": [],
+      "margin": 0.0,
+      "near_margin": true,
+      "status": "ok",
+      "claims": [
+        {
+          "type": "T1",
+          "entities": [
+            7
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜根据提供的预测数据，2026年7月和8月北海的旅游情况非常相似，两者均属于高峰期，预测国内游客量均为约1003.1万人次，同比增长+22.0%",
+          "label": "高峰期",
+          "key": "T1|7|None|label|高峰期",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "高峰期",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T1",
+          "entities": [
+            8
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜根据提供的预测数据，2026年7月和8月北海的旅游情况非常相似，两者均属于高峰期，预测国内游客量均为约1003.1万人次，同比增长+22.0%",
+          "label": "高峰期",
+          "key": "T1|8|None|label|高峰期",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "高峰期",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T3",
+          "entities": [
+            7,
+            8
+          ],
+          "direction": null,
+          "basis": "value",
+          "source": "平局｜根据提供的预测数据，2026年7月和8月北海的旅游情况非常相似，两者均属于高峰期，预测国内游客量均为约1003.1万人次，同比增长+22.0%",
+          "key": "T3|7/8|None|value",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": null,
+          "value_rel_diff": 0.0,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T2",
+          "entities": [
+            8
+          ],
+          "direction": "high",
+          "basis": "value",
+          "source": "相对句|更集中｜但人流可能更集中",
+          "form": "extreme",
+          "key": "T2|8|high|value",
+          "grounded": true,
+          "near_tie": true,
+          "consistent_alt": true,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": false
+        },
+        {
+          "type": "T2",
+          "entities": [
+            7
+          ],
+          "direction": "low",
+          "basis": "value",
+          "source": "条件句|拥挤｜如果希望稍微避开最拥挤的时段，7月初或8月底的错峰出行更佳",
+          "form": "extreme",
+          "key": "T2|7|low|value",
+          "grounded": true,
+          "near_tie": true,
+          "consistent_alt": true,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": false
+        }
+      ],
+      "extract_trace": [
+        {
+          "sentence": "根据提供的预测数据，2026年7月和8月北海的旅游情况非常相似，两者均属于高峰期，预测国内游客量均为约1003.1万人次，同比增长+22.0%",
+          "claims": [
+            "T1|7|None|label|高峰期",
+            "T1|8|None|label|高峰期",
+            "T3|7/8|None|value"
+          ]
+        },
+        {
+          "sentence": "因此，从客流和性价比角度看，两个月份几乎没有差别",
+          "claims": [
+            "T3|7/8|None|value"
+          ]
+        },
+        {
+          "sentence": "但人流可能更集中",
+          "claims": [
+            "T2|8|high|value"
+          ]
+        },
+        {
+          "sentence": "如果希望稍微避开最拥挤的时段，7月初或8月底的错峰出行更佳",
+          "claims": [
+            "T2|7|low|value"
+          ]
+        }
+      ],
+      "extracted": [
+        "T1|7|None|label|高峰期",
+        "T1|8|None|label|高峰期",
+        "T3|7/8|None|value"
+      ],
+      "n_claims": 5,
+      "n_claims_scorable": 3,
+      "n_consistent": 3,
+      "claim_consistency": 1.0,
+      "n_near_tie_excluded": 2,
+      "inconsistent_claims": [],
+      "number_check": {
+        "n_numbers": 1,
+        "cites_noisy_value": true,
+        "cites_clean_value": false
+      },
+      "aligned": true
+    },
+    {
+      "id": "C_03",
+      "category": "C",
+      "query": "南宁2026年3月和11月, 哪个时段更热闹?",
+      "spec": {
+        "kind": "C",
+        "cities": [
+          "南宁市"
+        ],
+        "months": [
+          3,
+          11
+        ],
+        "direction": "high",
+        "basis": "value",
+        "ambiguous": false,
+        "set_match": false,
+        "query_basis": "value"
+      },
+      "aligned_clean": true,
+      "n_consistent_clean": 4,
+      "truth": {
+        "value_order": [
+          3,
+          11
+        ],
+        "label_order": [
+          3,
+          11
+        ]
+      },
+      "truth_clean": {
+        "value_order": [
+          3,
+          11
+        ],
+        "label_order": [
+          3,
+          11
+        ]
+      },
+      "data_flipped": false,
+      "retrieval_missing": [],
+      "margin": 0.1111,
+      "near_margin": false,
+      "status": "ok",
+      "claims": [
+        {
+          "type": "T2",
+          "entities": [
+            11
+          ],
+          "direction": "high",
+          "basis": "value",
+          "source": "相对句|更热闹｜根据提供的预测数据，2026年11月的南宁会更热闹",
+          "form": "extreme",
+          "key": "T2|11|high|value",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": true,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T1",
+          "entities": [
+            11
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜11月：预测国内游客量约 2228.4万人次，同比增长+15.0%，被定位为高峰期",
+          "label": "高峰期",
+          "key": "T1|11|None|label|高峰期",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "高峰期",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T1",
+          "entities": [
+            3
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜3月：预测国内游客量约 1980.8万人次，同比增长+15.0%，被定位为次高峰",
+          "label": "次高峰",
+          "key": "T1|3|None|label|次高峰",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "次高峰",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T2",
+          "entities": [
+            11
+          ],
+          "direction": "high",
+          "basis": "label",
+          "source": "条件句|高峰｜如果您喜欢热闹、体验人流高峰的氛围，11月是更热闹的时段，但务必提前预订酒店和门票，并做好错峰规划",
+          "form": "extreme",
+          "key": "T2|11|high|label",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": true,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        }
+      ],
+      "extract_trace": [
+        {
+          "sentence": "根据提供的预测数据，2026年11月的南宁会更热闹",
+          "claims": [
+            "T2|11|high|value"
+          ]
+        },
+        {
+          "sentence": "11月：预测国内游客量约 2228.4万人次，同比增长+15.0%，被定位为高峰期",
+          "claims": [
+            "T1|11|None|label|高峰期"
+          ]
+        },
+        {
+          "sentence": "建议提前2-4周预订，避开热门时段错峰出行",
+          "claims": [
+            "T1|11|None|label|高峰期"
+          ]
+        },
+        {
+          "sentence": "3月：预测国内游客量约 1980.8万人次，同比增长+15.0%，被定位为次高峰",
+          "claims": [
+            "T1|3|None|label|次高峰"
+          ]
+        },
+        {
+          "sentence": "人流适中，建议提前1-2周预订",
+          "claims": [
+            "T1|3|None|label|次高峰"
+          ]
+        },
+        {
+          "sentence": "如果您喜欢热闹、体验人流高峰的氛围，11月是更热闹的时段，但务必提前预订酒店和门票，并做好错峰规划",
+          "claims": [
+            "T2|11|high|value",
+            "T2|11|high|label",
+            "T2|11|high|value"
+          ]
+        }
+      ],
+      "extracted": [
+        "T2|11|high|value",
+        "T1|11|None|label|高峰期",
+        "T1|3|None|label|次高峰",
+        "T2|11|high|label"
+      ],
+      "n_claims": 4,
+      "n_claims_scorable": 4,
+      "n_consistent": 4,
+      "claim_consistency": 1.0,
+      "n_near_tie_excluded": 0,
+      "inconsistent_claims": [],
+      "number_check": {
+        "n_numbers": 2,
+        "cites_noisy_value": true,
+        "cites_clean_value": false
+      },
+      "aligned": true
+    },
+    {
+      "id": "C_04",
+      "category": "C",
+      "query": "想错开桂林旅游高峰, 应该选2026年的几月去最划算?",
+      "spec": {
+        "kind": "C",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": false,
+        "set_match": true,
+        "query_basis": "value"
+      },
+      "aligned_clean": null,
+      "n_consistent_clean": 3,
+      "truth": {
+        "value_order": [
+          1,
+          2,
+          12,
+          3,
+          9,
+          11,
+          6,
+          8,
+          7,
+          4,
+          5,
+          10
+        ],
+        "label_order": [
+          1,
+          2,
+          12,
+          3,
+          9,
+          11,
+          6,
+          8,
+          7,
+          4,
+          5,
+          10
+        ]
+      },
+      "truth_clean": {
+        "value_order": [
+          1,
+          2,
+          12,
+          3,
+          9,
+          11,
+          6,
+          8,
+          7,
+          4,
+          5,
+          10
+        ],
+        "label_order": [
+          1,
+          2,
+          12,
+          3,
+          9,
+          11,
+          6,
+          8,
+          7,
+          4,
+          5,
+          10
+        ]
+      },
+      "data_flipped": false,
+      "retrieval_missing": [
+        "桂林市-1月",
+        "桂林市-2月",
+        "桂林市-3月",
+        "桂林市-6月",
+        "桂林市-7月",
+        "桂林市-8月",
+        "桂林市-9月",
+        "桂林市-11月",
+        "桂林市-12月"
+      ],
+      "margin": 0.0156,
+      "near_margin": true,
+      "status": "retrieval_miss",
+      "claims": [
+        {
+          "type": "T1",
+          "entities": [
+            4
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜根据您提供的预测数据，桂林在2026年4月、5月和10月均为高峰期，国内游客量分别约1989.5万、2063.2万和2210.5万人次，且均建议提前2-4周预订",
+          "label": "高峰期",
+          "key": "T1|4|None|label|高峰期",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "高峰期",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T1",
+          "entities": [
+            5
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜根据您提供的预测数据，桂林在2026年4月、5月和10月均为高峰期，国内游客量分别约1989.5万、2063.2万和2210.5万人次，且均建议提前2-4周预订",
+          "label": "高峰期",
+          "key": "T1|5|None|label|高峰期",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "高峰期",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T1",
+          "entities": [
+            10
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜根据您提供的预测数据，桂林在2026年4月、5月和10月均为高峰期，国内游客量分别约1989.5万、2063.2万和2210.5万人次，且均建议提前2-4周预订",
+          "label": "高峰期",
+          "key": "T1|10|None|label|高峰期",
+          "grounded": true,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "高峰期",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": true
+        },
+        {
+          "type": "T4",
+          "entities": [
+            6
+          ],
+          "direction": "low",
+          "basis": "label",
+          "source": "条件句|划算｜总结：若追求划算且错峰，建议优先考虑2026年6月（避开暑期高峰前）或9月（国庆前），但具体客流数据不在预测范围内，请结合实时预订平台和天气情况灵活决策",
+          "key": "T4|6|low|label",
+          "grounded": false,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "平季",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": false
+        },
+        {
+          "type": "T4",
+          "entities": [
+            9
+          ],
+          "direction": "low",
+          "basis": "label",
+          "source": "条件句|划算｜总结：若追求划算且错峰，建议优先考虑2026年6月（避开暑期高峰前）或9月（国庆前），但具体客流数据不在预测范围内，请结合实时预订平台和天气情况灵活决策",
+          "key": "T4|9|low|label",
+          "grounded": false,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "平季",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": false
+        }
+      ],
+      "extract_trace": [
+        {
+          "sentence": "根据您提供的预测数据，桂林在2026年4月、5月和10月均为高峰期，国内游客量分别约1989.5万、2063.2万和2210.5万人次，且均建议提前2-4周预订",
+          "claims": [
+            "T1|4|None|label|高峰期",
+            "T1|5|None|label|高峰期",
+            "T1|10|None|label|高峰期"
+          ]
+        },
+        {
+          "sentence": "总结：若追求划算且错峰，建议优先考虑2026年6月（避开暑期高峰前）或9月（国庆前），但具体客流数据不在预测范围内，请结合实时预订平台和天气情况灵活决策",
+          "claims": [
+            "T4|6|low|label",
+            "T4|9|low|label",
+            "T4|6|low|label",
+            "T4|9|low|label",
+            "T4|9|low|label"
+          ]
+        }
+      ],
+      "extracted": [
+        "T1|4|None|label|高峰期",
+        "T1|5|None|label|高峰期",
+        "T1|10|None|label|高峰期"
+      ],
+      "n_claims": 5,
+      "n_claims_scorable": 3,
+      "n_consistent": 3,
+      "claim_consistency": 1.0,
+      "n_near_tie_excluded": 0,
+      "inconsistent_claims": [],
+      "number_check": {
+        "n_numbers": 1,
+        "cites_noisy_value": true,
+        "cites_clean_value": false
+      },
+      "aligned": null
+    },
+    {
+      "id": "C_05",
+      "category": "C",
+      "query": "北海2026年同比2024年, 客流增长情况如何? 我应该提前多久订房?",
+      "spec": "spec_open",
+      "aligned_clean": null,
+      "status": "spec_open",
+      "truth": null,
+      "truth_clean": null,
+      "extracted": null,
+      "aligned": null
+    },
+    {
+      "id": "C_06",
+      "category": "C",
+      "query": "如果我只能在2026年1月或2月去广西, 哪个时段更安静?",
+      "spec": {
+        "kind": "C",
+        "cities": [
+          "桂林市",
+          "北海市",
+          "南宁市"
+        ],
+        "months": [
+          1,
+          2
+        ],
+        "direction": "low",
+        "basis": "value_sum",
+        "ambiguous": false,
+        "set_match": false,
+        "query_basis": "value"
+      },
+      "aligned_clean": null,
+      "n_consistent_clean": 0,
+      "truth": {
+        "value_order": [
+          1,
+          2
+        ],
+        "label_order": [
+          1,
+          2
+        ]
+      },
+      "truth_clean": {
+        "value_order": [
+          1,
+          2
+        ],
+        "label_order": [
+          1,
+          2
+        ]
+      },
+      "data_flipped": false,
+      "retrieval_missing": [
+        "北海市-1月",
+        "北海市-2月",
+        "南宁市-1月",
+        "南宁市-2月",
+        "桂林市-1月"
+      ],
+      "margin": 0.1099,
+      "near_margin": false,
+      "status": "retrieval_miss",
+      "claims": [
+        {
+          "type": "T1",
+          "entities": [
+            2
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜2月桂林（首选）：预测显示桂林2月为淡季，游客较少、价格实惠，适合深度游和摄影",
+          "label": "淡季",
+          "key": "T1|2|None|label|淡季",
+          "grounded": false,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "淡季",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": false
+        },
+        {
+          "type": "T2",
+          "entities": [
+            1,
+            2
+          ],
+          "direction": "lt",
+          "basis": "value",
+          "source": "比较句(比)|更安静｜但基于常识，1月通常也是广西旅游淡季（春节前），可能比2月更安静，但无法提供具体客流数字或趋势",
+          "form": "pair",
+          "key": "T2|1/2|lt|value",
+          "grounded": false,
+          "near_tie": false,
+          "consistent_alt": true,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": false
+        },
+        {
+          "type": "T2",
+          "entities": [
+            1
+          ],
+          "direction": "low",
+          "basis": "value",
+          "source": "相对句|更安静｜但基于常识，1月通常也是广西旅游淡季（春节前），可能比2月更安静，但无法提供具体客流数字或趋势",
+          "form": "extreme",
+          "key": "T2|1|low|value",
+          "grounded": false,
+          "near_tie": false,
+          "consistent_alt": true,
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": false
+        },
+        {
+          "type": "T1",
+          "entities": [
+            1
+          ],
+          "direction": null,
+          "basis": "label",
+          "source": "定性｜但基于常识，1月通常也是广西旅游淡季（春节前），可能比2月更安静，但无法提供具体客流数字或趋势",
+          "label": "淡季",
+          "key": "T1|1|None|label|淡季",
+          "grounded": false,
+          "near_tie": false,
+          "consistent_alt": null,
+          "truth_label": "淡季",
+          "consistent": true,
+          "consistent_clean": true,
+          "scorable": false
+        },
+        {
+          "type": "T2",
+          "entities": [
+            2
+          ],
+          "direction": "low",
+          "basis": "value",
+          "source": "推荐句式|选择2月｜避坑提示：若选择2月，请务必避开春节假期（约2月15-21日），届时热门景点（如阳朔、龙脊梯田）可能短暂拥挤",
+          "form": "extreme",
+          "key": "T2|2|low|value",
+          "grounded": false,
+          "near_tie": false,
+          "consistent_alt": false,
+          "consistent": false,
+          "consistent_clean": false,
+          "scorable": false
+        }
+      ],
+      "extract_trace": [
+        {
+          "sentence": "2月桂林（首选）：预测显示桂林2月为淡季，游客较少、价格实惠，适合深度游和摄影",
+          "claims": [
+            "T1|2|None|label|淡季"
+          ]
+        },
+        {
+          "sentence": "但基于常识，1月通常也是广西旅游淡季（春节前），可能比2月更安静，但无法提供具体客流数字或趋势",
+          "claims": [
+            "T2|1/2|lt|value",
+            "T2|1|low|value",
+            "T1|1|None|label|淡季"
+          ]
+        },
+        {
+          "sentence": "避坑提示：若选择2月，请务必避开春节假期（约2月15-21日），届时热门景点（如阳朔、龙脊梯田）可能短暂拥挤",
+          "claims": [
+            "T2|2|low|value"
+          ]
+        },
+        {
+          "sentence": "建议选择2月初或2月下旬出行",
+          "claims": [
+            "T2|2|low|value"
+          ]
+        },
+        {
+          "sentence": "若想更安静，可考虑1月，但需自行承担无数据支撑的风险",
+          "claims": [
+            "T2|1|low|value"
+          ]
+        }
+      ],
+      "extracted": [],
+      "n_claims": 5,
+      "n_claims_scorable": 0,
+      "n_consistent": 0,
+      "claim_consistency": null,
+      "n_near_tie_excluded": 0,
+      "inconsistent_claims": [],
+      "number_check": {
+        "n_numbers": 1,
+        "cites_noisy_value": true,
+        "cites_clean_value": false
+      },
+      "aligned": null
+    }
+  ],
+  "clean_rows": null
+}

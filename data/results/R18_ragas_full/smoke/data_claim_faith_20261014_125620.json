@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "traces": "data/results/R18_ragas_full/smoke/ragas_qwenmax_3q_20261014_125110_traces.json",
+    "result_file": "data/results/R14_main/run1/comparison_run1.json",
+    "definition": "MEMO_R10 第八节；data-claim 正则见脚本 DATA_CLAIM_PATTERNS；statement 级 micro",
+    "ratio_systems": [
+      "SystemC_CA_ForecastRAG"
+    ],
+    "timestamp": "20261014_125620"
+  },
+  "summary": {
+    "SystemA_PureLLM": {
+      "ratio_defined": false,
+      "n_questions": 3,
+      "n_statements": 80,
+      "n_data_claim": 0,
+      "n_data_claim_v1": 0,
+      "n_questions_with_claim": 0,
+      "data_claim_faithfulness": null,
+      "hist_n_data_claim_per_question": {
+        "0": 3
+      },
+      "zero_verdict_claims": []
+    },
+    "SystemB_StaticRAG": {
+      "ratio_defined": false,
+      "n_questions": 3,
+      "n_statements": 78,
+      "n_data_claim": 0,
+      "n_data_claim_v1": 0,
+      "n_questions_with_claim": 0,
+      "data_claim_faithfulness": null,
+      "hist_n_data_claim_per_question": {
+        "0": 3
+      },
+      "zero_verdict_claims": []
+    },
+    "SystemBplus_AdvancedRAG": {
+      "ratio_defined": false,
+      "n_questions": 3,
+      "n_statements": 61,
+      "n_data_claim": 0,
+      "n_data_claim_v1": 0,
+      "n_questions_with_claim": 0,
+      "data_claim_faithfulness": null,
+      "hist_n_data_claim_per_question": {
+        "0": 3
+      },
+      "zero_verdict_claims": []
+    },
+    "SystemC_CA_ForecastRAG": {
+      "ratio_defined": true,
+      "n_questions": 3,
+      "n_statements": 68,
+      "n_data_claim": 5,
+      "n_data_claim_v1": 5,
+      "n_questions_with_claim": 3,
+      "data_claim_faithfulness": 1.0,
+      "hist_n_data_claim_per_question": {
+        "1": 1,
+        "2": 2
+      },
+      "zero_verdict_claims": []
+    }
+  },
+  "per_question": {
+    "SystemA_PureLLM": [
+      {
+        "query_id": "A_GL_01",
+        "n_statements": 21,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_02",
+        "n_statements": 26,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_03",
+        "n_statements": 33,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      }
+    ],
+    "SystemB_StaticRAG": [
+      {
+        "query_id": "A_GL_01",
+        "n_statements": 27,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_02",
+        "n_statements": 29,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_03",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      }
+    ],
+    "SystemBplus_AdvancedRAG": [
+      {
+        "query_id": "A_GL_01",
+        "n_statements": 25,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_02",
+        "n_statements": 14,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      },
+      {
+        "query_id": "A_GL_03",
+        "n_statements": 22,
+        "n_data_claim": 0,
+        "n_data_claim_v1": 0,
+        "data_claim_statements": []
+      }
+    ],
+    "SystemC_CA_ForecastRAG": [
+      {
+        "query_id": "A_GL_01",
+        "n_statements": 29,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "预计2026年4月国内游客量约1989.5万人次。",
+            "reason": "文中直接提到2026年4月预测国内游客量约为1989.5万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "预计2026年4月国内游客量同比增长18.0%。",
+            "reason": "文中明确指出2026年4月国内游客量同比增长+18.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_GL_02",
+        "n_statements": 23,
+        "n_data_claim": 2,
+        "n_data_claim_v1": 2,
+        "data_claim_statements": [
+          {
+            "statement": "2026年7月桂林预计接待国内游客约1842.2万人次。",
+            "reason": "根据上下文，2026年7月桂林市的预测国内游客量为约1842.2万人次。",
+            "verdict": 1
+          },
+          {
+            "statement": "2026年7月桂林的游客数量同比增长18.0%。",
+            "reason": "根据上下文，2026年7月桂林市的游客数量同比增长率为+18.0%。",
+            "verdict": 1
+          }
+        ]
+      },
+      {
+        "query_id": "A_GL_03",
+        "n_statements": 16,
+        "n_data_claim": 1,
+        "n_data_claim_v1": 1,
+        "data_claim_statements": [
+          {
+            "statement": "根据预测数据，桂林市2026年10月国内游客量约2210.5万人次，同比增长18.0%。",
+            "reason": "上下文明确提到2026年10月桂林市国内游客量约为2210.5万人次，同比增长18.0%。",
+            "verdict": 1
+          }
+        ]
+      }
+    ]
+  }
+}

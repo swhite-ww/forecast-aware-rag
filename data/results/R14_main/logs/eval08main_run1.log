@@ -1,0 +1,33 @@
+[INFO] 加载 v3 comparison: data/results/R14_main/run1/comparison_run1.json
+[INFO] 加载 chroma metadata: data/chroma_db
+[INFO] 186 条文档 metadata 已索引
+[INFO] 116 题, 系统: ['SystemA_PureLLM', 'SystemB_StaticRAG', 'SystemBplus_AdvancedRAG', 'SystemC_CA_ForecastRAG']
+
+==============================================================================
+严格指标 - 整体 (116 题平均)
+==============================================================================
+系统                              value_hit     unit_hit   avg_fc_n
+------------------------------------------------------------------------------
+SystemA_PureLLM                     0.000        0.830        0.0
+SystemB_StaticRAG                   0.000        0.782        0.0
+SystemBplus_AdvancedRAG             0.000        0.842        0.0
+SystemC_CA_ForecastRAG              0.737        0.931        3.0
+
+==============================================================================
+严格指标 - 按类别 (value_hit_rate)
+==============================================================================
+类别        n   SystemA_PureLL   SystemB_Static   SystemBplus_Ad   SystemC_CA_For
+-------------------------------------------------------------------------------
+A        36            0.000           0.000           0.000           0.889
+B        26            0.000           0.000           0.000           0.750
+C        18            0.000           0.000           0.000           0.889
+D        15            0.000           0.000           0.000           0.333
+E        12            0.000           0.000           0.000           0.667
+F         9            0.000           0.000           0.000           0.556
+SystemA_PureLLM: n_valid=116, n_gen_failed=0, failed_ids=[]
+SystemB_StaticRAG: n_valid=116, n_gen_failed=0, failed_ids=[]
+SystemBplus_AdvancedRAG: n_valid=116, n_gen_failed=0, failed_ids=[]
+SystemC_CA_ForecastRAG: n_valid=116, n_gen_failed=0, failed_ids=[]
+
+[OK] JSON: data/results/R14_main/run1/eval/08/main/v3_strict_20261010_122553.json
+[OK] MD:   data/results/R14_main/run1/eval/08/main/v3_strict_20261010_122553.md

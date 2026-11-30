@@ -1,0 +1,29 @@
+Step 1: 预测 → 文档
+  生成 36 条预测文档 -> data/noise/forecast_docs_k70_seed2.json
+
+Step 2: 构建静态景点知识库 (--kb v2)
+  载入 150 条景点文档 <- ./data/static_kb_v2.json
+  按城市: {'桂林市': 54, '北海市': 48, '南宁市': 48}
+  快照 -> ./data/static_kb.json
+
+Step 3: 向量化并存入 ChromaDB
+[embedder] 尝试加载 BAAI/bge-small-zh-v1.5 ...
+[embedder] OK: 使用真实 bge-small-zh (dim=512)
+  forecasts collection: 186 条文档 (预测 + 景点)
+  static_only collection: 150 条文档 (仅景点)
+  build meta -> data/noise/chroma_k70_seed2/build_meta.json
+  {"kb_version": "v2", "kb_source": "./data/static_kb_v2.json", "forecast_path": "/root/autodl-tmp/rag_prototype/data/noise/forecasts_noise_k70_seed2.json", "forecast_sha256": "63f839ab35b03eafbae4f5c7ca284a30d30eba10cffa57d1c9902d5d5aa55763", "docs_path": "/root/autodl-tmp/rag_prototype/data/noise/forecast_docs_k70_seed2.json", "chroma_dir": "data/noise/chroma_k70_seed2", "allow_fallback": false, "embedder": "bge-small-zh", "n_forecast": 36, "n_static": 150, "built_at": "2026-10-10T14:35:47"}
+
+示例文档预览:
+------------------------------------------------------------
+预测文档:
+【桂林市 2026年1月旅游需求预测】
+预测国内游客量: 约 744.2 万人次, 同比增长 -8.3%。
+季节性定位: 淡季。
+当月主要事件: 春节假期(部分)、避寒游。
+出行建议关键字: 游客较少, 价格实惠, 适合深度游和摄影。
+预测置信度: medium。
+------------------------------------------------------------
+景点文档:
+【桂林市景点: 桂林漓江景区】
+漓江属珠江水系桂江上游，桂林至阳朔段水路约八十三公里，两岸为典型的峰林峰丛喀斯特地貌。沿途有杨堤、九马画山、黄布倒影、兴坪等景观段，其中黄布倒影是第五套人民币二十元纸币背面图案的取景地。游览方式分大船全程游与杨堤至兴坪段竹筏游两类，也可沿岸步行或骑行到兴坪一带观景。

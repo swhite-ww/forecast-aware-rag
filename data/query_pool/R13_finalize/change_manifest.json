@@ -1,0 +1,3469 @@
+{
+  "baseline_commit": "7886d6326c0461caa31fda0a107cf52003cd16a4",
+  "candidate_file": "data/query_pool/T4_expand/queryset_v2_candidate.json",
+  "candidate_sha256": "2ab4ba9776e255006c968af1d8930fd7ef712872a582a4106de79f5ef5a4fa07",
+  "canonicalization": "json.dumps(TEST_QUERIES, ensure_ascii=False, sort_keys=True, separators=(\",\", \":\")).encode(\"utf-8\")",
+  "queryset_sha256": "44965076fbe50d39da5eac1f1436e274fe7838aa8931f1ab382275ae02d888d6",
+  "entries": [
+    {
+      "source_id": "A_GL_01",
+      "formal_id": "A_GL_01",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            4
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "测试高峰期(4月seasonal_coef=1.40)的预订紧迫度建议",
+          "new_present": true,
+          "new": "测试指定月份出行准备与预订紧迫度建议"
+        }
+      }
+    },
+    {
+      "source_id": "A_GL_02",
+      "formal_id": "A_GL_02",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            7
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "A_GL_03",
+      "formal_id": "A_GL_03",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            10
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "测试国庆超高峰(coef=1.50), 应该强烈警示拥挤",
+          "new_present": true,
+          "new": "测试国庆出行的客流判断与拥挤提醒"
+        }
+      }
+    },
+    {
+      "source_id": "A_GL_05",
+      "formal_id": "A_GL_05",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            12
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "测试淡季(coef=0.80)+特殊人群",
+          "new_present": true,
+          "new": "测试12月出行与老年人群适配建议"
+        }
+      }
+    },
+    {
+      "source_id": "A_GL_06",
+      "formal_id": "A_GL_06",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            9
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "测试平季(coef=0.95)的中等紧迫度建议",
+          "new_present": true,
+          "new": "测试9月中下旬出行的预订紧迫度建议"
+        }
+      }
+    },
+    {
+      "source_id": "A_BH_01",
+      "formal_id": "A_BH_01",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            8
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "测试暑期超高峰(coef=1.55), 应强烈建议立即预订",
+          "new_present": true,
+          "new": "测试8月暑期出行的酒店预订建议"
+        }
+      }
+    },
+    {
+      "source_id": "A_BH_02",
+      "formal_id": "A_BH_02",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            2
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "A_BH_04",
+      "formal_id": "A_BH_04",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            3
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "A_BH_05",
+      "formal_id": "A_BH_05",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            11
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "A_BH_06",
+      "formal_id": "A_BH_06",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            6
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "A_NN_01",
+      "formal_id": "A_NN_01",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            3
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "A_NN_03",
+      "formal_id": "A_NN_03",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            11
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "A_NN_04",
+      "formal_id": "A_NN_04",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            5
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "A_NN_06",
+      "formal_id": "A_NN_06",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            2
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        },
+        "query": {
+          "old_present": true,
+          "old": "2026年1月春节假期适合去南宁吗?",
+          "new_present": true,
+          "new": "2026年2月春节假期适合去南宁吗?"
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "测试春节淡季(南宁不像北海是避寒地)的判断",
+          "new_present": true,
+          "new": "测试南宁2月春节假期出行是否合适的判断"
+        }
+      }
+    },
+    {
+      "source_id": "A_GL_07",
+      "formal_id": "A_GL_07",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_GL_08",
+      "formal_id": "A_GL_08",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_GL_09",
+      "formal_id": "A_GL_09",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_GL_10",
+      "formal_id": "A_GL_10",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_BH_07",
+      "formal_id": "A_BH_07",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_BH_08",
+      "formal_id": "A_BH_08",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_BH_09",
+      "formal_id": "A_BH_09",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_BH_10",
+      "formal_id": "A_BH_10",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_NN_07",
+      "formal_id": "A_NN_07",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_NN_08",
+      "formal_id": "A_NN_08",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_NN_09",
+      "formal_id": "A_NN_09",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_GL_11",
+      "formal_id": "A_GL_11",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 A_GL_07（month: 中秋节→1月）；考指定节假日（中秋）出行桂林的衣着准备",
+          "new_present": true,
+          "new": "受控扩展自 A_GL_07；考桂林市1月的出行准备与适宜性判断"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_GL_12",
+      "formal_id": "A_GL_12",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 A_GL_09（month: 十月→六月）；考指定月份（10月末）出行桂林是否合适的开放式判断",
+          "new_present": true,
+          "new": "受控扩展自 A_GL_09；考桂林市6月的出行准备与适宜性判断"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_GL_13",
+      "formal_id": "A_GL_13",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 A_GL_10（month: 五月→八月）；考指定月份（5月底）出行桂林是否值得的开放式判断",
+          "new_present": true,
+          "new": "受控扩展自 A_GL_10；考桂林市8月的出行准备与适宜性判断"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_GL_14",
+      "formal_id": "A_GL_14",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 A_GL_07（month: 中秋节→11月）；考指定节假日（中秋）出行桂林的衣着准备",
+          "new_present": true,
+          "new": "受控扩展自 A_GL_07；考桂林市11月的出行准备与适宜性判断"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_BH_11",
+      "formal_id": "A_BH_11",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 A_BH_08（month: 三月→一月）；考指定月份（3月）北海的客流情况",
+          "new_present": true,
+          "new": "受控扩展自 A_BH_08；考北海市1月的出行准备与适宜性判断"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_BH_12",
+      "formal_id": "A_BH_12",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 A_BH_09（month: 国庆节期间→4月）；考指定节假日（国庆）北海的客流情况",
+          "new_present": true,
+          "new": "受控扩展自 A_BH_09；考北海市4月的出行准备与适宜性判断"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_BH_13",
+      "formal_id": "A_BH_13",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 A_BH_07（month: 中秋→5月）；考指定节假日（中秋）北海短途行程中岛屿一日游是否值得安排",
+          "new_present": true,
+          "new": "受控扩展自 A_BH_07；考北海市5月的出行准备与适宜性判断"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_BH_14",
+      "formal_id": "A_BH_14",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 A_BH_08（month: 三月→七月）；考指定月份（3月）北海的客流情况",
+          "new_present": true,
+          "new": "受控扩展自 A_BH_08；考北海市7月的出行准备与适宜性判断"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_NN_10",
+      "formal_id": "A_NN_10",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 A_NN_07（month: 7月→2月）；考指定月份（7月）出行南宁的物品准备",
+          "new_present": true,
+          "new": "受控扩展自 A_NN_07；考南宁市2月的出行准备与适宜性判断"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_NN_11",
+      "formal_id": "A_NN_11",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 A_NN_08（month: 中秋节→6月）；考指定节假日（中秋）出行南宁的开放式推荐",
+          "new_present": true,
+          "new": "受控扩展自 A_NN_08；考南宁市6月的出行准备与适宜性判断"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_NN_12",
+      "formal_id": "A_NN_12",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 A_NN_09（month: 4月→10月）；考指定日期（4月上旬）南宁的客流情况",
+          "new_present": true,
+          "new": "受控扩展自 A_NN_09；考南宁市10月的出行准备与适宜性判断"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "B_01",
+      "formal_id": "B_01",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            7
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "B_02",
+      "formal_id": "B_02",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "high"
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            2
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "B_03",
+      "formal_id": "B_03",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "low"
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            4
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "B_04",
+      "formal_id": "B_04",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "low"
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            10
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "B_05",
+      "formal_id": "B_05",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            8
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "B_06",
+      "formal_id": "B_06",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            3
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "B_07",
+      "formal_id": "B_07",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "low"
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            12
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "B_08",
+      "formal_id": "B_08",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "low"
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            5
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "B_09",
+      "formal_id": "B_09",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            6
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "B_10",
+      "formal_id": "B_10",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "B_11",
+      "formal_id": "B_11",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "B_12",
+      "formal_id": "B_12",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "B_13",
+      "formal_id": "B_13",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "B_14",
+      "formal_id": "B_14",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "B_15",
+      "formal_id": "B_15",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "B_16",
+      "formal_id": "B_16",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 B_10（month: 8月→11月）；桂林-南宁两城同月对比，开放式问法，无客流偏好",
+          "new_present": true,
+          "new": "受控扩展自 B_10；考桂林、南宁11月的多城市同月选择"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "B_17",
+      "formal_id": "B_17",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 B_14（month: 五一→10月）；桂林-南宁两城五一期间对比，开放式问法，无客流偏好",
+          "new_present": true,
+          "new": "受控扩展自 B_14；考桂林、南宁10月的多城市同月选择"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "B_18",
+      "formal_id": "B_18",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 B_15（month: 4月→2月）；桂林-南宁两城同月对比，开放式问法，无客流偏好",
+          "new_present": true,
+          "new": "受控扩展自 B_15；考桂林、南宁2月的多城市同月选择"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "B_19",
+      "formal_id": "B_19",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 B_11（city: 北海→南宁; month: 7月→6月）；北海-桂林两城同月对比，开放式问法，无客流偏好",
+          "new_present": true,
+          "new": "受控扩展自 B_11；考桂林、南宁6月的多城市同月选择"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "B_20",
+      "formal_id": "B_20",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 B_12（city: 北海市→南宁市; month: 国庆→12月）；北海-桂林两城国庆期间对比，开放式问法",
+          "new_present": true,
+          "new": "受控扩展自 B_12；考桂林、南宁12月的多城市同月选择"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "B_21",
+      "formal_id": "B_21",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 B_10（month: 8月→1月）；桂林-南宁两城同月对比，开放式问法，无客流偏好",
+          "new_present": true,
+          "new": "受控扩展自 B_10；考桂林、南宁1月的多城市同月选择"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "B_22",
+      "formal_id": "B_22",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 B_11（month: 7月→1月）；北海-桂林两城同月对比，开放式问法，无客流偏好",
+          "new_present": true,
+          "new": "受控扩展自 B_11；考桂林、北海1月的多城市同月选择"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "B_23",
+      "formal_id": "B_23",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 B_12（month: 国庆→4月）；北海-桂林两城国庆期间对比，开放式问法",
+          "new_present": true,
+          "new": "受控扩展自 B_12；考桂林、北海4月的多城市同月选择"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "B_24",
+      "formal_id": "B_24",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 B_13（month: 八月→十二月）；南宁、桂林、北海三城同月取舍，开放式问法，无客流偏好",
+          "new_present": true,
+          "new": "受控扩展自 B_13；考桂林、北海、南宁12月的多城市同月选择"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "B_25",
+      "formal_id": "B_25",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 B_13（month: 八月→三月）；南宁、桂林、北海三城同月取舍，开放式问法，无客流偏好",
+          "new_present": true,
+          "new": "受控扩展自 B_13；考桂林、北海、南宁3月的多城市同月选择"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_NN_05",
+      "formal_id": "B_26",
+      "origin": "author_constructed",
+      "changes": {
+        "category": {
+          "old_present": true,
+          "old": "A",
+          "new_present": true,
+          "new": "B"
+        },
+        "city": {
+          "old_present": true,
+          "old": "南宁市",
+          "new_present": true,
+          "new": null
+        },
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "id": {
+          "old_present": true,
+          "old": "A_NN_05",
+          "new_present": true,
+          "new": "B_26"
+        },
+        "legacy_id": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "A_NN_05"
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            8
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        },
+        "type": {
+          "old_present": true,
+          "old": "time_sensitive",
+          "new_present": true,
+          "new": "comparative"
+        }
+      }
+    },
+    {
+      "source_id": "C_01",
+      "formal_id": "C_01",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "high"
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            4,
+            10
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "C_02",
+      "formal_id": "C_02",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            7,
+            8
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "C_03",
+      "formal_id": "C_03",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "high"
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            3,
+            11
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "C_04",
+      "formal_id": "C_04",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "low"
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": []
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "C_07",
+      "formal_id": "C_07",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "C_08",
+      "formal_id": "C_08",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "C_09",
+      "formal_id": "C_09",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "C_10",
+      "formal_id": "C_10",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "C_11",
+      "formal_id": "C_11",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 C_07（city: 桂林→南宁）；考桂林两个月份之间的出行对比",
+          "new_present": true,
+          "new": "受控扩展自 C_07；考南宁市4月、9月的同城跨时段选择"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "C_12",
+      "formal_id": "C_12",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 C_08（city: 北海→桂林）；考北海两个月份之间的出行对比",
+          "new_present": true,
+          "new": "受控扩展自 C_08；考桂林市8月、10月的同城跨时段选择"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "C_13",
+      "formal_id": "C_13",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 C_08（month: 八月→二月; month: 十月→六月）；考北海两个月份之间的出行对比",
+          "new_present": true,
+          "new": "受控扩展自 C_08；考北海市2月、6月的同城跨时段选择"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "C_14",
+      "formal_id": "C_14",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 C_09（city: 南宁→桂林）；考南宁全年各时段的出行对比（全年扫描）",
+          "new_present": true,
+          "new": "受控扩展自 C_09；考桂林市全年各月份的同城跨时段选择"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "C_15",
+      "formal_id": "C_15",
+      "origin": "controlled_expansion",
+      "changes": {
+        "notes": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": true,
+          "old": "expanded",
+          "new_present": true,
+          "new": "controlled_expansion"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": true,
+          "old": "受控扩展自 C_09（city: 南宁→北海）；考南宁全年各时段的出行对比（全年扫描）",
+          "new_present": true,
+          "new": "受控扩展自 C_09；考北海市全年各月份的同城跨时段选择"
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "A_GL_04",
+      "formal_id": "C_16",
+      "origin": "author_constructed",
+      "changes": {
+        "category": {
+          "old_present": true,
+          "old": "A",
+          "new_present": true,
+          "new": "C"
+        },
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "low"
+        },
+        "id": {
+          "old_present": true,
+          "old": "A_GL_04",
+          "new_present": true,
+          "new": "C_16"
+        },
+        "legacy_id": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "A_GL_04"
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": []
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        },
+        "type": {
+          "old_present": true,
+          "old": "time_sensitive",
+          "new_present": true,
+          "new": "cross_period"
+        }
+      }
+    },
+    {
+      "source_id": "A_BH_03",
+      "formal_id": "C_17",
+      "origin": "author_constructed",
+      "changes": {
+        "category": {
+          "old_present": true,
+          "old": "A",
+          "new_present": true,
+          "new": "C"
+        },
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "id": {
+          "old_present": true,
+          "old": "A_BH_03",
+          "new_present": true,
+          "new": "C_17"
+        },
+        "legacy_id": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "A_BH_03"
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": []
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        },
+        "type": {
+          "old_present": true,
+          "old": "time_sensitive",
+          "new_present": true,
+          "new": "cross_period"
+        }
+      }
+    },
+    {
+      "source_id": "A_NN_02",
+      "formal_id": "C_18",
+      "origin": "author_constructed",
+      "changes": {
+        "category": {
+          "old_present": true,
+          "old": "A",
+          "new_present": true,
+          "new": "C"
+        },
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "low"
+        },
+        "id": {
+          "old_present": true,
+          "old": "A_NN_02",
+          "new_present": true,
+          "new": "C_18"
+        },
+        "legacy_id": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "A_NN_02"
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": []
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        },
+        "type": {
+          "old_present": true,
+          "old": "time_sensitive",
+          "new_present": true,
+          "new": "cross_period"
+        }
+      }
+    },
+    {
+      "source_id": "T3-000028",
+      "formal_id": "C_19",
+      "origin": "dureader",
+      "changes": {
+        "category": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "C"
+        },
+        "city": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "桂林市"
+        },
+        "coarse_category": {
+          "old_present": true,
+          "old": "D",
+          "new_present": false,
+          "new": null
+        },
+        "dup_of": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "e_cues": {
+          "old_present": true,
+          "old": [],
+          "new_present": false,
+          "new": null
+        },
+        "fact_or_opinion": {
+          "old_present": true,
+          "old": "OPINION",
+          "new_present": false,
+          "new": null
+        },
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "gl_nn_pair": {
+          "old_present": true,
+          "old": false,
+          "new_present": false,
+          "new": null
+        },
+        "id": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "C_19"
+        },
+        "matched_cities": {
+          "old_present": true,
+          "old": [
+            "桂林市"
+          ],
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "dureader"
+        },
+        "persona_tags": {
+          "old_present": true,
+          "old": [],
+          "new_present": false,
+          "new": null
+        },
+        "pref": {
+          "old_present": true,
+          "old": "none",
+          "new_present": false,
+          "new": null
+        },
+        "query": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "2026年去桂林，几月份最好？"
+        },
+        "query_original": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "[redacted]"
+        },
+        "question": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "question_type": {
+          "old_present": true,
+          "old": "ENTITY",
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "DuReader 真实提问，考桂林全年各时段的出行选择"
+        },
+        "season_terms": {
+          "old_present": true,
+          "old": [],
+          "new_present": false,
+          "new": null
+        },
+        "type": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "cross_period"
+        }
+      }
+    },
+    {
+      "source_id": "T3-000035",
+      "formal_id": "C_20",
+      "origin": "dureader",
+      "changes": {
+        "category": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "C"
+        },
+        "city": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "桂林市"
+        },
+        "coarse_category": {
+          "old_present": true,
+          "old": "D",
+          "new_present": false,
+          "new": null
+        },
+        "dup_of": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "e_cues": {
+          "old_present": true,
+          "old": [],
+          "new_present": false,
+          "new": null
+        },
+        "fact_or_opinion": {
+          "old_present": true,
+          "old": "OPINION",
+          "new_present": false,
+          "new": null
+        },
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "gl_nn_pair": {
+          "old_present": true,
+          "old": false,
+          "new_present": false,
+          "new": null
+        },
+        "id": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "C_20"
+        },
+        "matched_cities": {
+          "old_present": true,
+          "old": [
+            "桂林市"
+          ],
+          "new_present": false,
+          "new": null
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "dureader"
+        },
+        "persona_tags": {
+          "old_present": true,
+          "old": [],
+          "new_present": false,
+          "new": null
+        },
+        "pref": {
+          "old_present": true,
+          "old": "none",
+          "new_present": false,
+          "new": null
+        },
+        "query": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "2026年去桂林旅游，什么季节最好？"
+        },
+        "query_original": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "[redacted]"
+        },
+        "question": {
+          "old_present": true,
+          "old": "[redacted]",
+          "new_present": false,
+          "new": null
+        },
+        "question_type": {
+          "old_present": true,
+          "old": "ENTITY",
+          "new_present": false,
+          "new": null
+        },
+        "rationale": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "DuReader 真实提问，考桂林全年各时段的出行选择"
+        },
+        "season_terms": {
+          "old_present": true,
+          "old": [],
+          "new_present": false,
+          "new": null
+        },
+        "type": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "cross_period"
+        }
+      }
+    },
+    {
+      "source_id": "D_01",
+      "formal_id": "D_01",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": []
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "D_02",
+      "formal_id": "D_02",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": []
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "D_03",
+      "formal_id": "D_03",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": []
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "D_04",
+      "formal_id": "D_04",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": []
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "D_05",
+      "formal_id": "D_05",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": []
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "D_06",
+      "formal_id": "D_06",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": []
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "D_07",
+      "formal_id": "D_07",
+      "origin": "dureader",
+      "changes": {
+        "origin": {
+          "old_present": true,
+          "old": "dureader_D",
+          "new_present": true,
+          "new": "dureader"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "D_08",
+      "formal_id": "D_08",
+      "origin": "dureader",
+      "changes": {
+        "origin": {
+          "old_present": true,
+          "old": "dureader_D",
+          "new_present": true,
+          "new": "dureader"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "D_09",
+      "formal_id": "D_09",
+      "origin": "dureader",
+      "changes": {
+        "origin": {
+          "old_present": true,
+          "old": "dureader_D",
+          "new_present": true,
+          "new": "dureader"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "D_10",
+      "formal_id": "D_10",
+      "origin": "dureader",
+      "changes": {
+        "origin": {
+          "old_present": true,
+          "old": "dureader_D",
+          "new_present": true,
+          "new": "dureader"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "D_11",
+      "formal_id": "D_11",
+      "origin": "dureader",
+      "changes": {
+        "origin": {
+          "old_present": true,
+          "old": "dureader_D",
+          "new_present": true,
+          "new": "dureader"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "D_12",
+      "formal_id": "D_12",
+      "origin": "dureader",
+      "changes": {
+        "origin": {
+          "old_present": true,
+          "old": "dureader_D",
+          "new_present": true,
+          "new": "dureader"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "D_13",
+      "formal_id": "D_13",
+      "origin": "dureader",
+      "changes": {
+        "origin": {
+          "old_present": true,
+          "old": "dureader_D",
+          "new_present": true,
+          "new": "dureader"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "D_14",
+      "formal_id": "D_14",
+      "origin": "dureader",
+      "changes": {
+        "origin": {
+          "old_present": true,
+          "old": "dureader_D",
+          "new_present": true,
+          "new": "dureader"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "D_15",
+      "formal_id": "D_15",
+      "origin": "dureader",
+      "changes": {
+        "origin": {
+          "old_present": true,
+          "old": "dureader_D",
+          "new_present": true,
+          "new": "dureader"
+        },
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "E_01",
+      "formal_id": "E_01",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": []
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "E_02",
+      "formal_id": "E_02",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            6
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "E_03",
+      "formal_id": "E_03",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            7
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "E_04",
+      "formal_id": "E_04",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": []
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "E_05",
+      "formal_id": "E_05",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": []
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "E_06",
+      "formal_id": "E_06",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            8
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "E_07",
+      "formal_id": "E_07",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "E_08",
+      "formal_id": "E_08",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "E_09",
+      "formal_id": "E_09",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "E_10",
+      "formal_id": "E_10",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "E_11",
+      "formal_id": "E_11",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "E_12",
+      "formal_id": "E_12",
+      "origin": "seed_real",
+      "changes": {
+        "persona": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        },
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "F_01",
+      "formal_id": "F_01",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            5
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "F_02",
+      "formal_id": "F_02",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            3
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "F_03",
+      "formal_id": "F_03",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            7
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "F_04",
+      "formal_id": "F_04",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": []
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "F_05",
+      "formal_id": "F_05",
+      "origin": "author_constructed",
+      "changes": {
+        "flow_pref": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": null
+        },
+        "months": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "origin": {
+          "old_present": false,
+          "old": null,
+          "new_present": true,
+          "new": "author_constructed"
+        }
+      }
+    },
+    {
+      "source_id": "F_06",
+      "formal_id": "F_06",
+      "origin": "seed_real",
+      "changes": {
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "F_07",
+      "formal_id": "F_07",
+      "origin": "seed_real",
+      "changes": {
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "F_08",
+      "formal_id": "F_08",
+      "origin": "seed_real",
+      "changes": {
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    },
+    {
+      "source_id": "F_09",
+      "formal_id": "F_09",
+      "origin": "seed_real",
+      "changes": {
+        "source_url": {
+          "old_present": true,
+          "old": null,
+          "new_present": false,
+          "new": null
+        }
+      }
+    }
+  ],
+  "exited": [
+    {
+      "source_id": "C_05",
+      "formal_id": null,
+      "origin": "author_constructed",
+      "reason": "同比增长题不符合正式 C 类同城跨时段决策定义，ID 不复用",
+      "original": {
+        "id": "C_05",
+        "category": "C",
+        "type": "cross_period",
+        "city": "北海市",
+        "query": "北海2026年同比2024年, 客流增长情况如何? 我应该提前多久订房?",
+        "rationale": "测试同比信息利用+预订建议联动"
+      }
+    },
+    {
+      "source_id": "C_06",
+      "formal_id": null,
+      "origin": "author_constructed",
+      "reason": "跨市跨月题不符合 C 类单城市要求，ID 不复用",
+      "original": {
+        "id": "C_06",
+        "category": "C",
+        "type": "cross_period",
+        "city": null,
+        "query": "如果我只能在2026年1月或2月去广西, 哪个时段更安静?",
+        "rationale": "测试淡季内部细分判断"
+      }
+    }
+  ]
+}

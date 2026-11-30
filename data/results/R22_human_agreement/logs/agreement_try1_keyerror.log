@@ -1,0 +1,15 @@
+[告警] 输入级校验失败：整体不可判定，停止统计并抛出原始异常
+Traceback (most recent call last):
+  File "/root/autodl-tmp/rag_prototype/23_human_judge_agreement.py", line 590, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/root/autodl-tmp/rag_prototype/23_human_judge_agreement.py", line 586, in main
+    return self_test() if args.self_test else run(args)
+                                              ^^^^^^^^^
+  File "/root/autodl-tmp/rag_prototype/23_human_judge_agreement.py", line 452, in run
+    judge = load_judge(expected, hashes, warnings)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/rag_prototype/23_human_judge_agreement.py", line 108, in load_judge
+    require(row["error"] is None and row["gen_failed"] is False,
+                                     ~~~^^^^^^^^^^^^^^
+KeyError: 'gen_failed'

@@ -1,0 +1,4 @@
+forecasts 186
+static_only 150
+n_queries 116 cache_miss 0 []
+B 26 B_with_city []

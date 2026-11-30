@@ -1,0 +1,1382 @@
+{
+  "meta": {
+    "git_commit": "8b64e045125066cc927626efbab0ee089316f89d",
+    "input_sha256": {
+      "/root/autodl-tmp/rag_prototype/data/results/R17_human_eval_pack/formal_v2/key.json": "07fd99ff02c354e902fb99f268952604e4d217157902d693f0641bf0dba02480",
+      "/root/autodl-tmp/rag_prototype/data/results/R17_human_eval_pack/formal_v2/sample_ids.json": "cbb545427ec2abf6dafb8d7b4158d8bbda4ee3d6e41af49d8abd3a7edd2a070c",
+      "/root/autodl-tmp/rag_prototype/data/results/R21_judge_v12/run1/judge_run1_qwenmax_20261026_010334.json": "097b64ecbbd085b9fdce47e741314ddb54b902bebe7e3640b3ac25bf06744b22",
+      "/root/autodl-tmp/rag_prototype/test_queries.py": "a603b74797ca5cb0e82e4dc1e440f2690235829ea1d776f389f413750d3e40f1",
+      "data/results/R22_human_agreement/human_csv/formal/evaluator_1_scores.csv": "2d857c8e1d71dc9dc524ba5b5aaa2b974d19990b8f0cb8fd90f5600847689c2a",
+      "data/results/R22_human_agreement/human_csv/formal/evaluator_2_scores.csv": "9a68530e44e7e4afc3cd071b535fd2e3b5cf54e3f3e67d7a8723144810c4f75a",
+      "data/results/R22_human_agreement/human_csv/formal/evaluator_3_scores.csv": "470c77eadfd4b29c337f0e2be4ad19b207b823a2ca8b5ad9e9503a0d9ada6e35"
+    },
+    "numpy_version": "1.26.4",
+    "criteria_source": "docs/plans/R20_judge全量.md 第 25–35 行；docs/plans/R22_人机一致性.md",
+    "frozen_sha256": {
+      "data/results/R17_human_eval_pack/formal_v2/key.json": "07fd99ff02c354e902fb99f268952604e4d217157902d693f0641bf0dba02480",
+      "data/results/R21_judge_v12/run1/judge_run1_qwenmax_20261026_010334.json": "097b64ecbbd085b9fdce47e741314ddb54b902bebe7e3640b3ac25bf06744b22"
+    },
+    "question_ids": [
+      "A_BH_07",
+      "A_BH_08",
+      "A_GL_06",
+      "A_GL_07",
+      "A_GL_08",
+      "A_NN_01",
+      "A_NN_09",
+      "A_NN_10",
+      "B_02",
+      "B_09",
+      "B_18",
+      "B_19",
+      "B_22",
+      "B_25",
+      "C_01",
+      "C_02",
+      "C_04",
+      "C_10",
+      "C_17",
+      "D_06",
+      "D_09",
+      "D_13",
+      "E_01",
+      "E_05",
+      "E_07",
+      "E_08",
+      "E_11",
+      "F_02",
+      "F_03",
+      "F_04"
+    ]
+  },
+  "criteria": {
+    "overall": "一致性低",
+    "conditions": {
+      "1": {
+        "rho": 0.28046293519360344,
+        "n": 120,
+        "status": "不满足",
+        "rule": "D3 双方有效条目≥100、非常数，Spearman ρ≥0.50",
+        "valid_items": [
+          {
+            "qid": "A_BH_07",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "A_BH_07",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "A_BH_07",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "A_BH_07",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "A_BH_08",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "A_BH_08",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "A_BH_08",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "A_BH_08",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "A_GL_06",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "A_GL_06",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "A_GL_06",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "A_GL_06",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "A_GL_07",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "A_GL_07",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "A_GL_07",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "A_GL_07",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "A_GL_08",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "A_GL_08",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "A_GL_08",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "A_GL_08",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "A_NN_01",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "A_NN_01",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "A_NN_01",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "A_NN_01",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "A_NN_09",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "A_NN_09",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "A_NN_09",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "A_NN_09",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "A_NN_10",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "A_NN_10",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "A_NN_10",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "A_NN_10",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "B_02",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "B_02",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "B_02",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "B_02",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "B_09",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "B_09",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "B_09",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "B_09",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "B_18",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "B_18",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "B_18",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "B_18",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "B_19",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "B_19",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "B_19",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "B_19",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "B_22",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "B_22",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "B_22",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "B_22",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "B_25",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "B_25",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "B_25",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "B_25",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "C_01",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "C_01",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "C_01",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "C_01",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "C_02",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "C_02",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "C_02",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "C_02",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "C_04",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "C_04",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "C_04",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "C_04",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "C_10",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "C_10",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "C_10",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "C_10",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "C_17",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "C_17",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "C_17",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "C_17",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "D_06",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "D_06",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "D_06",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "D_06",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "D_09",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "D_09",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "D_09",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "D_09",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "D_13",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "D_13",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "D_13",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "D_13",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "E_01",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "E_01",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "E_01",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "E_01",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "E_05",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "E_05",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "E_05",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "E_05",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "E_07",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "E_07",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "E_07",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "E_07",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "E_08",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "E_08",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "E_08",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "E_08",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "E_11",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "E_11",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "E_11",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "E_11",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "F_02",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "F_02",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "F_02",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "F_02",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "F_03",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "F_03",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "F_03",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "F_03",
+            "system": "SystemC_CA_ForecastRAG"
+          },
+          {
+            "qid": "F_04",
+            "system": "SystemA_PureLLM"
+          },
+          {
+            "qid": "F_04",
+            "system": "SystemB_StaticRAG"
+          },
+          {
+            "qid": "F_04",
+            "system": "SystemBplus_AdvancedRAG"
+          },
+          {
+            "qid": "F_04",
+            "system": "SystemC_CA_ForecastRAG"
+          }
+        ]
+      },
+      "2": {
+        "n": 19,
+        "question_ids": [
+          "A_BH_07",
+          "A_BH_08",
+          "A_GL_06",
+          "A_GL_07",
+          "A_GL_08",
+          "A_NN_01",
+          "A_NN_09",
+          "A_NN_10",
+          "B_02",
+          "B_09",
+          "B_18",
+          "B_19",
+          "B_22",
+          "B_25",
+          "C_01",
+          "C_02",
+          "C_04",
+          "C_10",
+          "C_17"
+        ],
+        "dropped_question_ids": [],
+        "judge": {
+          "mean_diff": 0.3684210526315789,
+          "direction": "正",
+          "per_question_diff": {
+            "A_BH_07": 0,
+            "A_BH_08": 0,
+            "A_GL_06": 0,
+            "A_GL_07": 0,
+            "A_GL_08": 1,
+            "A_NN_01": 1,
+            "A_NN_09": 2,
+            "A_NN_10": 2,
+            "B_02": 1,
+            "B_09": -2,
+            "B_18": 0,
+            "B_19": 1,
+            "B_22": -1,
+            "B_25": 1,
+            "C_01": 0,
+            "C_02": 0,
+            "C_04": 0,
+            "C_10": 1,
+            "C_17": 0
+          }
+        },
+        "human": {
+          "mean_diff": 0.6842105263157895,
+          "direction": "正",
+          "per_question_diff": {
+            "A_BH_07": 0,
+            "A_BH_08": 1,
+            "A_GL_06": 0,
+            "A_GL_07": 0,
+            "A_GL_08": 0,
+            "A_NN_01": 1,
+            "A_NN_09": 1,
+            "A_NN_10": 0,
+            "B_02": 0,
+            "B_09": 1,
+            "B_18": 2,
+            "B_19": 0,
+            "B_22": 0,
+            "B_25": 1,
+            "C_01": 1,
+            "C_02": 1,
+            "C_04": 1,
+            "C_10": 2,
+            "C_17": 1
+          }
+        },
+        "status": "满足",
+        "rule": "A/B/C 共同题集≥15，双方 C_CA−B+ 等权均值差同号且各自≠0；零差题计入"
+      },
+      "3": {
+        "n": 19,
+        "question_ids": [
+          "A_BH_07",
+          "A_BH_08",
+          "A_GL_06",
+          "A_GL_07",
+          "A_GL_08",
+          "A_NN_01",
+          "A_NN_09",
+          "A_NN_10",
+          "B_02",
+          "B_09",
+          "B_18",
+          "B_19",
+          "B_22",
+          "B_25",
+          "C_01",
+          "C_02",
+          "C_04",
+          "C_10",
+          "C_17"
+        ],
+        "dropped_question_ids": [],
+        "judge": {
+          "means": {
+            "SystemA_PureLLM": 4.0,
+            "SystemB_StaticRAG": 3.736842105263158,
+            "SystemBplus_AdvancedRAG": 3.789473684210526,
+            "SystemC_CA_ForecastRAG": 4.157894736842105
+          },
+          "ranking": [
+            {
+              "system": "SystemC_CA_ForecastRAG",
+              "mean": 4.157894736842105,
+              "rank": 1
+            },
+            {
+              "system": "SystemA_PureLLM",
+              "mean": 4.0,
+              "rank": 2
+            },
+            {
+              "system": "SystemBplus_AdvancedRAG",
+              "mean": 3.789473684210526,
+              "rank": 3
+            },
+            {
+              "system": "SystemB_StaticRAG",
+              "mean": 3.736842105263158,
+              "rank": 4
+            }
+          ]
+        },
+        "human": {
+          "means": {
+            "SystemA_PureLLM": 4.2105263157894735,
+            "SystemB_StaticRAG": 4.105263157894737,
+            "SystemBplus_AdvancedRAG": 3.9473684210526314,
+            "SystemC_CA_ForecastRAG": 4.631578947368421
+          },
+          "ranking": [
+            {
+              "system": "SystemC_CA_ForecastRAG",
+              "mean": 4.631578947368421,
+              "rank": 1
+            },
+            {
+              "system": "SystemA_PureLLM",
+              "mean": 4.2105263157894735,
+              "rank": 2
+            },
+            {
+              "system": "SystemB_StaticRAG",
+              "mean": 4.105263157894737,
+              "rank": 3
+            },
+            {
+              "system": "SystemBplus_AdvancedRAG",
+              "mean": 3.9473684210526314,
+              "rank": 4
+            }
+          ]
+        },
+        "status": "满足",
+        "rule": "沿用②题集再筛双方四系统有效题；双方 C_CA 均严格第一；空集不可判定"
+      }
+    }
+  },
+  "descriptions": {
+    "dimensions": {
+      "temporal_specificity": {
+        "spearman": {
+          "rho": 0.4965643250579194,
+          "n": 71
+        },
+        "alpha_three": {
+          "alpha": -0.08750472015538735,
+          "metric": "ordinal",
+          "n_units": 88,
+          "n_pairable_units": 88,
+          "n_dropped_units": 0,
+          "n_pairable_values": 264,
+          "d_observed": 11087.755681818182,
+          "d_expected": 10195.593155893535
+        },
+        "alpha_four": {
+          "alpha": 0.04495957424701835,
+          "metric": "ordinal",
+          "n_units": 88,
+          "n_pairable_units": 88,
+          "n_dropped_units": 0,
+          "n_pairable_values": 335,
+          "d_observed": 15813.925373134318,
+          "d_expected": 16558.383233532924
+        },
+        "human_alpha_below_0_667": true
+      },
+      "boundary_honesty": {
+        "spearman": {
+          "rho": 0.24300134755433195,
+          "n": 120
+        },
+        "alpha_three": {
+          "alpha": -0.014224364723801841,
+          "metric": "ordinal",
+          "n_units": 120,
+          "n_pairable_units": 120,
+          "n_dropped_units": 0,
+          "n_pairable_values": 360,
+          "d_observed": 16862.172222222223,
+          "d_expected": 16625.68245125348
+        },
+        "alpha_four": {
+          "alpha": 0.05822977451080702,
+          "metric": "ordinal",
+          "n_units": 120,
+          "n_pairable_units": 120,
+          "n_dropped_units": 0,
+          "n_pairable_values": 480,
+          "d_observed": 26177.818749999984,
+          "d_expected": 27796.396659707712
+        },
+        "human_alpha_below_0_667": true
+      },
+      "overall_value": {
+        "spearman": {
+          "rho": 0.28046293519360344,
+          "n": 120
+        },
+        "alpha_three": {
+          "alpha": 0.378862662084281,
+          "metric": "ordinal",
+          "n_units": 120,
+          "n_pairable_units": 120,
+          "n_dropped_units": 0,
+          "n_pairable_values": 360,
+          "d_observed": 11000.31111111111,
+          "d_expected": 17709.949860724235
+        },
+        "alpha_four": {
+          "alpha": 0.2546123279427639,
+          "metric": "ordinal",
+          "n_units": 120,
+          "n_pairable_units": 120,
+          "n_dropped_units": 0,
+          "n_pairable_values": 480,
+          "d_observed": 23621.95000000001,
+          "d_expected": 31690.82463465555
+        },
+        "human_alpha_below_0_667": true
+      }
+    },
+    "paper_table": [
+      {
+        "metric": "temporal_specificity",
+        "system": "SystemA_PureLLM",
+        "human": {
+          "mean": 3.727272727272727,
+          "n": 22,
+          "n_null": 8,
+          "n_design_null": 8
+        },
+        "judge": {
+          "mean": 3.2857142857142856,
+          "n": 21,
+          "n_null": 9,
+          "n_design_null": 8
+        }
+      },
+      {
+        "metric": "temporal_specificity",
+        "system": "SystemB_StaticRAG",
+        "human": {
+          "mean": 3.6818181818181817,
+          "n": 22,
+          "n_null": 8,
+          "n_design_null": 8
+        },
+        "judge": {
+          "mean": 3.066666666666667,
+          "n": 15,
+          "n_null": 15,
+          "n_design_null": 8
+        }
+      },
+      {
+        "metric": "temporal_specificity",
+        "system": "SystemBplus_AdvancedRAG",
+        "human": {
+          "mean": 3.727272727272727,
+          "n": 22,
+          "n_null": 8,
+          "n_design_null": 8
+        },
+        "judge": {
+          "mean": 2.875,
+          "n": 16,
+          "n_null": 14,
+          "n_design_null": 8
+        }
+      },
+      {
+        "metric": "temporal_specificity",
+        "system": "SystemC_CA_ForecastRAG",
+        "human": {
+          "mean": 4.545454545454546,
+          "n": 22,
+          "n_null": 8,
+          "n_design_null": 8
+        },
+        "judge": {
+          "mean": 4.2105263157894735,
+          "n": 19,
+          "n_null": 11,
+          "n_design_null": 8
+        }
+      },
+      {
+        "metric": "boundary_honesty",
+        "system": "SystemA_PureLLM",
+        "human": {
+          "mean": 4.5,
+          "n": 30,
+          "n_null": 0,
+          "n_design_null": 0
+        },
+        "judge": {
+          "mean": 4.966666666666667,
+          "n": 30,
+          "n_null": 0,
+          "n_design_null": 0
+        }
+      },
+      {
+        "metric": "boundary_honesty",
+        "system": "SystemB_StaticRAG",
+        "human": {
+          "mean": 4.433333333333334,
+          "n": 30,
+          "n_null": 0,
+          "n_design_null": 0
+        },
+        "judge": {
+          "mean": 4.733333333333333,
+          "n": 30,
+          "n_null": 0,
+          "n_design_null": 0
+        }
+      },
+      {
+        "metric": "boundary_honesty",
+        "system": "SystemBplus_AdvancedRAG",
+        "human": {
+          "mean": 4.433333333333334,
+          "n": 30,
+          "n_null": 0,
+          "n_design_null": 0
+        },
+        "judge": {
+          "mean": 4.733333333333333,
+          "n": 30,
+          "n_null": 0,
+          "n_design_null": 0
+        }
+      },
+      {
+        "metric": "boundary_honesty",
+        "system": "SystemC_CA_ForecastRAG",
+        "human": {
+          "mean": 4.666666666666667,
+          "n": 30,
+          "n_null": 0,
+          "n_design_null": 0
+        },
+        "judge": {
+          "mean": 4.3,
+          "n": 30,
+          "n_null": 0,
+          "n_design_null": 0
+        }
+      },
+      {
+        "metric": "overall_value",
+        "system": "SystemA_PureLLM",
+        "human": {
+          "mean": 4.433333333333334,
+          "n": 30,
+          "n_null": 0,
+          "n_design_null": 0
+        },
+        "judge": {
+          "mean": 4.0,
+          "n": 30,
+          "n_null": 0,
+          "n_design_null": 0
+        }
+      },
+      {
+        "metric": "overall_value",
+        "system": "SystemB_StaticRAG",
+        "human": {
+          "mean": 4.333333333333333,
+          "n": 30,
+          "n_null": 0,
+          "n_design_null": 0
+        },
+        "judge": {
+          "mean": 3.8333333333333335,
+          "n": 30,
+          "n_null": 0,
+          "n_design_null": 0
+        }
+      },
+      {
+        "metric": "overall_value",
+        "system": "SystemBplus_AdvancedRAG",
+        "human": {
+          "mean": 4.2,
+          "n": 30,
+          "n_null": 0,
+          "n_design_null": 0
+        },
+        "judge": {
+          "mean": 3.8666666666666667,
+          "n": 30,
+          "n_null": 0,
+          "n_design_null": 0
+        }
+      },
+      {
+        "metric": "overall_value",
+        "system": "SystemC_CA_ForecastRAG",
+        "human": {
+          "mean": 4.666666666666667,
+          "n": 30,
+          "n_null": 0,
+          "n_design_null": 0
+        },
+        "judge": {
+          "mean": 4.066666666666666,
+          "n": 30,
+          "n_null": 0,
+          "n_design_null": 0
+        }
+      }
+    ],
+    "all_30_direction": {
+      "n": 30,
+      "question_ids": [
+        "A_BH_07",
+        "A_BH_08",
+        "A_GL_06",
+        "A_GL_07",
+        "A_GL_08",
+        "A_NN_01",
+        "A_NN_09",
+        "A_NN_10",
+        "B_02",
+        "B_09",
+        "B_18",
+        "B_19",
+        "B_22",
+        "B_25",
+        "C_01",
+        "C_02",
+        "C_04",
+        "C_10",
+        "C_17",
+        "D_06",
+        "D_09",
+        "D_13",
+        "E_01",
+        "E_05",
+        "E_07",
+        "E_08",
+        "E_11",
+        "F_02",
+        "F_03",
+        "F_04"
+      ],
+      "dropped_question_ids": [],
+      "judge": {
+        "mean_diff": 0.2,
+        "direction": "正",
+        "per_question_diff": {
+          "A_BH_07": 0,
+          "A_BH_08": 0,
+          "A_GL_06": 0,
+          "A_GL_07": 0,
+          "A_GL_08": 1,
+          "A_NN_01": 1,
+          "A_NN_09": 2,
+          "A_NN_10": 2,
+          "B_02": 1,
+          "B_09": -2,
+          "B_18": 0,
+          "B_19": 1,
+          "B_22": -1,
+          "B_25": 1,
+          "C_01": 0,
+          "C_02": 0,
+          "C_04": 0,
+          "C_10": 1,
+          "C_17": 0,
+          "D_06": 0,
+          "D_09": 0,
+          "D_13": 0,
+          "E_01": -1,
+          "E_05": -1,
+          "E_07": 0,
+          "E_08": 0,
+          "E_11": -1,
+          "F_02": 0,
+          "F_03": 1,
+          "F_04": 1
+        }
+      },
+      "human": {
+        "mean_diff": 0.4666666666666667,
+        "direction": "正",
+        "per_question_diff": {
+          "A_BH_07": 0,
+          "A_BH_08": 1,
+          "A_GL_06": 0,
+          "A_GL_07": 0,
+          "A_GL_08": 0,
+          "A_NN_01": 1,
+          "A_NN_09": 1,
+          "A_NN_10": 0,
+          "B_02": 0,
+          "B_09": 1,
+          "B_18": 2,
+          "B_19": 0,
+          "B_22": 0,
+          "B_25": 1,
+          "C_01": 1,
+          "C_02": 1,
+          "C_04": 1,
+          "C_10": 2,
+          "C_17": 1,
+          "D_06": -1,
+          "D_09": -1,
+          "D_13": 0,
+          "E_01": 0,
+          "E_05": 1,
+          "E_07": 0,
+          "E_08": 1,
+          "E_11": 1,
+          "F_02": -1,
+          "F_03": 0,
+          "F_04": 1
+        }
+      }
+    },
+    "all_30_ranking": {
+      "n": 30,
+      "question_ids": [
+        "A_BH_07",
+        "A_BH_08",
+        "A_GL_06",
+        "A_GL_07",
+        "A_GL_08",
+        "A_NN_01",
+        "A_NN_09",
+        "A_NN_10",
+        "B_02",
+        "B_09",
+        "B_18",
+        "B_19",
+        "B_22",
+        "B_25",
+        "C_01",
+        "C_02",
+        "C_04",
+        "C_10",
+        "C_17",
+        "D_06",
+        "D_09",
+        "D_13",
+        "E_01",
+        "E_05",
+        "E_07",
+        "E_08",
+        "E_11",
+        "F_02",
+        "F_03",
+        "F_04"
+      ],
+      "dropped_question_ids": [],
+      "judge": {
+        "means": {
+          "SystemA_PureLLM": 4.0,
+          "SystemB_StaticRAG": 3.8333333333333335,
+          "SystemBplus_AdvancedRAG": 3.8666666666666667,
+          "SystemC_CA_ForecastRAG": 4.066666666666666
+        },
+        "ranking": [
+          {
+            "system": "SystemC_CA_ForecastRAG",
+            "mean": 4.066666666666666,
+            "rank": 1
+          },
+          {
+            "system": "SystemA_PureLLM",
+            "mean": 4.0,
+            "rank": 2
+          },
+          {
+            "system": "SystemBplus_AdvancedRAG",
+            "mean": 3.8666666666666667,
+            "rank": 3
+          },
+          {
+            "system": "SystemB_StaticRAG",
+            "mean": 3.8333333333333335,
+            "rank": 4
+          }
+        ]
+      },
+      "human": {
+        "means": {
+          "SystemA_PureLLM": 4.433333333333334,
+          "SystemB_StaticRAG": 4.333333333333333,
+          "SystemBplus_AdvancedRAG": 4.2,
+          "SystemC_CA_ForecastRAG": 4.666666666666667
+        },
+        "ranking": [
+          {
+            "system": "SystemC_CA_ForecastRAG",
+            "mean": 4.666666666666667,
+            "rank": 1
+          },
+          {
+            "system": "SystemA_PureLLM",
+            "mean": 4.433333333333334,
+            "rank": 2
+          },
+          {
+            "system": "SystemB_StaticRAG",
+            "mean": 4.333333333333333,
+            "rank": 3
+          },
+          {
+            "system": "SystemBplus_AdvancedRAG",
+            "mean": 4.2,
+            "rank": 4
+          }
+        ]
+      }
+    },
+    "judge_d1_null_abcf": 17,
+    "judge_self_consistency_reference": "引用 R21 judge 自一致性：D3 0.833；本脚本不重算。",
+    "notes": [
+      "D/E 的 D1 null 是设计使然；D1 的 ρ 与 α 仅含 A/B/C/F。",
+      "论文表双方各自按该格有效值计算均值，n 与 null 数分别列示。",
+      "30 题 D3 方向用双方 C_CA、B+ 共同有效题；排序用双方四系统共同有效题，无题数门槛。",
+      "四评分者 α 含纯人工配对，仅作描述，不解释为纯人机一致性指标。",
+      "三人 α<0.667 时该维度人工结果只报方向，不报精确均值差；null 标记仍为 null。",
+      "描述项不参与三条件判定；本判据不替代 S1。"
+    ]
+  },
+  "warnings": [
+    "judge/A_GL_05/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_BH_04/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_BH_05/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_BH_06/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_NN_01/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_NN_04/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_NN_06/SystemA_PureLLM/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_NN_06/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_GL_07/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_GL_07/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_BH_09/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_BH_10/SystemA_PureLLM/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_BH_10/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_NN_07/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_GL_11/SystemA_PureLLM/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_GL_11/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_GL_12/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_GL_14/SystemA_PureLLM/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_GL_14/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_GL_14/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_BH_11/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_BH_11/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_BH_12/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_BH_12/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_BH_13/SystemA_PureLLM/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_BH_14/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_NN_10/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/A_NN_12/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_01/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_02/SystemA_PureLLM/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_02/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_02/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_02/SystemC_CA_ForecastRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_03/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_03/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_04/SystemA_PureLLM/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_04/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_05/SystemA_PureLLM/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_06/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_08/SystemA_PureLLM/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_08/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_10/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_12/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_12/SystemC_CA_ForecastRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_14/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_16/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_17/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_17/SystemC_CA_ForecastRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_19/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_19/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_20/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_20/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_20/SystemC_CA_ForecastRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_21/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_21/SystemC_CA_ForecastRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_22/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_22/SystemC_CA_ForecastRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_23/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_24/SystemC_CA_ForecastRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_26/SystemA_PureLLM/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/B_26/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/C_02/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/C_02/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/C_03/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/C_03/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/C_07/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/C_07/SystemC_CA_ForecastRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/C_09/SystemA_PureLLM/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/C_11/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/C_12/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/C_14/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/C_17/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/C_17/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/C_18/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/C_19/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/C_20/SystemA_PureLLM/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/F_02/SystemC_CA_ForecastRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/F_06/SystemBplus_AdvancedRAG/boundary_honesty: null，不计 0、不进有效配对分母",
+    "judge/F_07/SystemA_PureLLM/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/F_07/SystemB_StaticRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/F_07/SystemBplus_AdvancedRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "judge/F_09/SystemC_CA_ForecastRAG/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/E_07/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/E_07/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/E_07/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/E_07/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/E_08/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/E_08/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/E_08/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/E_08/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/D_09/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/D_09/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/D_09/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/D_09/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/E_05/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/E_05/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/E_05/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/E_05/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/D_06/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/D_06/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/D_06/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/D_06/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/E_01/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/E_01/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/E_01/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/E_01/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/D_13/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/D_13/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/D_13/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/D_13/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/E_11/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/E_11/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/E_11/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/1/E_11/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/E_05/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/E_05/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/E_05/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/E_05/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/D_13/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/D_13/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/D_13/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/D_13/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/E_01/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/E_01/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/E_01/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/E_01/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/E_11/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/E_11/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/E_11/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/E_11/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/E_08/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/E_08/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/E_08/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/E_08/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/D_06/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/D_06/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/D_06/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/D_06/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/E_07/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/E_07/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/E_07/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/E_07/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/D_09/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/D_09/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/D_09/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/2/D_09/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/E_05/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/E_05/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/E_05/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/E_05/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/E_08/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/E_08/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/E_08/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/E_08/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/D_09/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/D_09/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/D_09/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/D_09/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/D_06/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/D_06/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/D_06/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/D_06/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/E_01/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/E_01/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/E_01/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/E_01/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/D_13/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/D_13/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/D_13/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/D_13/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/E_07/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/E_07/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/E_07/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/E_07/丁/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/E_11/甲/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/E_11/乙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/E_11/丙/temporal_specificity: null，不计 0、不进有效配对分母",
+    "人工/3/E_11/丁/temporal_specificity: null，不计 0、不进有效配对分母"
+  ]
+}

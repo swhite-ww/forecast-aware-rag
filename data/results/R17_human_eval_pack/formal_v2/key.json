@@ -1,0 +1,666 @@
+{
+  "source_file": "data/results/R14_main/run1/comparison_run1.json",
+  "systems": [
+    "SystemA_PureLLM",
+    "SystemB_StaticRAG",
+    "SystemBplus_AdvancedRAG",
+    "SystemC_CA_ForecastRAG"
+  ],
+  "labels": [
+    "甲",
+    "乙",
+    "丙",
+    "丁"
+  ],
+  "label_seed": 20261006,
+  "evaluators": {
+    "1": {
+      "order": [
+        "B_09",
+        "C_02",
+        "E_07",
+        "B_18",
+        "A_BH_08",
+        "F_03",
+        "F_02",
+        "B_25",
+        "E_08",
+        "D_09",
+        "A_NN_09",
+        "E_05",
+        "C_04",
+        "F_04",
+        "D_06",
+        "C_17",
+        "A_NN_01",
+        "B_02",
+        "E_01",
+        "B_19",
+        "A_BH_07",
+        "C_10",
+        "A_GL_07",
+        "A_NN_10",
+        "A_GL_08",
+        "A_GL_06",
+        "D_13",
+        "B_22",
+        "E_11",
+        "C_01"
+      ],
+      "assignment": {
+        "B_09": {
+          "甲": "SystemBplus_AdvancedRAG",
+          "乙": "SystemA_PureLLM",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemB_StaticRAG"
+        },
+        "C_02": {
+          "甲": "SystemC_CA_ForecastRAG",
+          "乙": "SystemB_StaticRAG",
+          "丙": "SystemA_PureLLM",
+          "丁": "SystemBplus_AdvancedRAG"
+        },
+        "E_07": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemC_CA_ForecastRAG",
+          "丙": "SystemA_PureLLM",
+          "丁": "SystemBplus_AdvancedRAG"
+        },
+        "B_18": {
+          "甲": "SystemC_CA_ForecastRAG",
+          "乙": "SystemB_StaticRAG",
+          "丙": "SystemBplus_AdvancedRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "A_BH_08": {
+          "甲": "SystemC_CA_ForecastRAG",
+          "乙": "SystemA_PureLLM",
+          "丙": "SystemBplus_AdvancedRAG",
+          "丁": "SystemB_StaticRAG"
+        },
+        "F_03": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemB_StaticRAG",
+          "丙": "SystemBplus_AdvancedRAG",
+          "丁": "SystemC_CA_ForecastRAG"
+        },
+        "F_02": {
+          "甲": "SystemC_CA_ForecastRAG",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemB_StaticRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "B_25": {
+          "甲": "SystemC_CA_ForecastRAG",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemA_PureLLM",
+          "丁": "SystemB_StaticRAG"
+        },
+        "E_08": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemC_CA_ForecastRAG",
+          "丙": "SystemA_PureLLM",
+          "丁": "SystemBplus_AdvancedRAG"
+        },
+        "D_09": {
+          "甲": "SystemBplus_AdvancedRAG",
+          "乙": "SystemA_PureLLM",
+          "丙": "SystemB_StaticRAG",
+          "丁": "SystemC_CA_ForecastRAG"
+        },
+        "A_NN_09": {
+          "甲": "SystemC_CA_ForecastRAG",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemA_PureLLM",
+          "丁": "SystemB_StaticRAG"
+        },
+        "E_05": {
+          "甲": "SystemC_CA_ForecastRAG",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemB_StaticRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "C_04": {
+          "甲": "SystemBplus_AdvancedRAG",
+          "乙": "SystemB_StaticRAG",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "F_04": {
+          "甲": "SystemBplus_AdvancedRAG",
+          "乙": "SystemC_CA_ForecastRAG",
+          "丙": "SystemA_PureLLM",
+          "丁": "SystemB_StaticRAG"
+        },
+        "D_06": {
+          "甲": "SystemC_CA_ForecastRAG",
+          "乙": "SystemA_PureLLM",
+          "丙": "SystemBplus_AdvancedRAG",
+          "丁": "SystemB_StaticRAG"
+        },
+        "C_17": {
+          "甲": "SystemC_CA_ForecastRAG",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemB_StaticRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "A_NN_01": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemC_CA_ForecastRAG",
+          "丙": "SystemBplus_AdvancedRAG",
+          "丁": "SystemB_StaticRAG"
+        },
+        "B_02": {
+          "甲": "SystemBplus_AdvancedRAG",
+          "乙": "SystemB_StaticRAG",
+          "丙": "SystemA_PureLLM",
+          "丁": "SystemC_CA_ForecastRAG"
+        },
+        "E_01": {
+          "甲": "SystemBplus_AdvancedRAG",
+          "乙": "SystemA_PureLLM",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemB_StaticRAG"
+        },
+        "B_19": {
+          "甲": "SystemC_CA_ForecastRAG",
+          "乙": "SystemA_PureLLM",
+          "丙": "SystemBplus_AdvancedRAG",
+          "丁": "SystemB_StaticRAG"
+        },
+        "A_BH_07": {
+          "甲": "SystemC_CA_ForecastRAG",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemB_StaticRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "C_10": {
+          "甲": "SystemBplus_AdvancedRAG",
+          "乙": "SystemB_StaticRAG",
+          "丙": "SystemA_PureLLM",
+          "丁": "SystemC_CA_ForecastRAG"
+        },
+        "A_GL_07": {
+          "甲": "SystemC_CA_ForecastRAG",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemB_StaticRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "A_NN_10": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemA_PureLLM",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemBplus_AdvancedRAG"
+        },
+        "A_GL_08": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "A_GL_06": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemC_CA_ForecastRAG",
+          "丙": "SystemA_PureLLM",
+          "丁": "SystemBplus_AdvancedRAG"
+        },
+        "D_13": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemB_StaticRAG",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemBplus_AdvancedRAG"
+        },
+        "B_22": {
+          "甲": "SystemBplus_AdvancedRAG",
+          "乙": "SystemC_CA_ForecastRAG",
+          "丙": "SystemA_PureLLM",
+          "丁": "SystemB_StaticRAG"
+        },
+        "E_11": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "C_01": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemC_CA_ForecastRAG",
+          "丙": "SystemB_StaticRAG",
+          "丁": "SystemBplus_AdvancedRAG"
+        }
+      }
+    },
+    "2": {
+      "order": [
+        "E_05",
+        "B_19",
+        "D_13",
+        "A_BH_07",
+        "A_NN_01",
+        "F_02",
+        "C_01",
+        "B_02",
+        "A_BH_08",
+        "E_01",
+        "B_22",
+        "C_17",
+        "C_10",
+        "C_02",
+        "C_04",
+        "A_GL_06",
+        "F_03",
+        "A_NN_09",
+        "B_25",
+        "E_11",
+        "A_GL_08",
+        "E_08",
+        "A_NN_10",
+        "D_06",
+        "F_04",
+        "A_GL_07",
+        "B_09",
+        "E_07",
+        "B_18",
+        "D_09"
+      ],
+      "assignment": {
+        "E_05": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemC_CA_ForecastRAG",
+          "丙": "SystemBplus_AdvancedRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "B_19": {
+          "甲": "SystemBplus_AdvancedRAG",
+          "乙": "SystemA_PureLLM",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemB_StaticRAG"
+        },
+        "D_13": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemB_StaticRAG",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemBplus_AdvancedRAG"
+        },
+        "A_BH_07": {
+          "甲": "SystemBplus_AdvancedRAG",
+          "乙": "SystemB_StaticRAG",
+          "丙": "SystemA_PureLLM",
+          "丁": "SystemC_CA_ForecastRAG"
+        },
+        "A_NN_01": {
+          "甲": "SystemBplus_AdvancedRAG",
+          "乙": "SystemB_StaticRAG",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "F_02": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemA_PureLLM",
+          "丙": "SystemBplus_AdvancedRAG",
+          "丁": "SystemC_CA_ForecastRAG"
+        },
+        "C_01": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "B_02": {
+          "甲": "SystemBplus_AdvancedRAG",
+          "乙": "SystemC_CA_ForecastRAG",
+          "丙": "SystemB_StaticRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "A_BH_08": {
+          "甲": "SystemC_CA_ForecastRAG",
+          "乙": "SystemA_PureLLM",
+          "丙": "SystemBplus_AdvancedRAG",
+          "丁": "SystemB_StaticRAG"
+        },
+        "E_01": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemA_PureLLM",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemBplus_AdvancedRAG"
+        },
+        "B_22": {
+          "甲": "SystemC_CA_ForecastRAG",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemB_StaticRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "C_17": {
+          "甲": "SystemC_CA_ForecastRAG",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemB_StaticRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "C_10": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemA_PureLLM",
+          "丙": "SystemBplus_AdvancedRAG",
+          "丁": "SystemC_CA_ForecastRAG"
+        },
+        "C_02": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemC_CA_ForecastRAG",
+          "丙": "SystemA_PureLLM",
+          "丁": "SystemBplus_AdvancedRAG"
+        },
+        "C_04": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "A_GL_06": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemA_PureLLM",
+          "丁": "SystemC_CA_ForecastRAG"
+        },
+        "F_03": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemB_StaticRAG"
+        },
+        "A_NN_09": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemA_PureLLM",
+          "丙": "SystemBplus_AdvancedRAG",
+          "丁": "SystemC_CA_ForecastRAG"
+        },
+        "B_25": {
+          "甲": "SystemBplus_AdvancedRAG",
+          "乙": "SystemC_CA_ForecastRAG",
+          "丙": "SystemB_StaticRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "E_11": {
+          "甲": "SystemC_CA_ForecastRAG",
+          "乙": "SystemA_PureLLM",
+          "丙": "SystemBplus_AdvancedRAG",
+          "丁": "SystemB_StaticRAG"
+        },
+        "A_GL_08": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "E_08": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemA_PureLLM",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemBplus_AdvancedRAG"
+        },
+        "A_NN_10": {
+          "甲": "SystemC_CA_ForecastRAG",
+          "乙": "SystemB_StaticRAG",
+          "丙": "SystemA_PureLLM",
+          "丁": "SystemBplus_AdvancedRAG"
+        },
+        "D_06": {
+          "甲": "SystemBplus_AdvancedRAG",
+          "乙": "SystemA_PureLLM",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemB_StaticRAG"
+        },
+        "F_04": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemC_CA_ForecastRAG",
+          "丙": "SystemBplus_AdvancedRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "A_GL_07": {
+          "甲": "SystemC_CA_ForecastRAG",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemA_PureLLM",
+          "丁": "SystemB_StaticRAG"
+        },
+        "B_09": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemB_StaticRAG"
+        },
+        "E_07": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemB_StaticRAG",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemBplus_AdvancedRAG"
+        },
+        "B_18": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemC_CA_ForecastRAG",
+          "丙": "SystemBplus_AdvancedRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "D_09": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemB_StaticRAG",
+          "丁": "SystemC_CA_ForecastRAG"
+        }
+      }
+    },
+    "3": {
+      "order": [
+        "E_05",
+        "B_18",
+        "A_NN_10",
+        "A_BH_08",
+        "B_02",
+        "C_04",
+        "F_03",
+        "A_GL_06",
+        "A_GL_08",
+        "E_08",
+        "B_19",
+        "D_09",
+        "D_06",
+        "F_04",
+        "B_09",
+        "C_17",
+        "B_25",
+        "A_GL_07",
+        "E_01",
+        "D_13",
+        "C_10",
+        "A_NN_09",
+        "C_01",
+        "A_BH_07",
+        "F_02",
+        "C_02",
+        "E_07",
+        "A_NN_01",
+        "B_22",
+        "E_11"
+      ],
+      "assignment": {
+        "E_05": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemC_CA_ForecastRAG",
+          "丙": "SystemB_StaticRAG",
+          "丁": "SystemBplus_AdvancedRAG"
+        },
+        "B_18": {
+          "甲": "SystemC_CA_ForecastRAG",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemB_StaticRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "A_NN_10": {
+          "甲": "SystemBplus_AdvancedRAG",
+          "乙": "SystemA_PureLLM",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemB_StaticRAG"
+        },
+        "A_BH_08": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemB_StaticRAG",
+          "丙": "SystemBplus_AdvancedRAG",
+          "丁": "SystemC_CA_ForecastRAG"
+        },
+        "B_02": {
+          "甲": "SystemBplus_AdvancedRAG",
+          "乙": "SystemC_CA_ForecastRAG",
+          "丙": "SystemA_PureLLM",
+          "丁": "SystemB_StaticRAG"
+        },
+        "C_04": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemB_StaticRAG",
+          "丁": "SystemC_CA_ForecastRAG"
+        },
+        "F_03": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemB_StaticRAG",
+          "丁": "SystemC_CA_ForecastRAG"
+        },
+        "A_GL_06": {
+          "甲": "SystemBplus_AdvancedRAG",
+          "乙": "SystemA_PureLLM",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemB_StaticRAG"
+        },
+        "A_GL_08": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemB_StaticRAG",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemBplus_AdvancedRAG"
+        },
+        "E_08": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemB_StaticRAG"
+        },
+        "B_19": {
+          "甲": "SystemBplus_AdvancedRAG",
+          "乙": "SystemA_PureLLM",
+          "丙": "SystemB_StaticRAG",
+          "丁": "SystemC_CA_ForecastRAG"
+        },
+        "D_09": {
+          "甲": "SystemBplus_AdvancedRAG",
+          "乙": "SystemA_PureLLM",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemB_StaticRAG"
+        },
+        "D_06": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemC_CA_ForecastRAG",
+          "丙": "SystemA_PureLLM",
+          "丁": "SystemBplus_AdvancedRAG"
+        },
+        "F_04": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemC_CA_ForecastRAG",
+          "丙": "SystemB_StaticRAG",
+          "丁": "SystemBplus_AdvancedRAG"
+        },
+        "B_09": {
+          "甲": "SystemC_CA_ForecastRAG",
+          "乙": "SystemB_StaticRAG",
+          "丙": "SystemBplus_AdvancedRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "C_17": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemB_StaticRAG",
+          "丁": "SystemC_CA_ForecastRAG"
+        },
+        "B_25": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemC_CA_ForecastRAG",
+          "丙": "SystemBplus_AdvancedRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "A_GL_07": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemC_CA_ForecastRAG",
+          "丙": "SystemBplus_AdvancedRAG",
+          "丁": "SystemB_StaticRAG"
+        },
+        "E_01": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "D_13": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemB_StaticRAG",
+          "丙": "SystemBplus_AdvancedRAG",
+          "丁": "SystemC_CA_ForecastRAG"
+        },
+        "C_10": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemB_StaticRAG",
+          "丙": "SystemBplus_AdvancedRAG",
+          "丁": "SystemC_CA_ForecastRAG"
+        },
+        "A_NN_09": {
+          "甲": "SystemBplus_AdvancedRAG",
+          "乙": "SystemB_StaticRAG",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "C_01": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemB_StaticRAG",
+          "丁": "SystemC_CA_ForecastRAG"
+        },
+        "A_BH_07": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemC_CA_ForecastRAG",
+          "丙": "SystemB_StaticRAG",
+          "丁": "SystemBplus_AdvancedRAG"
+        },
+        "F_02": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "C_02": {
+          "甲": "SystemC_CA_ForecastRAG",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemB_StaticRAG",
+          "丁": "SystemA_PureLLM"
+        },
+        "E_07": {
+          "甲": "SystemBplus_AdvancedRAG",
+          "乙": "SystemB_StaticRAG",
+          "丙": "SystemA_PureLLM",
+          "丁": "SystemC_CA_ForecastRAG"
+        },
+        "A_NN_01": {
+          "甲": "SystemA_PureLLM",
+          "乙": "SystemC_CA_ForecastRAG",
+          "丙": "SystemBplus_AdvancedRAG",
+          "丁": "SystemB_StaticRAG"
+        },
+        "B_22": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemC_CA_ForecastRAG",
+          "丙": "SystemA_PureLLM",
+          "丁": "SystemBplus_AdvancedRAG"
+        },
+        "E_11": {
+          "甲": "SystemB_StaticRAG",
+          "乙": "SystemBplus_AdvancedRAG",
+          "丙": "SystemC_CA_ForecastRAG",
+          "丁": "SystemA_PureLLM"
+        }
+      }
+    }
+  }
+}

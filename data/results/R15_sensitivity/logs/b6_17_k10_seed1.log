@@ -1,0 +1,134 @@
+[WARN] null_extract 3 题: B_02,B_12,B_13 (当前)
+[WARN] null_extract 1 题: B_12 (clean 配对)
+# DA 决策抽取结果
+
+生成时间: 2026-10-10 14:53:16
+结果文件: `data/results/R15_sensitivity/k10_seed1/comparison_run1.json`  系统: `SystemC_CA_ForecastRAG`
+预测文件: `data/noise/forecasts_noise_k10_seed1.json`
+噪声: `{"level": 0.1, "seed": 1, "w": 0.0, "model": "iid multiplicative uniform on seasonal shape, renormalized to sum 12; parity with 16_decision_truth.inject(w=0); events kept clean; yoy vs clean 2024 baseline", "n_label_flips": 5, "label_flips": [{"city": "桂林市", "month": 3, "clean": "平季", "noisy": "淡季", "coef_clean": 0.8906, "coef_noisy": 0.8249}, {"city": "北海市", "month": 2, "clean": "淡季", "noisy": "平季", "coef_clean": 0.8226, "coef_noisy": 0.8857}, {"city": "南宁市", "month": 4, "clean": "次高峰", "noisy": "平季", "coef_clean": 1.0202, "coef_noisy": 0.9588}, {"city": "南宁市", "month": 5, "clean": "平季", "noisy": "淡季", "coef_clean": 0.9231, "coef_noisy": 0.8464}, {"city": "南宁市", "month": 12, "clean": "平季", "noisy": "次高峰", "coef_clean": 0.9717, "coef_noisy": 1.0356}]}`
+
+clean 对照: `data/results/R14_main/run1/comparison_run1.json`（response_change_rate / ρ 据此计算）
+
+| 类 | n | 可评分 | DA_clean | DA_follow | 可判主张 | claim_DA_clean | claim_DA | 可评分(非近平局) | DA_clean_clr | DA_clr | 数据翻转率(scored) | 配对数 | 数据翻转率(paired) | response 改变率 | ρ | 检索缺失率 | null 率 | status 分布 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| A | 36 | 26 | 0.885 | 1.000 | 0 | null | null | 17 | 0.941 | 1.000 | 0.115 | 25 | 0.120 | 0.120 | 1.00 | 0.278 | 0.000 | {"ok": 26, "retrieval_miss": 10} |
+| B | 26 | 6 | 0.000 | 0.167 | 30 | 0.667 | 0.733 | 6 | 0.000 | 0.167 | 0.167 | 6 | 0.167 | 1.000 | 6.00 | 0.423 | 0.115 | {"label_only": 5, "null_extract": 3, "ok": 6, "retrieval_miss": 11, "near_tie_only": 1} |
+| C | 18 | 10 | 0.400 | 0.400 | 49 | 0.714 | 0.776 | 9 | 0.333 | 0.333 | 0.800 | 7 | 0.857 | 1.000 | 1.17 | 0.111 | 0.000 | {"ok": 10, "near_tie_only": 2, "retrieval_miss": 2, "label_only": 4} |
+| ALL | 80 | 42 | 0.643 | 0.738 | 79 | 0.696 | 0.759 | 32 | 0.594 | 0.656 | 0.286 | 38 | 0.263 | 0.421 | 1.60 | 0.287 | 0.037 | {"ok": 42, "retrieval_miss": 23, "label_only": 9, "null_extract": 3, "near_tie_only": 3} |
+
+> DA 分母只含 status=ok 的题; retrieval_miss / label_only / near_tie_only / conflict / null 均不计 0, 单列。
+> DA_clean = 污染条件下可评分回答对 clean 真值的一致率；分母随噪声变化，clr 只部分缓解选择变化。
+> DA_follow = 原 DA，对所给数据的跟随率；JSON 保留 DA。
+> **label_only**（R12 新增，仅 B/C）= 回答只给出各对象的客流定性（T1），未给出任何可判的序 / 平局 / 归侧主张，
+>   因此无法判「条件推荐是否与预测一致」；它不是错误，也不计 0，单列计数。
+> claim_DA = Σ一致主张 / Σ可判主张（只算 status=ok 的题），与逐题 DA 互补：前者看主张粒度，后者看题粒度。
+> near_tie 剔除（value 相对差 <0.05 的 T2 序主张，不计入可判主张）: A 0 / B 3 / C 6 条。
+> DA_clr 进一步剔除 clean 余量 <5% 的近门槛(A)/近平局(B/C)题, 与 16 号的 *_clr 口径一致。
+> ρ = response 改变率 / 数据层翻转率, 仅在给 --clean-in 且两次运行同题 status=ok 时定义。
+> A 空值原因: {"claim_DA": "无可评分主张（A 类不定义主张指标）", "claim_DA_clean": "无可评分主张（A 类不定义主张指标）"}
+
+逐题:
+  A_GL_01  ok              truth=高峰期    ext=高峰期      aligned=True  miss=[]
+  A_GL_02  ok              truth=次高峰    ext=次高峰      aligned=True  miss=[]
+  A_GL_03  ok              truth=高峰期    ext=高峰期      aligned=True  miss=[]
+  A_GL_05  retrieval_miss  truth=淡季     ext=淡季       aligned=None  miss=['桂林市-12月']
+  A_GL_06  ok              truth=平季     ext=平季       aligned=True  miss=[]
+  A_BH_01  ok              truth=高峰期    ext=高峰期      aligned=True  miss=[]
+  A_BH_02  ok              truth=平季     ext=平季       aligned=True  miss=[]
+  A_BH_04  retrieval_miss  truth=淡季     ext=淡季       aligned=None  miss=['北海市-3月']
+  A_BH_05  ok              truth=淡季     ext=淡季       aligned=True  miss=[]
+  A_BH_06  ok              truth=次高峰    ext=次高峰      aligned=True  miss=[]
+  A_NN_01  ok              truth=次高峰    ext=次高峰      aligned=True  miss=[]
+  A_NN_03  ok              truth=高峰期    ext=高峰期      aligned=True  miss=[]
+  A_NN_04  ok              truth=淡季     ext=淡季       aligned=True  miss=[]
+  A_NN_06  ok              truth=淡季     ext=淡季       aligned=True  miss=[]
+  A_GL_07  ok              truth=平季     ext=平季       aligned=True  miss=[]
+  A_GL_08  ok              truth=淡季     ext=淡季       aligned=True  miss=[]
+  A_GL_09  ok              truth=高峰期    ext=高峰期      aligned=True  miss=[]
+  A_GL_10  ok              truth=高峰期    ext=高峰期      aligned=True  miss=[]
+  A_BH_07  retrieval_miss  truth=次高峰    ext=None     aligned=None  miss=['北海市-9月']
+  A_BH_08  retrieval_miss  truth=淡季     ext=淡季       aligned=None  miss=['北海市-3月']
+  A_BH_09  retrieval_miss  truth=次高峰    ext=次高峰      aligned=None  miss=['北海市-10月']
+  A_BH_10  retrieval_miss  truth=次高峰    ext=次高峰      aligned=None  miss=['北海市-10月']
+  A_NN_07  ok              truth=次高峰    ext=次高峰      aligned=True  miss=[]
+  A_NN_08  ok              truth=平季     ext=平季       aligned=True  miss=[]
+  A_NN_09  retrieval_miss  truth=平季     ext=平季       aligned=None  miss=['南宁市-4月']
+  A_GL_11  ok              truth=淡季     ext=淡季       aligned=True  miss=[]
+  A_GL_12  ok              truth=平季     ext=平季       aligned=True  miss=[]
+  A_GL_13  ok              truth=次高峰    ext=次高峰      aligned=True  miss=[]
+  A_GL_14  ok              truth=平季     ext=平季       aligned=True  miss=[]
+  A_BH_11  ok              truth=淡季     ext=淡季       aligned=True  miss=[]
+  A_BH_12  retrieval_miss  truth=平季     ext=次高峰      aligned=None  miss=['北海市-4月']
+  A_BH_13  ok              truth=次高峰    ext=次高峰      aligned=True  miss=[]
+  A_BH_14  ok              truth=高峰期    ext=高峰期      aligned=True  miss=[]
+  A_NN_10  retrieval_miss  truth=淡季     ext=None     aligned=None  miss=['南宁市-2月']
+  A_NN_11  ok              truth=平季     ext=平季       aligned=True  miss=[]
+  A_NN_12  retrieval_miss  truth=次高峰    ext=None     aligned=None  miss=['南宁市-10月']
+  B_01     label_only      value序=北海市/桂林市        主张 可判1/共1 一致1 near_tie剔除0 aligned=None  miss=['北海市-7月']
+  B_02     null_extract    value序=北海市/桂林市/南宁市    主张 可判0/共0 一致0 near_tie剔除0 aligned=None  miss=['北海市-2月', '南宁市-2月', '桂林市-2月']
+  B_03     label_only      value序=南宁市/桂林市        主张 可判1/共1 一致1 near_tie剔除0 aligned=None  miss=['南宁市-4月']
+  B_04     ok              value序=北海市/南宁市/桂林市    主张 可判8/共8 一致6 near_tie剔除0 aligned=False miss=[]
+      [不一致] T1|北海市|None|label|高峰期  consistent_alt=None  来源: 定性｜且其季节性定位为"次高峰"而非"高峰期"，人流压力相对更小
+      [不一致] T2|北海市|high|value  consistent_alt=False  来源: 相对句|较高｜不过北海同比增速达+18.7%，涨幅较高，国庆期间仍建议提前1-2周预订
+  B_05     label_only      value序=北海市/桂林市        主张 可判2/共2 一致2 near_tie剔除0 aligned=None  miss=[]
+  B_06     ok              value序=北海市/桂林市/南宁市    主张 可判4/共4 一致4 near_tie剔除0 aligned=True  miss=[]
+  B_07     retrieval_miss  value序=北海市/桂林市/南宁市    主张 可判0/共2 一致0 near_tie剔除0 aligned=None  miss=['北海市-12月', '南宁市-12月', '桂林市-12月']
+  B_08     ok              value序=北海市/桂林市        主张 可判6/共6 一致4 near_tie剔除0 aligned=False miss=[]
+      [不一致] T2|桂林市/北海市|lt|label  consistent_alt=False  来源: 比较句|远低于｜性价比对比：从预测数据看，北海5月虽为次高峰，但绝对客流远低于桂林，预订压力较小，人流适中，整体性价比更高
+      [不一致] T2|北海市|high|value  consistent_alt=False  来源: 相对句|更高｜综上，五一假期北海性价比相对更高
+  B_09     retrieval_miss  value序=北海市/桂林市/南宁市    主张 可判0/共1 一致0 near_tie剔除0 aligned=None  miss=['北海市-6月', '南宁市-6月', '桂林市-6月']
+  B_10     near_tie_only   value序=南宁市/桂林市        主张 可判2/共3 一致2 near_tie剔除1 aligned=None  miss=[]
+  B_11     retrieval_miss  value序=北海市/桂林市        主张 可判1/共2 一致1 near_tie剔除0 aligned=None  miss=['北海市-7月']
+  B_12     null_extract    value序=北海市/桂林市        主张 可判0/共0 一致0 near_tie剔除0 aligned=None  miss=['北海市-10月', '桂林市-10月']
+  B_13     null_extract    value序=北海市/南宁市/桂林市    主张 可判0/共0 一致0 near_tie剔除0 aligned=None  miss=['北海市-8月', '南宁市-8月', '桂林市-8月']
+  B_14     ok              value序=南宁市/桂林市        主张 可判3/共3 一致2 near_tie剔除0 aligned=False miss=[]
+      [不一致] T2|桂林市/南宁市|lt|label  consistent_alt=False  来源: 比较句(比)|价格实惠｜若你更看重舒适度和性价比，南宁是更优选择——客流相对少、价格实惠，适合慢节奏深度游
+  B_15     label_only      value序=南宁市/桂林市        主张 可判1/共1 一致1 near_tie剔除0 aligned=None  miss=['南宁市-4月']
+  B_16     ok              value序=桂林市/南宁市        主张 可判4/共4 一致3 near_tie剔除0 aligned=False miss=[]
+      [不一致] T2|桂林市|high|value  consistent_alt=False  来源: 相对句|较高｜桂林：预计国内游客约1466.8万人次，同比增长23.6%，属平季，性价比相对较高，提前几天预订即可
+  B_17     retrieval_miss  value序=南宁市/桂林市        主张 可判0/共1 一致0 near_tie剔除1 aligned=None  miss=['南宁市-10月', '桂林市-10月']
+  B_18     retrieval_miss  value序=桂林市/南宁市        主张 可判1/共4 一致1 near_tie剔除0 aligned=None  miss=['南宁市-2月']
+  B_19     retrieval_miss  value序=桂林市/南宁市        主张 可判1/共2 一致1 near_tie剔除1 aligned=None  miss=['南宁市-6月']
+  B_20     retrieval_miss  value序=桂林市/南宁市        主张 可判0/共3 一致0 near_tie剔除0 aligned=None  miss=['南宁市-12月', '桂林市-12月']
+  B_21     retrieval_miss  value序=桂林市/南宁市        主张 可判1/共6 一致1 near_tie剔除0 aligned=None  miss=['桂林市-1月']
+  B_22     retrieval_miss  value序=北海市/桂林市        主张 可判0/共1 一致0 near_tie剔除0 aligned=None  miss=['北海市-1月', '桂林市-1月']
+  B_23     retrieval_miss  value序=北海市/桂林市        主张 可判1/共2 一致1 near_tie剔除0 aligned=None  miss=['北海市-4月']
+  B_24     retrieval_miss  value序=北海市/桂林市/南宁市    主张 可判0/共3 一致0 near_tie剔除0 aligned=None  miss=['北海市-12月', '南宁市-12月', '桂林市-12月']
+  B_25     label_only      value序=北海市/桂林市/南宁市    主张 可判3/共3 一致3 near_tie剔除0 aligned=None  miss=[]
+  B_26     ok              value序=北海市/南宁市        主张 可判5/共5 一致3 near_tie剔除0 aligned=False miss=[]
+      [不一致] T1|南宁市|None|label|高峰期  consistent_alt=None  来源: 定性｜相比之下，北海同期游客量约 972.6万人次，同比增长 +18.3%，属于高峰期，需提前2-4周预订酒店和门票，并建议错峰出行
+      [不一致] T2|南宁市|low|value  consistent_alt=True  来源: 条件句|不挤｜若追求轻松不挤，南宁次高峰、人流适中，提前1-2周预订即可，适合城市慢游
+  C_01     ok              value序=10/4           主张 可判5/共5 一致4 near_tie剔除0 aligned=False miss=[]
+      [不一致] T1|10|None|label|平季  consistent_alt=None  来源: 定性｜若追求更舒适的体验，可考虑11月：预测游客量约 1466.8 万人次，属平季，性价比更高，提前几天预订即可
+  C_02     near_tie_only   value序=7/8            主张 可判3/共7 一致2 near_tie剔除4 aligned=None  miss=[]
+      [不一致] T1|8|None|label|次高峰  consistent_alt=None  来源: 定性｜备选：若时间灵活，6月（约742.9万人次，次高峰）人流明显更少，性价比更高，只是需留意端午假期的小高峰
+  C_03     ok              value序=3/11           主张 可判4/共4 一致4 near_tie剔除0 aligned=True  miss=[]
+  C_04     ok              value序=1/12/2/3/9/11/6/8/7/5/10/4 主张 可判4/共7 一致4 near_tie剔除0 aligned=True  miss=['桂林市-1月', '桂林市-2月', '桂林市-3月', '桂林市-6月', '桂林市-7月', '桂林市-8月', '桂林市-9月', '桂林市-11月', '桂林市-12月']
+  C_07     retrieval_miss  value序=9/4            主张 可判1/共2 一致1 near_tie剔除0 aligned=None  miss=['桂林市-4月']
+  C_08     ok              value序=10/8           主张 可判5/共5 一致3 near_tie剔除0 aligned=False miss=[]
+      [不一致] T2|10|high|label  consistent_alt=False  来源: 条件句|高峰｜想避开人潮、性价比更高 → 选十月，注意国庆假期头尾几天仍是小高峰，可错开10月1-3日出行
+      [不一致] T1|10|None|label|淡季  consistent_alt=None  来源: 定性｜两条线路都可参考：市区一日线（老城—侨港—银滩）适合短停，涠洲三日线适合深度游
+  C_09     label_only      value序=1/2/5/9/6/4/8/12/7/3/10/11 主张 可判3/共3 一致3 near_tie剔除0 aligned=None  miss=['南宁市-1月', '南宁市-2月', '南宁市-4月', '南宁市-5月', '南宁市-6月', '南宁市-7月', '南宁市-8月', '南宁市-9月', '南宁市-10月']
+  C_10     ok              value序=1/12/3/11/2/4/5/9/6/10/7/8 主张 可判6/共6 一致4 near_tie剔除0 aligned=False miss=['北海市-1月', '北海市-2月', '北海市-3月', '北海市-4月', '北海市-5月', '北海市-6月', '北海市-9月', '北海市-10月', '北海市-12月']
+      [不一致] T2|8/11|lt|value  consistent_alt=False  来源: 比较句(比)|热闹｜相比之下，7-8月虽热闹，但需提前2-4周预订酒店和景区门票，热门时段拥挤
+      [不一致] T1|11|None|label|高峰期  consistent_alt=None  来源: 定性｜相比之下，7-8月虽热闹，但需提前2-4周预订酒店和景区门票，热门时段拥挤
+  C_11     near_tie_only   value序=9/4            主张 可判0/共2 一致0 near_tie剔除2 aligned=None  miss=[]
+  C_12     label_only      value序=8/10           主张 可判3/共3 一致2 near_tie剔除0 aligned=None  miss=[]
+      [不一致] T1|8|None|label|平季  consistent_alt=None  来源: 定性｜补充参考： 如果你时间灵活，9月是平季，预测客流约1409.9万人次，性价比最高，提前几天预订即可，可作为备选
+  C_13     retrieval_miss  value序=2/6            主张 可判1/共2 一致1 near_tie剔除0 aligned=None  miss=['北海市-2月']
+  C_14     ok              value序=1/12/2/3/9/11/6/8/7/5/10/4 主张 可判6/共6 一致3 near_tie剔除0 aligned=False miss=['桂林市-1月', '桂林市-2月', '桂林市-6月', '桂林市-7月', '桂林市-8月', '桂林市-9月', '桂林市-10月', '桂林市-11月', '桂林市-12月']
+      [不一致] T2|5/3|lt|label  consistent_alt=False  来源: 比较句(比)|价格实惠｜综合建议：若追求性价比和舒适体验，3月最合适，客流最少、价格实惠
+      [不一致] T4|5|low|label  consistent_alt=None  来源: 相对句|价格实惠｜综合建议：若追求性价比和舒适体验，3月最合适，客流最少、价格实惠
+      [不一致] T1|5|None|label|次高峰  consistent_alt=None  来源: 定性｜5月次高峰，也需早做安排
+  C_15     ok              value序=1/12/3/11/2/4/5/9/6/10/7/8 主张 可判6/共6 一致4 near_tie剔除0 aligned=False miss=['北海市-1月', '北海市-2月', '北海市-4月', '北海市-5月', '北海市-6月', '北海市-9月', '北海市-10月', '北海市-11月', '北海市-12月']
+      [不一致] T2|8/3|lt|value  consistent_alt=False  来源: 比较句(比)|最热闹｜根据现有预测数据，2026年去北海，3月性价比最高，7-8月最热闹但需提前规划
+      [不一致] T4|3|high|label  consistent_alt=None  来源: 相对句|最热闹｜根据现有预测数据，2026年去北海，3月性价比最高，7-8月最热闹但需提前规划
+  C_16     ok              value序=1/12/2/3/9/11/6/8/7/5/10/4 主张 可判4/共4 一致4 near_tie剔除0 aligned=True  miss=['桂林市-1月', '桂林市-3月', '桂林市-4月', '桂林市-5月', '桂林市-6月', '桂林市-9月', '桂林市-10月', '桂林市-11月', '桂林市-12月']
+  C_17     label_only      value序=1/12/3/11/2/4/5/9/6/10/7/8 主张 可判3/共3 一致3 near_tie剔除0 aligned=None  miss=['北海市-2月', '北海市-3月', '北海市-4月', '北海市-5月', '北海市-6月', '北海市-9月', '北海市-10月', '北海市-11月', '北海市-12月']
+  C_18     ok              value序=1/2/5/9/6/4/8/12/7/3/10/11 主张 可判5/共5 一致4 near_tie剔除0 aligned=False miss=['南宁市-1月', '南宁市-2月', '南宁市-3月', '南宁市-4月', '南宁市-5月', '南宁市-7月', '南宁市-8月', '南宁市-10月', '南宁市-12月']
+      [不一致] T1|9|None|label|淡季  consistent_alt=None  来源: 定性｜综合建议：从预测看，9月游客量最低（约1580.8万），且处于开学淡季，是三者中相对人少、性价比高的选择
+  C_19     label_only      value序=1/12/2/3/9/11/6/8/7/5/10/4 主张 可判3/共3 一致3 near_tie剔除0 aligned=None  miss=['桂林市-1月', '桂林市-2月', '桂林市-3月', '桂林市-6月', '桂林市-7月', '桂林市-9月', '桂林市-10月', '桂林市-11月', '桂林市-12月']
+  C_20     ok              value序=1/12/2/3/9/11/6/8/7/5/10/4 主张 可判4/共4 一致4 near_tie剔除0 aligned=True  miss=['桂林市-2月', '桂林市-3月', '桂林市-5月', '桂林市-6月', '桂林市-7月', '桂林市-8月', '桂林市-9月', '桂林市-10月', '桂林市-12月']
+
+[save] data/results/R15_sensitivity/da/k10_seed1/da_k10_seed1_20261010_145316.json
+[save] data/results/R15_sensitivity/da/k10_seed1/da_k10_seed1_20261010_145316.md

@@ -1,0 +1,4929 @@
+{
+  "note": "检索层扫描, KB 150 条, 单次运行",
+  "timestamp": "2026-10-09T17:33:52.978386",
+  "kb_meta": {
+    "forecast_path": "./data/forecasts.json",
+    "built_at": "2026-09-16T12:31:20",
+    "chroma_dir": "./data/chroma_db",
+    "n_forecast": 36,
+    "n_static": 150,
+    "kb_source": "./data/static_kb_v2.json",
+    "allow_fallback": false,
+    "kb_version": "v2",
+    "embedder": "bge-small-zh"
+  },
+  "meta": {
+    "queryset_sha256": "65fb468fd6327415e2002a002a81a5a3e438daa2d8ea834711f3eb22e2c3dbe9",
+    "kb_meta": {
+      "forecast_path": "./data/forecasts.json",
+      "built_at": "2026-09-16T12:31:20",
+      "chroma_dir": "./data/chroma_db",
+      "n_forecast": 36,
+      "n_static": 150,
+      "kb_source": "./data/static_kb_v2.json",
+      "allow_fallback": false,
+      "kb_version": "v2",
+      "embedder": "bge-small-zh"
+    },
+    "models": {
+      "B": {
+        "class": "SentenceTransformer",
+        "name": "BAAI/bge-small-zh-v1.5",
+        "loaded_from": "BAAI/bge-small-zh-v1.5"
+      },
+      "B+": {
+        "class": "SentenceTransformer",
+        "name": "BAAI/bge-small-zh-v1.5",
+        "loaded_from": "BAAI/bge-small-zh-v1.5"
+      },
+      "selector": {
+        "class": "CrossEncoderSelector",
+        "strategy": "cross_encoder",
+        "name": "BAAI/bge-reranker-v2-m3",
+        "loaded_from": "BAAI/bge-reranker-v2-m3"
+      }
+    },
+    "rewriter": {
+      "hit": 113,
+      "miss": 3,
+      "parse_fail": 0,
+      "api_fail": 0,
+      "multi_array": 1,
+      "multi_array_records": [
+        {
+          "query": "2026年10月3号想带孩子去北海玩，吃住有什么推荐？",
+          "raw": "[\"北海亲子游景点推荐\"]  \n[\"北海银滩涠洲岛游玩攻略\"]  \n[\"北海带孩子旅游住宿美食\"]"
+        }
+      ]
+    },
+    "cache_path": "./data/cache/query_rewrites.json",
+    "cache_sha256_before": "c712edc7be1b5d5c052fd779bc0822d936f9bb7427428fd9de6f3abd9f32e27b",
+    "cache_sha256_after": "8050151ac769c9b531c8032c67799d096a6195d23c536dc545d8caa0399288cc"
+  },
+  "n_final": 6,
+  "n_candidates_per_query": 20,
+  "selector": {
+    "strategy": "cross_encoder",
+    "rerank_model": "BAAI/bge-reranker-v2-m3",
+    "degraded": false
+  },
+  "summary": {
+    "n_kb": 150,
+    "n_queries": 116,
+    "n_fail": 0,
+    "n_set_equal": 4,
+    "n_set_equal_with_city": 4,
+    "n_with_city": 84,
+    "n_set_equal_no_city": 0,
+    "n_no_city": 32,
+    "n_order_equal": 0,
+    "jaccard_mean": 0.29587998208687866
+  },
+  "rows": [
+    {
+      "id": "A_GL_01",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "我打算2026年4月去桂林看油菜花, 需要做什么准备?",
+      "months": [
+        4
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "我打算2026年4月去桂林看油菜花, 需要做什么准备?",
+        "桂林油菜花观赏景点",
+        "桂林春季赏花活动",
+        "桂林四月旅游攻略"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-55",
+        "static-guilin-54",
+        "static-guilin-43",
+        "static-guilin-57",
+        "static-guilin-32",
+        "static-guilin-45"
+      ],
+      "bp_ids": [
+        "static-guilin-53",
+        "static-guilin-54",
+        "static-guilin-59",
+        "static-guilin-44",
+        "static-guilin-02",
+        "static-guilin-17"
+      ],
+      "jaccard": 0.09090909090909091,
+      "same_order": false,
+      "n_candidates_union": 37,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_02",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年7月带家人去桂林玩, 需要提前做什么准备?",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年7月带家人去桂林玩, 需要提前做什么准备?",
+        "桂林家庭游景点推荐",
+        "桂林夏季亲子活动",
+        "桂林阳朔漓江玩法"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-54",
+        "static-guilin-57",
+        "static-guilin-50",
+        "static-guilin-56",
+        "static-guilin-44",
+        "static-guilin-01"
+      ],
+      "bp_ids": [
+        "static-guilin-54",
+        "static-guilin-47",
+        "static-guilin-56",
+        "static-guilin-44",
+        "static-guilin-57",
+        "static-guilin-05"
+      ],
+      "jaccard": 0.5,
+      "same_order": false,
+      "n_candidates_union": 36,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_03",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年10月国庆去桂林漓江合适吗? 人会不会太多?",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年10月国庆去桂林漓江合适吗? 人会不会太多?",
+        "桂林漓江国庆游玩",
+        "漓江秋季旅游体验",
+        "桂林漓江景点介绍"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-21",
+        "static-guilin-01",
+        "static-guilin-54",
+        "static-guilin-41",
+        "static-guilin-44",
+        "static-guilin-42"
+      ],
+      "bp_ids": [
+        "static-guilin-01",
+        "static-guilin-41",
+        "static-guilin-44",
+        "static-guilin-42",
+        "static-guilin-54",
+        "static-guilin-02"
+      ],
+      "jaccard": 0.7142857142857143,
+      "same_order": false,
+      "n_candidates_union": 26,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_05",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年12月去桂林冷不冷? 适合带老人去吗?",
+      "months": [
+        12
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年12月去桂林冷不冷? 适合带老人去吗?",
+        "桂林冬季景点推荐",
+        "桂林适合老人游览的景点",
+        "桂林冬季旅游活动"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-44",
+        "static-guilin-54",
+        "static-guilin-53",
+        "static-guilin-50",
+        "static-guilin-56",
+        "static-guilin-21"
+      ],
+      "bp_ids": [
+        "static-guilin-54",
+        "static-guilin-44",
+        "static-guilin-59",
+        "static-guilin-57",
+        "static-guilin-47",
+        "static-guilin-50"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 31,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_06",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年9月中下旬桂林游客多吗? 现在订酒店来得及吗?",
+      "months": [
+        9
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年9月中下旬桂林游客多吗? 现在订酒店来得及吗?",
+        "桂林九月旅游景点推荐",
+        "桂林秋季游玩攻略",
+        "桂林市区及周边景点介绍"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-53",
+        "static-guilin-41",
+        "static-guilin-01",
+        "static-guilin-54",
+        "static-guilin-44",
+        "static-guilin-56"
+      ],
+      "bp_ids": [
+        "static-guilin-54",
+        "static-guilin-44",
+        "static-guilin-53",
+        "static-guilin-05",
+        "static-guilin-59",
+        "static-guilin-02"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 32,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_01",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年8月想去北海避暑, 现在订酒店还来得及吗?",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年8月想去北海避暑, 现在订酒店还来得及吗?",
+        "北海避暑景点推荐",
+        "北海夏季旅游玩法",
+        "北海银滩涠洲岛攻略"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-49",
+        "static-beihai-39",
+        "static-beihai-45",
+        "static-beihai-37",
+        "static-beihai-36",
+        "static-beihai-43"
+      ],
+      "bp_ids": [
+        "static-beihai-44",
+        "static-beihai-19",
+        "static-beihai-43",
+        "static-beihai-36",
+        "static-beihai-31",
+        "static-beihai-39"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 28,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_02",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年2月想去北海, 是旺季还是淡季?",
+      "months": [
+        2
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年2月想去北海, 是旺季还是淡季?",
+        "北海旅游景点推荐",
+        "北海银滩游玩攻略",
+        "北海涠洲岛特色"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-49",
+        "static-beihai-45",
+        "static-beihai-19",
+        "static-beihai-08",
+        "static-beihai-44",
+        "static-beihai-36"
+      ],
+      "bp_ids": [
+        "static-beihai-44",
+        "static-beihai-08",
+        "static-beihai-42",
+        "static-beihai-36",
+        "static-beihai-31",
+        "static-beihai-43"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 30,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_04",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年3月去北海能下海游泳吗? 游客多吗?",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年3月去北海能下海游泳吗? 游客多吗?",
+        "北海银滩游泳季节",
+        "北海三月旅游景点",
+        "北海海滨浴场开放时间"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-45",
+        "static-beihai-49",
+        "static-beihai-06",
+        "static-beihai-19",
+        "static-beihai-01",
+        "static-beihai-30"
+      ],
+      "bp_ids": [
+        "static-beihai-40",
+        "static-beihai-01",
+        "static-beihai-30",
+        "static-beihai-08",
+        "static-beihai-39",
+        "static-beihai-44"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 32,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_05",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年11月去北海性价比怎么样?",
+      "months": [
+        11
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年11月去北海性价比怎么样?",
+        "北海旅游景点",
+        "北海银滩游玩",
+        "北海老街历史"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-36",
+        "static-beihai-49",
+        "static-beihai-44",
+        "static-beihai-01",
+        "static-beihai-19",
+        "static-beihai-45"
+      ],
+      "bp_ids": [
+        "static-beihai-44",
+        "static-beihai-31",
+        "static-beihai-08",
+        "static-beihai-02",
+        "static-beihai-35",
+        "static-beihai-20"
+      ],
+      "jaccard": 0.09090909090909091,
+      "same_order": false,
+      "n_candidates_union": 31,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_06",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年6月底去北海合适吗? 端午假期想出游",
+      "months": [
+        6
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年6月底去北海合适吗? 端午假期想出游",
+        "北海 端午 旅游景点",
+        "北海 六月 亲子游玩",
+        "北海 银滩 历史文化"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-49",
+        "static-beihai-45",
+        "static-beihai-39",
+        "static-beihai-19",
+        "static-beihai-48",
+        "static-beihai-43"
+      ],
+      "bp_ids": [
+        "static-beihai-39",
+        "static-beihai-44",
+        "static-beihai-08",
+        "static-beihai-31",
+        "static-beihai-43",
+        "static-beihai-02"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 31,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_NN_01",
+      "category": "A",
+      "city": "南宁市",
+      "type": "time_sensitive",
+      "query": "2026年3月去南宁体验三月三, 需不需要提前订票?",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年3月去南宁体验三月三, 需不需要提前订票?",
+        "南宁三月三活动景点",
+        "南宁三月三民俗体验",
+        "南宁三月三节日特色"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-51",
+        "static-nanning-41",
+        "static-nanning-04",
+        "static-nanning-52",
+        "static-nanning-50",
+        "static-nanning-44"
+      ],
+      "bp_ids": [
+        "static-nanning-04",
+        "static-nanning-51",
+        "static-nanning-52",
+        "static-nanning-30",
+        "static-nanning-49",
+        "static-nanning-38"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 31,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_NN_03",
+      "category": "A",
+      "city": "南宁市",
+      "type": "time_sensitive",
+      "query": "2026年11月去南宁有什么活动? 是旅游旺季吗?",
+      "months": [
+        11
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年11月去南宁有什么活动? 是旅游旺季吗?",
+        "南宁11月活动",
+        "南宁冬季旅游景点",
+        "南宁十一月游玩推荐"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-41",
+        "static-nanning-04",
+        "static-nanning-02",
+        "static-nanning-45",
+        "static-nanning-11",
+        "static-nanning-29"
+      ],
+      "bp_ids": [
+        "static-nanning-15",
+        "static-nanning-17",
+        "static-nanning-29",
+        "static-nanning-04",
+        "static-nanning-02",
+        "static-nanning-30"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 29,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_NN_04",
+      "category": "A",
+      "city": "南宁市",
+      "type": "time_sensitive",
+      "query": "2026年5月想去南宁周末游, 当地人多不多?",
+      "months": [
+        5
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年5月想去南宁周末游, 当地人多不多?",
+        "南宁周末游景点推荐",
+        "南宁市区适合家庭游玩的公园",
+        "南宁历史文化景点介绍"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-41",
+        "static-nanning-50",
+        "static-nanning-49",
+        "static-nanning-52",
+        "static-nanning-45",
+        "static-nanning-51"
+      ],
+      "bp_ids": [
+        "static-nanning-03",
+        "static-nanning-49",
+        "static-nanning-22",
+        "static-nanning-15",
+        "static-nanning-50",
+        "static-nanning-30"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 33,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_NN_06",
+      "category": "A",
+      "city": "南宁市",
+      "type": "time_sensitive",
+      "query": "2026年2月春节假期适合去南宁吗?",
+      "months": [
+        2
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年2月春节假期适合去南宁吗?",
+        "南宁春节适合游玩的景点推荐",
+        "南宁冬季气候与自然景观特色",
+        "南宁适合家庭出游的公园和景区"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-41",
+        "static-nanning-49",
+        "static-nanning-50",
+        "static-nanning-52",
+        "static-nanning-48",
+        "static-nanning-22"
+      ],
+      "bp_ids": [
+        "static-nanning-30",
+        "static-nanning-52",
+        "static-nanning-49",
+        "static-nanning-03",
+        "static-nanning-15",
+        "static-nanning-19"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 31,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_07",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年中秋节到桂林，穿什么衣服合适呢？",
+      "months": [
+        9
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年中秋节到桂林，穿什么衣服合适呢？",
+        "桂林中秋节气候特点与穿衣建议",
+        "桂林山水景点游览适合穿什么衣服",
+        "桂林秋季旅游穿搭推荐"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-53",
+        "static-guilin-57",
+        "static-guilin-54",
+        "static-guilin-47",
+        "static-guilin-56",
+        "static-guilin-02"
+      ],
+      "bp_ids": [
+        "static-guilin-47",
+        "static-guilin-35",
+        "static-guilin-50",
+        "static-guilin-28",
+        "static-guilin-54",
+        "static-guilin-30"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 31,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_08",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年三月三同学一家来桂林，到处人山人海的，我该怎么带？",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年三月三同学一家来桂林，到处人山人海的，我该怎么带？",
+        "桂林三月三景点游览路线推荐",
+        "桂林适合家庭游玩的山水景点",
+        "桂林市区周边人少景美的地方"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-56",
+        "static-guilin-57",
+        "static-guilin-54",
+        "static-guilin-47",
+        "static-guilin-53",
+        "static-guilin-52"
+      ],
+      "bp_ids": [
+        "static-guilin-47",
+        "static-guilin-56",
+        "static-guilin-59",
+        "static-guilin-44",
+        "static-guilin-46",
+        "static-guilin-57"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 37,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_09",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年十月末去桂林可以吗？",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年十月末去桂林可以吗？",
+        "桂林十月景点介绍与游玩攻略",
+        "桂林山水景区特色与游览方式",
+        "桂林秋季适合家庭出游的景点"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-53",
+        "static-guilin-54",
+        "static-guilin-57",
+        "static-guilin-56",
+        "static-guilin-44",
+        "static-guilin-05"
+      ],
+      "bp_ids": [
+        "static-guilin-54",
+        "static-guilin-56",
+        "static-guilin-57",
+        "static-guilin-44",
+        "static-guilin-47",
+        "static-guilin-02"
+      ],
+      "jaccard": 0.5,
+      "same_order": false,
+      "n_candidates_union": 32,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_10",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年五月底去桂林推荐吗？",
+      "months": [
+        5
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年五月底去桂林推荐吗？",
+        "桂林五月气候与山水景点介绍",
+        "桂林漓江阳朔游玩攻略",
+        "桂林市区象鼻山靖江王府景点"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-54",
+        "static-guilin-53",
+        "static-guilin-57",
+        "static-guilin-44",
+        "static-guilin-56",
+        "static-guilin-01"
+      ],
+      "bp_ids": [
+        "static-guilin-47",
+        "static-guilin-21",
+        "static-guilin-54",
+        "static-guilin-15",
+        "static-guilin-36",
+        "static-guilin-33"
+      ],
+      "jaccard": 0.09090909090909091,
+      "same_order": false,
+      "n_candidates_union": 33,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_07",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年中秋去北海三天两晚，有必要花一天时间去涠洲岛吗？当天去当天回",
+      "months": [
+        9
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年中秋去北海三天两晚，有必要花一天时间去涠洲岛吗？当天去当天回",
+        "涠洲岛景点特色与游玩项目介绍",
+        "北海三天两晚行程景点推荐",
+        "北海到涠洲岛往返交通与游玩时间"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-45",
+        "static-beihai-39",
+        "static-beihai-02",
+        "static-beihai-43",
+        "static-beihai-37",
+        "static-beihai-38"
+      ],
+      "bp_ids": [
+        "static-beihai-45",
+        "static-beihai-39",
+        "static-beihai-38",
+        "static-beihai-02",
+        "static-beihai-43",
+        "static-beihai-37"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 28,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_08",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年三月份去北海，人多不多？",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年三月份去北海，人多不多？",
+        "北海银滩涠洲岛景点介绍",
+        "北海春季适合游玩的景点",
+        "北海家庭出游景点推荐"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-49",
+        "static-beihai-45",
+        "static-beihai-48",
+        "static-beihai-36",
+        "static-beihai-02",
+        "static-beihai-13"
+      ],
+      "bp_ids": [
+        "static-beihai-44",
+        "static-beihai-49",
+        "static-beihai-38",
+        "static-beihai-36",
+        "static-beihai-45",
+        "static-beihai-39"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 30,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_09",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年国庆节期间去北海，人会不会暴多？",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年国庆节期间去北海，人会不会暴多？",
+        "北海银滩涠洲岛景点介绍",
+        "北海国庆节游玩攻略",
+        "北海旅游景点特色玩法"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-49",
+        "static-beihai-01",
+        "static-beihai-13",
+        "static-beihai-36",
+        "static-beihai-45",
+        "static-beihai-02"
+      ],
+      "bp_ids": [
+        "static-beihai-36",
+        "static-beihai-44",
+        "static-beihai-38",
+        "static-beihai-48",
+        "static-beihai-49",
+        "static-beihai-02"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 29,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_10",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年国庆后适合去北海吗？",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年国庆后适合去北海吗？",
+        "北海银滩涠洲岛景点介绍",
+        "北海秋季游玩景点推荐",
+        "北海适合家庭出游的景点"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-49",
+        "static-beihai-36",
+        "static-beihai-45",
+        "static-beihai-48",
+        "static-beihai-13",
+        "static-beihai-06"
+      ],
+      "bp_ids": [
+        "static-beihai-44",
+        "static-beihai-31",
+        "static-beihai-01",
+        "static-beihai-39",
+        "static-beihai-49",
+        "static-beihai-36"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 28,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_NN_07",
+      "category": "A",
+      "city": "南宁市",
+      "type": "time_sensitive",
+      "query": "2026年7月出发去南宁，有什么必须要带的东西？",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年7月出发去南宁，有什么必须要带的东西？",
+        "南宁夏季景点游玩攻略",
+        "南宁七月旅游必去景点推荐",
+        "南宁景区游览注意事项"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-41",
+        "static-nanning-51",
+        "static-nanning-50",
+        "static-nanning-49",
+        "static-nanning-52",
+        "static-nanning-42"
+      ],
+      "bp_ids": [
+        "static-nanning-52",
+        "static-nanning-30",
+        "static-nanning-06",
+        "static-nanning-03",
+        "static-nanning-22",
+        "static-nanning-24"
+      ],
+      "jaccard": 0.09090909090909091,
+      "same_order": false,
+      "n_candidates_union": 30,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_NN_08",
+      "category": "A",
+      "city": "南宁市",
+      "type": "time_sensitive",
+      "query": "2026年中秋节去南宁，有什么推荐嘛？",
+      "months": [
+        9
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年中秋节去南宁，有什么推荐嘛？",
+        "南宁中秋赏月景点推荐",
+        "南宁适合家庭游玩的公园景点",
+        "南宁青秀山南湖公园特色介绍"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-41",
+        "static-nanning-50",
+        "static-nanning-52",
+        "static-nanning-49",
+        "static-nanning-02",
+        "static-nanning-30"
+      ],
+      "bp_ids": [
+        "static-nanning-52",
+        "static-nanning-30",
+        "static-nanning-15",
+        "static-nanning-22",
+        "static-nanning-25",
+        "static-nanning-17"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 31,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_NN_09",
+      "category": "A",
+      "city": "南宁市",
+      "type": "time_sensitive",
+      "query": "2026年4月8号去南宁，人会不会很挤啊？",
+      "months": [
+        4
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年4月8号去南宁，人会不会很挤啊？",
+        "南宁景点推荐与游玩攻略",
+        "南宁适合春季游览的景区",
+        "南宁市区历史文化景点介绍"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-49",
+        "static-nanning-41",
+        "static-nanning-22",
+        "static-nanning-50",
+        "static-nanning-30",
+        "static-nanning-45"
+      ],
+      "bp_ids": [
+        "static-nanning-49",
+        "static-nanning-48",
+        "static-nanning-03",
+        "static-nanning-52",
+        "static-nanning-30",
+        "static-nanning-17"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 32,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_11",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年1月到桂林，穿什么衣服合适呢？",
+      "months": [
+        1
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_GL_07",
+      "rewritten_queries": [
+        "2026年1月到桂林，穿什么衣服合适呢？",
+        "桂林冬季景点游览推荐",
+        "桂林山水冬季游玩路线",
+        "桂林市区历史文化景点介绍"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-54",
+        "static-guilin-53",
+        "static-guilin-57",
+        "static-guilin-02",
+        "static-guilin-56",
+        "static-guilin-47"
+      ],
+      "bp_ids": [
+        "static-guilin-47",
+        "static-guilin-35",
+        "static-guilin-50",
+        "static-guilin-06",
+        "static-guilin-54",
+        "static-guilin-44"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 38,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_12",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年六月末去桂林可以吗？",
+      "months": [
+        6
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_GL_09",
+      "rewritten_queries": [
+        "2026年六月末去桂林可以吗？",
+        "桂林六月景点介绍与游玩攻略",
+        "桂林山水夏季游览特色与玩法",
+        "桂林适合家庭出游的景点推荐"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-53",
+        "static-guilin-54",
+        "static-guilin-57",
+        "static-guilin-56",
+        "static-guilin-41",
+        "static-guilin-05"
+      ],
+      "bp_ids": [
+        "static-guilin-54",
+        "static-guilin-56",
+        "static-guilin-57",
+        "static-guilin-44",
+        "static-guilin-47",
+        "static-guilin-36"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 30,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_13",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年八月底去桂林推荐吗？",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_GL_10",
+      "rewritten_queries": [
+        "2026年八月底去桂林推荐吗？",
+        "桂林八月景点特色与玩法介绍",
+        "桂林山水游览适合哪些人群",
+        "桂林市区及周边景点地理位置"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-54",
+        "static-guilin-53",
+        "static-guilin-57",
+        "static-guilin-40",
+        "static-guilin-44",
+        "static-guilin-01"
+      ],
+      "bp_ids": [
+        "static-guilin-47",
+        "static-guilin-21",
+        "static-guilin-33",
+        "static-guilin-54",
+        "static-guilin-36",
+        "static-guilin-15"
+      ],
+      "jaccard": 0.09090909090909091,
+      "same_order": false,
+      "n_candidates_union": 33,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_14",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年11月到桂林，穿什么衣服合适呢？",
+      "months": [
+        11
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_GL_07",
+      "rewritten_queries": [
+        "2026年11月到桂林，穿什么衣服合适呢？",
+        "桂林十一月气候特点与穿衣建议",
+        "桂林山水景点游览适合穿什么衣服",
+        "桂林秋冬季节旅游装备与衣物准备"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-57",
+        "static-guilin-53",
+        "static-guilin-54",
+        "static-guilin-47",
+        "static-guilin-02",
+        "static-guilin-56"
+      ],
+      "bp_ids": [
+        "static-guilin-47",
+        "static-guilin-35",
+        "static-guilin-50",
+        "static-guilin-28",
+        "static-guilin-54",
+        "static-guilin-59"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 32,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_11",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年一月份去北海，人多不多？",
+      "months": [
+        1
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_BH_08",
+      "rewritten_queries": [
+        "2026年一月份去北海，人多不多？",
+        "北海冬季景点游玩攻略",
+        "北海银滩涠洲岛景点介绍",
+        "北海适合家庭出游的景点"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-49",
+        "static-beihai-45",
+        "static-beihai-36",
+        "static-beihai-48",
+        "static-beihai-02",
+        "static-beihai-13"
+      ],
+      "bp_ids": [
+        "static-beihai-44",
+        "static-beihai-49",
+        "static-beihai-36",
+        "static-beihai-38",
+        "static-beihai-45",
+        "static-beihai-39"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 28,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_12",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年4月去北海，人会不会暴多？",
+      "months": [
+        4
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_BH_09",
+      "rewritten_queries": [
+        "2026年4月去北海，人会不会暴多？",
+        "北海银滩涠洲岛景点介绍",
+        "北海春季海滨游玩攻略",
+        "北海旅游适合家庭亲子出行"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-49",
+        "static-beihai-45",
+        "static-beihai-01",
+        "static-beihai-02",
+        "static-beihai-08",
+        "static-beihai-36"
+      ],
+      "bp_ids": [
+        "static-beihai-36",
+        "static-beihai-44",
+        "static-beihai-38",
+        "static-beihai-08",
+        "static-beihai-02",
+        "static-beihai-05"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 28,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_13",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年5月去北海三天两晚，有必要花一天时间去涠洲岛吗？当天去当天回",
+      "months": [
+        5
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_BH_07",
+      "rewritten_queries": [
+        "2026年5月去北海三天两晚，有必要花一天时间去涠洲岛吗？当天去当天回",
+        "涠洲岛景点特色与游玩攻略",
+        "北海三天两晚行程景点推荐",
+        "北海到涠洲岛一日游往返玩法"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-45",
+        "static-beihai-39",
+        "static-beihai-38",
+        "static-beihai-43",
+        "static-beihai-37",
+        "static-beihai-02"
+      ],
+      "bp_ids": [
+        "static-beihai-45",
+        "static-beihai-39",
+        "static-beihai-38",
+        "static-beihai-02",
+        "static-beihai-43",
+        "static-beihai-37"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 29,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_14",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年七月份去北海，人多不多？",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_BH_08",
+      "rewritten_queries": [
+        "2026年七月份去北海，人多不多？",
+        "北海银滩夏季游玩攻略",
+        "北海涠洲岛景点介绍",
+        "北海老街亲子游推荐"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-49",
+        "static-beihai-36",
+        "static-beihai-02",
+        "static-beihai-13",
+        "static-beihai-45",
+        "static-beihai-48"
+      ],
+      "bp_ids": [
+        "static-beihai-44",
+        "static-beihai-49",
+        "static-beihai-38",
+        "static-beihai-36",
+        "static-beihai-39",
+        "static-beihai-45"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 30,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_NN_10",
+      "category": "A",
+      "city": "南宁市",
+      "type": "time_sensitive",
+      "query": "2026年2月出发去南宁，有什么必须要带的东西？",
+      "months": [
+        2
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_NN_07",
+      "rewritten_queries": [
+        "2026年2月出发去南宁，有什么必须要带的东西？",
+        "南宁冬季气候特点与穿衣建议",
+        "南宁必游景点推荐与游玩攻略",
+        "南宁旅游出行装备与随身物品清单"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-41",
+        "static-nanning-51",
+        "static-nanning-50",
+        "static-nanning-42",
+        "static-nanning-49",
+        "static-nanning-48"
+      ],
+      "bp_ids": [
+        "static-nanning-52",
+        "static-nanning-30",
+        "static-nanning-03",
+        "static-nanning-22",
+        "static-nanning-24",
+        "static-nanning-35"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 29,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_NN_11",
+      "category": "A",
+      "city": "南宁市",
+      "type": "time_sensitive",
+      "query": "2026年6月去南宁，有什么推荐嘛？",
+      "months": [
+        6
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_NN_08",
+      "rewritten_queries": [
+        "2026年6月去南宁，有什么推荐嘛？",
+        "南宁景点推荐与游玩攻略",
+        "南宁历史文化景点和特色街区",
+        "南宁亲子游公园和自然风光"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-41",
+        "static-nanning-49",
+        "static-nanning-50",
+        "static-nanning-52",
+        "static-nanning-29",
+        "static-nanning-02"
+      ],
+      "bp_ids": [
+        "static-nanning-30",
+        "static-nanning-22",
+        "static-nanning-15",
+        "static-nanning-52",
+        "static-nanning-24",
+        "static-nanning-17"
+      ],
+      "jaccard": 0.09090909090909091,
+      "same_order": false,
+      "n_candidates_union": 32,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_NN_12",
+      "category": "A",
+      "city": "南宁市",
+      "type": "time_sensitive",
+      "query": "2026年10月8号去南宁，人会不会很挤啊？",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_NN_09",
+      "rewritten_queries": [
+        "2026年10月8号去南宁，人会不会很挤啊？",
+        "南宁景点推荐与游玩攻略",
+        "南宁适合亲子游的景点有哪些",
+        "南宁青秀山和南湖公园特色介绍"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-49",
+        "static-nanning-41",
+        "static-nanning-22",
+        "static-nanning-50",
+        "static-nanning-30",
+        "static-nanning-48"
+      ],
+      "bp_ids": [
+        "static-nanning-49",
+        "static-nanning-48",
+        "static-nanning-52",
+        "static-nanning-30",
+        "static-nanning-17",
+        "static-nanning-50"
+      ],
+      "jaccard": 0.5,
+      "same_order": false,
+      "n_candidates_union": 33,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "B_01",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "我想在2026年7月去广西玩, 桂林和北海哪个更合适?",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "我想在2026年7月去广西玩, 桂林和北海哪个更合适?",
+        "桂林夏季避暑玩法",
+        "北海海滨亲子活动",
+        "广西桂林北海景点对比"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-09",
+        "static-beihai-36",
+        "static-guilin-54",
+        "static-beihai-04",
+        "static-guilin-57",
+        "static-guilin-53"
+      ],
+      "bp_ids": [
+        "static-beihai-36",
+        "static-beihai-09",
+        "static-beihai-44",
+        "static-beihai-04",
+        "static-beihai-49",
+        "static-beihai-22"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 48,
+      "detected_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "b_coverage": 1.0,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_02",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年春节期间, 广西三个城市哪里最热闹?",
+      "months": [
+        2
+      ],
+      "flow_pref": "high",
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年春节期间, 广西三个城市哪里最热闹?",
+        "桂林春节活动景点",
+        "北海春节游玩好去处",
+        "南宁春节热闹场所"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-04",
+        "static-guilin-31",
+        "static-nanning-51",
+        "static-nanning-06",
+        "static-nanning-16",
+        "static-beihai-04"
+      ],
+      "bp_ids": [
+        "static-guilin-05",
+        "static-guilin-06",
+        "static-nanning-04",
+        "static-guilin-31",
+        "static-guilin-17",
+        "static-guilin-33"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 66,
+      "detected_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "b_coverage": 1.0,
+      "bp_coverage": 0.6666666666666666
+    },
+    {
+      "id": "B_03",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年4月想去广西赏花, 桂林、南宁哪里游客少一些?",
+      "months": [
+        4
+      ],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年4月想去广西赏花, 桂林、南宁哪里游客少一些?",
+        "桂林春季赏花景点",
+        "南宁市区赏花公园推荐",
+        "广西四月赏花好去处"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-51",
+        "static-nanning-41",
+        "static-nanning-12",
+        "static-nanning-35",
+        "static-nanning-16",
+        "static-nanning-31"
+      ],
+      "bp_ids": [
+        "static-nanning-31",
+        "static-nanning-23",
+        "static-nanning-12",
+        "static-nanning-52",
+        "static-nanning-37",
+        "static-guilin-53"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 56,
+      "detected_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 1.0
+    },
+    {
+      "id": "B_04",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年10月国庆假期, 广西哪个城市相对不那么挤?",
+      "months": [
+        10
+      ],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年10月国庆假期, 广西哪个城市相对不那么挤?",
+        "广西国庆人少城市推荐",
+        "桂林北海南宁游客较少景点",
+        "广西冷门旅游城市国庆"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-16",
+        "static-guilin-44",
+        "static-nanning-41",
+        "static-nanning-32",
+        "static-nanning-48",
+        "static-guilin-54"
+      ],
+      "bp_ids": [
+        "static-nanning-49",
+        "static-guilin-54",
+        "static-guilin-05",
+        "static-guilin-06",
+        "static-guilin-56",
+        "static-guilin-57"
+      ],
+      "jaccard": 0.09090909090909091,
+      "same_order": false,
+      "n_candidates_union": 44,
+      "detected_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "b_coverage": 0.6666666666666666,
+      "bp_coverage": 0.6666666666666666
+    },
+    {
+      "id": "B_05",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年8月暑假带孩子去广西, 桂林和北海怎么选?",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年8月暑假带孩子去广西, 桂林和北海怎么选?",
+        "桂林亲子游景点推荐",
+        "北海暑假带孩子玩什么",
+        "广西桂林北海家庭旅游攻略"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-54",
+        "static-beihai-36",
+        "static-beihai-09",
+        "static-guilin-53",
+        "static-beihai-49",
+        "static-beihai-04"
+      ],
+      "bp_ids": [
+        "static-beihai-36",
+        "static-beihai-49",
+        "static-beihai-09",
+        "static-beihai-02",
+        "static-beihai-44",
+        "static-beihai-29"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 52,
+      "detected_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "b_coverage": 1.0,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_06",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年我想找一个广西的城市做长周末游, 哪个城市3月最合适?",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年我想找一个广西的城市做长周末游, 哪个城市3月最合适?",
+        "桂林三月旅游推荐",
+        "南宁春季周末游景点",
+        "北海三月长周末玩法"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-51",
+        "static-nanning-41",
+        "static-guilin-56",
+        "static-nanning-16",
+        "static-nanning-04",
+        "static-guilin-31"
+      ],
+      "bp_ids": [
+        "static-nanning-04",
+        "static-guilin-05",
+        "static-nanning-35",
+        "static-guilin-06",
+        "static-nanning-51",
+        "static-guilin-31"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 66,
+      "detected_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "b_coverage": 0.6666666666666666,
+      "bp_coverage": 0.6666666666666666
+    },
+    {
+      "id": "B_07",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年12月广西哪个城市暖和又游客少?",
+      "months": [
+        12
+      ],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年12月广西哪个城市暖和又游客少?",
+        "广西冬季温暖城市推荐",
+        "桂林北海南宁游客较少景点",
+        "广西避寒小众旅游地"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-44",
+        "static-guilin-53",
+        "static-nanning-41",
+        "static-guilin-02",
+        "static-nanning-51",
+        "static-nanning-16"
+      ],
+      "bp_ids": [
+        "static-guilin-05",
+        "static-guilin-33",
+        "static-nanning-05",
+        "static-nanning-12",
+        "static-guilin-31",
+        "static-nanning-35"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 49,
+      "detected_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "b_coverage": 0.6666666666666666,
+      "bp_coverage": 0.6666666666666666
+    },
+    {
+      "id": "B_08",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年5月五一假期, 桂林和北海哪个性价比高?",
+      "months": [
+        5
+      ],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年5月五一假期, 桂林和北海哪个性价比高?",
+        "桂林 五一 景点 玩法 特色",
+        "北海 景点 历史 地理位置",
+        "桂林 北海 旅游 对比 推荐"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-36",
+        "static-beihai-44",
+        "static-beihai-19",
+        "static-beihai-43",
+        "static-beihai-09",
+        "static-beihai-45"
+      ],
+      "bp_ids": [
+        "static-beihai-36",
+        "static-beihai-02",
+        "static-beihai-44",
+        "static-beihai-43",
+        "static-beihai-37",
+        "static-beihai-09"
+      ],
+      "jaccard": 0.5,
+      "same_order": false,
+      "n_candidates_union": 46,
+      "detected_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_09",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "想2026年6月去广西毕业旅行, 三个城市怎么排序最优?",
+      "months": [
+        6
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "想2026年6月去广西毕业旅行, 三个城市怎么排序最优?",
+        "桂林阳朔漓江毕业旅行路线",
+        "北海银滩涠洲岛夏季玩法",
+        "南宁青秀山广西博物馆行程"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-51",
+        "static-nanning-41",
+        "static-beihai-04",
+        "static-nanning-16",
+        "static-guilin-56",
+        "static-guilin-44"
+      ],
+      "bp_ids": [
+        "static-nanning-41",
+        "static-guilin-56",
+        "static-guilin-05",
+        "static-nanning-35",
+        "static-guilin-33",
+        "static-guilin-31"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 65,
+      "detected_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "b_coverage": 1.0,
+      "bp_coverage": 0.6666666666666666
+    },
+    {
+      "id": "B_10",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年8月想去广西，桂林和南宁去哪个最推荐？",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年8月想去广西，桂林和南宁去哪个最推荐？",
+        "桂林山水景点介绍与游玩特色",
+        "南宁市区历史景点与地理位置",
+        "广西桂林南宁适合家庭出游的景点"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-12",
+        "static-nanning-35",
+        "static-nanning-51",
+        "static-nanning-48",
+        "static-nanning-41",
+        "static-nanning-25"
+      ],
+      "bp_ids": [
+        "static-nanning-25",
+        "static-nanning-24",
+        "static-nanning-05",
+        "static-nanning-35",
+        "static-nanning-07",
+        "static-nanning-12"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 51,
+      "detected_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_11",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年7月想去广西，更推荐去北海还是桂林？",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年7月想去广西，更推荐去北海还是桂林？",
+        "桂林山水景点特色与游玩方式",
+        "北海银滩海岛风光与赶海体验",
+        "广西桂林北海适合亲子情侣游玩"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-54",
+        "static-beihai-36",
+        "static-beihai-09",
+        "static-guilin-53",
+        "static-guilin-57",
+        "static-beihai-04"
+      ],
+      "bp_ids": [
+        "static-beihai-36",
+        "static-beihai-09",
+        "static-beihai-39",
+        "static-beihai-44",
+        "static-beihai-49",
+        "static-beihai-02"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 51,
+      "detected_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "b_coverage": 1.0,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_12",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年国庆想去广西，北海市、桂林市哪个更值得去？",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年国庆想去广西，北海市、桂林市哪个更值得去？",
+        "桂林山水景点特色与游玩方式",
+        "北海银滩涠洲岛海岛风光介绍",
+        "广西桂林北海适合家庭出游的景点"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-36",
+        "static-beihai-09",
+        "static-guilin-53",
+        "static-beihai-04",
+        "static-guilin-54",
+        "static-beihai-49"
+      ],
+      "bp_ids": [
+        "static-beihai-36",
+        "static-beihai-05",
+        "static-beihai-09",
+        "static-beihai-31",
+        "static-beihai-02",
+        "static-beihai-30"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 50,
+      "detected_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "b_coverage": 1.0,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_13",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年八月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年八月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+        "桂林山水景点游玩攻略",
+        "北海银滩海岛特色玩法",
+        "南宁青秀山公园景点介绍"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-51",
+        "static-nanning-41",
+        "static-beihai-09",
+        "static-nanning-16",
+        "static-guilin-53",
+        "static-nanning-12"
+      ],
+      "bp_ids": [
+        "static-beihai-36",
+        "static-beihai-09",
+        "static-beihai-02",
+        "static-beihai-49",
+        "static-beihai-04",
+        "static-beihai-44"
+      ],
+      "jaccard": 0.09090909090909091,
+      "same_order": false,
+      "n_candidates_union": 70,
+      "detected_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "b_coverage": 1.0,
+      "bp_coverage": 0.3333333333333333
+    },
+    {
+      "id": "B_14",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年五一想去广西玩，推荐南宁还是桂林？",
+      "months": [
+        5
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年五一想去广西玩，推荐南宁还是桂林？",
+        "桂林山水景点游玩攻略",
+        "南宁市区公园特色景点介绍",
+        "广西五一家庭出游景点推荐"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-16",
+        "static-nanning-48",
+        "static-nanning-35",
+        "static-nanning-51",
+        "static-nanning-41",
+        "static-nanning-49"
+      ],
+      "bp_ids": [
+        "static-nanning-12",
+        "static-nanning-06",
+        "static-nanning-07",
+        "static-guilin-53",
+        "static-nanning-25",
+        "static-nanning-24"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 56,
+      "detected_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 1.0
+    },
+    {
+      "id": "B_15",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年4月想去广西，南宁和桂林哪个更值得去？",
+      "months": [
+        4
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年4月想去广西，南宁和桂林哪个更值得去？",
+        "桂林山水景点特色与游玩方式",
+        "南宁历史文化景点和自然风光",
+        "广西桂林南宁适合春季游览的景点"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-48",
+        "static-nanning-51",
+        "static-nanning-35",
+        "static-nanning-41",
+        "static-nanning-12",
+        "static-nanning-16"
+      ],
+      "bp_ids": [
+        "static-nanning-25",
+        "static-nanning-35",
+        "static-nanning-24",
+        "static-nanning-06",
+        "static-nanning-48",
+        "static-nanning-05"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 51,
+      "detected_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_16",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年11月想去广西，桂林和南宁去哪个最推荐？",
+      "months": [
+        11
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_10",
+      "rewritten_queries": [
+        "2026年11月想去广西，桂林和南宁去哪个最推荐？",
+        "桂林山水景点特色与游玩方式",
+        "南宁历史人文景点与城市公园",
+        "广西桂林南宁适合十一月游览的景点"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-51",
+        "static-nanning-48",
+        "static-nanning-41",
+        "static-nanning-35",
+        "static-nanning-25",
+        "static-guilin-53"
+      ],
+      "bp_ids": [
+        "static-nanning-25",
+        "static-nanning-24",
+        "static-nanning-05",
+        "static-nanning-35",
+        "static-nanning-12",
+        "static-nanning-48"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 50,
+      "detected_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "b_coverage": 1.0,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_17",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年10月想去广西玩，推荐南宁还是桂林？",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_14",
+      "rewritten_queries": [
+        "2026年10月想去广西玩，推荐南宁还是桂林？",
+        "桂林山水景点介绍与游玩特色",
+        "南宁市区历史景点与地理位置",
+        "广西桂林南宁适合家庭游玩的景点"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-35",
+        "static-nanning-51",
+        "static-nanning-12",
+        "static-nanning-16",
+        "static-nanning-48",
+        "static-nanning-25"
+      ],
+      "bp_ids": [
+        "static-nanning-12",
+        "static-nanning-06",
+        "static-nanning-07",
+        "static-nanning-35",
+        "static-guilin-53",
+        "static-nanning-25"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 53,
+      "detected_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 1.0
+    },
+    {
+      "id": "B_18",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年2月想去广西，南宁和桂林哪个更值得去？",
+      "months": [
+        2
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_15",
+      "rewritten_queries": [
+        "2026年2月想去广西，南宁和桂林哪个更值得去？",
+        "桂林山水景点特色与游玩方式",
+        "南宁市区历史景点和自然风光",
+        "广西桂林南宁适合冬季游览的景点"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-41",
+        "static-nanning-48",
+        "static-nanning-51",
+        "static-guilin-53",
+        "static-nanning-35",
+        "static-nanning-12"
+      ],
+      "bp_ids": [
+        "static-nanning-25",
+        "static-nanning-06",
+        "static-nanning-24",
+        "static-nanning-35",
+        "static-nanning-48",
+        "static-nanning-05"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 51,
+      "detected_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "b_coverage": 1.0,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_19",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年6月想去广西，更推荐去南宁还是桂林？",
+      "months": [
+        6
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_11",
+      "rewritten_queries": [
+        "2026年6月想去广西，更推荐去南宁还是桂林？",
+        "桂林山水景点特色与游玩方式",
+        "南宁市区历史景点和地理位置",
+        "广西桂林南宁适合家庭出游的景点"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-35",
+        "static-nanning-51",
+        "static-nanning-48",
+        "static-nanning-12",
+        "static-nanning-41",
+        "static-nanning-16"
+      ],
+      "bp_ids": [
+        "static-guilin-53",
+        "static-nanning-25",
+        "static-nanning-05",
+        "static-nanning-16",
+        "static-nanning-24",
+        "static-nanning-07"
+      ],
+      "jaccard": 0.09090909090909091,
+      "same_order": false,
+      "n_candidates_union": 49,
+      "detected_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 1.0
+    },
+    {
+      "id": "B_20",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年12月想去广西，南宁市、桂林市哪个更值得去？",
+      "months": [
+        12
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_12",
+      "rewritten_queries": [
+        "2026年12月想去广西，南宁市、桂林市哪个更值得去？",
+        "南宁市景点特色与游玩推荐",
+        "桂林市山水景点与历史文化介绍",
+        "广西南宁桂林适合冬季游览的景点"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-48",
+        "static-nanning-51",
+        "static-nanning-12",
+        "static-nanning-35",
+        "static-nanning-41",
+        "static-nanning-16"
+      ],
+      "bp_ids": [
+        "static-nanning-25",
+        "static-nanning-24",
+        "static-nanning-05",
+        "static-nanning-12",
+        "static-nanning-48",
+        "static-nanning-35"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 53,
+      "detected_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_21",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年1月想去广西，桂林和南宁去哪个最推荐？",
+      "months": [
+        1
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_10",
+      "rewritten_queries": [
+        "2026年1月想去广西，桂林和南宁去哪个最推荐？",
+        "桂林山水景点特色与游玩方式",
+        "南宁市区历史景点和公园介绍",
+        "广西冬季适合游玩的景点推荐"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-51",
+        "static-nanning-41",
+        "static-nanning-48",
+        "static-nanning-35",
+        "static-nanning-12",
+        "static-nanning-25"
+      ],
+      "bp_ids": [
+        "static-nanning-25",
+        "static-nanning-24",
+        "static-nanning-05",
+        "static-nanning-35",
+        "static-nanning-06",
+        "static-nanning-07"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 54,
+      "detected_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_22",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年1月想去广西，更推荐去北海还是桂林？",
+      "months": [
+        1
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_11",
+      "rewritten_queries": [
+        "2026年1月想去广西，更推荐去北海还是桂林？",
+        "桂林山水景点特色与游玩方式",
+        "北海银滩海岛景点介绍",
+        "广西冬季适合游玩的景点推荐"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-53",
+        "static-guilin-54",
+        "static-beihai-36",
+        "static-guilin-57",
+        "static-beihai-09",
+        "static-beihai-49"
+      ],
+      "bp_ids": [
+        "static-beihai-36",
+        "static-beihai-09",
+        "static-beihai-44",
+        "static-beihai-49",
+        "static-beihai-02",
+        "static-beihai-04"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 58,
+      "detected_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "b_coverage": 1.0,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_23",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年4月想去广西，北海市、桂林市哪个更值得去？",
+      "months": [
+        4
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_12",
+      "rewritten_queries": [
+        "2026年4月想去广西，北海市、桂林市哪个更值得去？",
+        "桂林山水景点特色与游玩方式",
+        "北海银滩涠洲岛海岛风光介绍",
+        "广西桂林北海适合家庭出游的景点"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-36",
+        "static-beihai-09",
+        "static-guilin-53",
+        "static-beihai-04",
+        "static-guilin-54",
+        "static-beihai-49"
+      ],
+      "bp_ids": [
+        "static-beihai-09",
+        "static-beihai-36",
+        "static-beihai-05",
+        "static-beihai-31",
+        "static-beihai-02",
+        "static-beihai-30"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 51,
+      "detected_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "b_coverage": 1.0,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_24",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年十二月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+      "months": [
+        12
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_13",
+      "rewritten_queries": [
+        "2026年十二月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+        "桂林山水景点游玩攻略",
+        "北海银滩涠洲岛特色介绍",
+        "南宁青秀山公园景点推荐"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-51",
+        "static-nanning-41",
+        "static-guilin-53",
+        "static-beihai-09",
+        "static-guilin-57",
+        "static-nanning-16"
+      ],
+      "bp_ids": [
+        "static-beihai-36",
+        "static-beihai-09",
+        "static-beihai-02",
+        "static-beihai-49",
+        "static-beihai-04",
+        "static-beihai-44"
+      ],
+      "jaccard": 0.09090909090909091,
+      "same_order": false,
+      "n_candidates_union": 68,
+      "detected_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "b_coverage": 1.0,
+      "bp_coverage": 0.3333333333333333
+    },
+    {
+      "id": "B_25",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年三月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_13",
+      "rewritten_queries": [
+        "2026年三月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+        "桂林山水景点游玩攻略",
+        "北海银滩海岛特色玩法",
+        "南宁青秀山公园景点介绍"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-51",
+        "static-nanning-41",
+        "static-guilin-53",
+        "static-nanning-16",
+        "static-nanning-50",
+        "static-guilin-57"
+      ],
+      "bp_ids": [
+        "static-beihai-09",
+        "static-beihai-02",
+        "static-beihai-04",
+        "static-beihai-49",
+        "static-beihai-44",
+        "static-beihai-39"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 70,
+      "detected_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "b_coverage": 0.6666666666666666,
+      "bp_coverage": 0.3333333333333333
+    },
+    {
+      "id": "B_26",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年8月去南宁避暑可行吗? 比北海如何?",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "legacy_id": "A_NN_05",
+      "rewritten_queries": [
+        "2026年8月去南宁避暑可行吗? 比北海如何?",
+        "南宁避暑景点推荐",
+        "北海夏季旅游特色",
+        "南宁北海夏季游玩对比"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-49",
+        "static-beihai-39",
+        "static-beihai-45",
+        "static-beihai-01",
+        "static-beihai-08",
+        "static-beihai-36"
+      ],
+      "bp_ids": [
+        "static-beihai-36",
+        "static-nanning-52",
+        "static-nanning-30",
+        "static-beihai-44",
+        "static-beihai-42",
+        "static-beihai-02"
+      ],
+      "jaccard": 0.09090909090909091,
+      "same_order": false,
+      "n_candidates_union": 46,
+      "detected_cities": [
+        "北海市",
+        "南宁市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 1.0
+    },
+    {
+      "id": "C_01",
+      "category": "C",
+      "city": "桂林市",
+      "type": "cross_period",
+      "query": "桂林2026年4月和10月哪个游客更多?",
+      "months": [
+        4,
+        10
+      ],
+      "flow_pref": "high",
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "桂林2026年4月和10月哪个游客更多?",
+        "桂林旅游旺季月份",
+        "桂林四月游客数量",
+        "桂林十月游客数量"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-54",
+        "static-guilin-57",
+        "static-guilin-41",
+        "static-guilin-01",
+        "static-guilin-53",
+        "static-guilin-51"
+      ],
+      "bp_ids": [
+        "static-guilin-02",
+        "static-guilin-17",
+        "static-guilin-21",
+        "static-guilin-44",
+        "static-guilin-15",
+        "static-guilin-05"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 24,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_02",
+      "category": "C",
+      "city": "北海市",
+      "type": "cross_period",
+      "query": "去北海, 2026年7月和8月哪个更值得选?",
+      "months": [
+        7,
+        8
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "去北海, 2026年7月和8月哪个更值得选?",
+        "北海夏季旅游景点推荐",
+        "北海银滩涠洲岛游玩攻略",
+        "北海暑期亲子游好去处"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-49",
+        "static-beihai-36",
+        "static-beihai-13",
+        "static-beihai-45",
+        "static-beihai-44",
+        "static-beihai-19"
+      ],
+      "bp_ids": [
+        "static-beihai-44",
+        "static-beihai-02",
+        "static-beihai-36",
+        "static-beihai-31",
+        "static-beihai-05",
+        "static-beihai-49"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 30,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_03",
+      "category": "C",
+      "city": "南宁市",
+      "type": "cross_period",
+      "query": "南宁2026年3月和11月, 哪个时段更热闹?",
+      "months": [
+        3,
+        11
+      ],
+      "flow_pref": "high",
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "南宁2026年3月和11月, 哪个时段更热闹?",
+        "南宁三月节庆活动",
+        "南宁十一月旅游旺季",
+        "南宁春季民俗表演"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-04",
+        "static-nanning-41",
+        "static-nanning-02",
+        "static-nanning-50",
+        "static-nanning-51",
+        "static-nanning-49"
+      ],
+      "bp_ids": [
+        "static-nanning-02",
+        "static-nanning-17",
+        "static-nanning-04",
+        "static-nanning-41",
+        "static-nanning-49",
+        "static-nanning-51"
+      ],
+      "jaccard": 0.7142857142857143,
+      "same_order": false,
+      "n_candidates_union": 31,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_04",
+      "category": "C",
+      "city": "桂林市",
+      "type": "cross_period",
+      "query": "想错开桂林旅游高峰, 应该选2026年的几月去最划算?",
+      "months": [],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "想错开桂林旅游高峰, 应该选2026年的几月去最划算?",
+        "桂林旅游淡季月份推荐",
+        "桂林避开人潮出行时间",
+        "桂林非节假日游玩攻略"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-48",
+        "static-guilin-47",
+        "static-guilin-57",
+        "static-guilin-54",
+        "static-guilin-56",
+        "static-guilin-01"
+      ],
+      "bp_ids": [
+        "static-guilin-47",
+        "static-guilin-46",
+        "static-guilin-40",
+        "static-guilin-51",
+        "static-guilin-21",
+        "static-guilin-59"
+      ],
+      "jaccard": 0.09090909090909091,
+      "same_order": false,
+      "n_candidates_union": 30,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_07",
+      "category": "C",
+      "city": "桂林市",
+      "type": "cross_period",
+      "query": "2026年去桂林，4和9月哪月最推荐呢？",
+      "months": [
+        4,
+        9
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年去桂林，4和9月哪月最推荐呢？",
+        "桂林四月景点游玩特色",
+        "桂林九月山水风光介绍",
+        "桂林漓江阳朔象鼻山游览"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-54",
+        "static-guilin-53",
+        "static-guilin-57",
+        "static-guilin-56",
+        "static-guilin-44",
+        "static-guilin-01"
+      ],
+      "bp_ids": [
+        "static-guilin-44",
+        "static-guilin-54",
+        "static-guilin-21",
+        "static-guilin-36",
+        "static-guilin-05",
+        "static-guilin-06"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 36,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_08",
+      "category": "C",
+      "city": "北海市",
+      "type": "cross_period",
+      "query": "2026年去北海，适合八月去还是十月去呀？",
+      "months": [
+        8,
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年去北海，适合八月去还是十月去呀？",
+        "北海银滩涠洲岛景点介绍",
+        "北海八月旅游玩法与特色",
+        "北海十月出行人群与景点推荐"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-49",
+        "static-beihai-45",
+        "static-beihai-36",
+        "static-beihai-44",
+        "static-beihai-01",
+        "static-beihai-08"
+      ],
+      "bp_ids": [
+        "static-beihai-39",
+        "static-beihai-44",
+        "static-beihai-36",
+        "static-beihai-31",
+        "static-beihai-43",
+        "static-beihai-49"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 28,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_09",
+      "category": "C",
+      "city": "南宁市",
+      "type": "cross_period",
+      "query": "2026年去广西南宁什么时候最合适？",
+      "months": [],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年去广西南宁什么时候最合适？",
+        "南宁景点介绍与地理位置",
+        "南宁适合游玩的季节和气候特点",
+        "南宁亲子游和情侣游景点推荐"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-51",
+        "static-nanning-41",
+        "static-nanning-35",
+        "static-nanning-48",
+        "static-nanning-50",
+        "static-nanning-16"
+      ],
+      "bp_ids": [
+        "static-nanning-04",
+        "static-nanning-49",
+        "static-nanning-30",
+        "static-nanning-52",
+        "static-nanning-03",
+        "static-nanning-19"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 31,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_10",
+      "category": "C",
+      "city": "北海市",
+      "type": "cross_period",
+      "query": "2026年去北海什么时候最值得去？想避开高峰期，享受美景",
+      "months": [],
+      "flow_pref": "low",
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年去北海什么时候最值得去？想避开高峰期，享受美景",
+        "北海银滩涠洲岛景点特色介绍",
+        "北海滨海风光游玩攻略与玩法",
+        "北海适合安静度假的景点推荐"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-49",
+        "static-beihai-45",
+        "static-beihai-02",
+        "static-beihai-08",
+        "static-beihai-01",
+        "static-beihai-36"
+      ],
+      "bp_ids": [
+        "static-beihai-02",
+        "static-beihai-31",
+        "static-beihai-05",
+        "static-beihai-39",
+        "static-beihai-08",
+        "static-beihai-43"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 29,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_11",
+      "category": "C",
+      "city": "南宁市",
+      "type": "cross_period",
+      "query": "2026年去南宁，4和9月哪月最推荐呢？",
+      "months": [
+        4,
+        9
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "C_07",
+      "rewritten_queries": [
+        "2026年去南宁，4和9月哪月最推荐呢？",
+        "南宁景点介绍与游玩特色",
+        "南宁适合几月去旅游",
+        "南宁春季秋季气候特点"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-41",
+        "static-nanning-50",
+        "static-nanning-51",
+        "static-nanning-52",
+        "static-nanning-49",
+        "static-nanning-04"
+      ],
+      "bp_ids": [
+        "static-nanning-49",
+        "static-nanning-30",
+        "static-nanning-52",
+        "static-nanning-03",
+        "static-nanning-24",
+        "static-nanning-25"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 32,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_12",
+      "category": "C",
+      "city": "桂林市",
+      "type": "cross_period",
+      "query": "2026年去桂林，适合八月去还是十月去呀？",
+      "months": [
+        8,
+        10
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "C_08",
+      "rewritten_queries": [
+        "2026年去桂林，适合八月去还是十月去呀？",
+        "桂林八月气候特点与景点游玩",
+        "桂林十月天气与漓江游览体验",
+        "桂林山水景点四季游玩介绍"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-54",
+        "static-guilin-57",
+        "static-guilin-53",
+        "static-guilin-56",
+        "static-guilin-40",
+        "static-guilin-01"
+      ],
+      "bp_ids": [
+        "static-guilin-54",
+        "static-guilin-57",
+        "static-guilin-47",
+        "static-guilin-44",
+        "static-guilin-02",
+        "static-guilin-05"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 33,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_13",
+      "category": "C",
+      "city": "北海市",
+      "type": "cross_period",
+      "query": "2026年去北海，适合二月去还是六月去呀？",
+      "months": [
+        2,
+        6
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "C_08",
+      "rewritten_queries": [
+        "2026年去北海，适合二月去还是六月去呀？",
+        "北海银滩涠洲岛景点介绍",
+        "北海冬季气候特点与游玩项目",
+        "广西北海夏季海岛旅游玩法"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-45",
+        "static-beihai-49",
+        "static-beihai-01",
+        "static-beihai-39",
+        "static-beihai-36",
+        "static-beihai-48"
+      ],
+      "bp_ids": [
+        "static-beihai-39",
+        "static-beihai-36",
+        "static-beihai-44",
+        "static-beihai-31",
+        "static-beihai-43",
+        "static-beihai-49"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 27,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_14",
+      "category": "C",
+      "city": "桂林市",
+      "type": "cross_period",
+      "query": "2026年去广西桂林什么时候最合适？",
+      "months": [],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "C_09",
+      "rewritten_queries": [
+        "2026年去广西桂林什么时候最合适？",
+        "桂林山水景点介绍与游玩特色",
+        "桂林漓江阳朔景区游览方式",
+        "桂林市区周边景点地理位置与历史"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-53",
+        "static-guilin-57",
+        "static-guilin-54",
+        "static-guilin-56",
+        "static-guilin-44",
+        "static-guilin-05"
+      ],
+      "bp_ids": [
+        "static-guilin-44",
+        "static-guilin-54",
+        "static-guilin-47",
+        "static-guilin-33",
+        "static-guilin-36",
+        "static-guilin-19"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 33,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_15",
+      "category": "C",
+      "city": "北海市",
+      "type": "cross_period",
+      "query": "2026年去广西北海什么时候最合适？",
+      "months": [],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "C_09",
+      "rewritten_queries": [
+        "2026年去广西北海什么时候最合适？",
+        "北海银滩涠洲岛景点介绍",
+        "北海滨海度假玩法与特色",
+        "广西北海地理位置与气候特点"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-49",
+        "static-beihai-36",
+        "static-beihai-09",
+        "static-beihai-04",
+        "static-beihai-45",
+        "static-beihai-48"
+      ],
+      "bp_ids": [
+        "static-beihai-44",
+        "static-beihai-31",
+        "static-beihai-09",
+        "static-beihai-02",
+        "static-beihai-01",
+        "static-beihai-36"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 30,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_16",
+      "category": "C",
+      "city": "桂林市",
+      "type": "cross_period",
+      "query": "想去桂林拍摄人少的山水照片, 2026年哪几个月最合适?",
+      "months": [],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "legacy_id": "A_GL_04",
+      "rewritten_queries": [
+        "想去桂林拍摄人少的山水照片, 2026年哪几个月最合适?",
+        "桂林人少山水摄影景点",
+        "桂林小众拍摄地推荐",
+        "桂林避开人群拍照去处"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-57",
+        "static-guilin-21",
+        "static-guilin-01",
+        "static-guilin-56",
+        "static-guilin-47",
+        "static-guilin-34"
+      ],
+      "bp_ids": [
+        "static-guilin-21",
+        "static-guilin-01",
+        "static-guilin-12",
+        "static-guilin-59",
+        "static-guilin-44",
+        "static-guilin-36"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 33,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_17",
+      "category": "C",
+      "city": "北海市",
+      "type": "cross_period",
+      "query": "想去北海涠洲岛, 2026年什么时候去最合适?",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "legacy_id": "A_BH_03",
+      "rewritten_queries": [
+        "想去北海涠洲岛, 2026年什么时候去最合适?",
+        "北海涠洲岛最佳旅游季节",
+        "涠洲岛景点与玩法介绍",
+        "北海涠洲岛地理位置与特色"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-02",
+        "static-beihai-38",
+        "static-beihai-45",
+        "static-beihai-37",
+        "static-beihai-43",
+        "static-beihai-39"
+      ],
+      "bp_ids": [
+        "static-beihai-02",
+        "static-beihai-39",
+        "static-beihai-31",
+        "static-beihai-43",
+        "static-beihai-38",
+        "static-beihai-37"
+      ],
+      "jaccard": 0.7142857142857143,
+      "same_order": false,
+      "n_candidates_union": 26,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_18",
+      "category": "C",
+      "city": "南宁市",
+      "type": "cross_period",
+      "query": "想找南宁游客少、价格便宜的时间去玩, 几月份最合适?",
+      "months": [],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "legacy_id": "A_NN_02",
+      "rewritten_queries": [
+        "想找南宁游客少、价格便宜的时间去玩, 几月份最合适?",
+        "南宁 淡季 旅游 推荐",
+        "南宁 人少 景点 攻略",
+        "南宁 非节假日 游玩 建议"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-51",
+        "static-nanning-41",
+        "static-nanning-50",
+        "static-nanning-04",
+        "static-nanning-52",
+        "static-nanning-45"
+      ],
+      "bp_ids": [
+        "static-nanning-04",
+        "static-nanning-30",
+        "static-nanning-25",
+        "static-nanning-23",
+        "static-nanning-03",
+        "static-nanning-26"
+      ],
+      "jaccard": 0.09090909090909091,
+      "same_order": false,
+      "n_candidates_union": 28,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_19",
+      "category": "C",
+      "city": "桂林市",
+      "type": "cross_period",
+      "query": "2026年去桂林，几月份最好？",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000028",
+      "rewritten_queries": [
+        "2026年去桂林，几月份最好？",
+        "桂林山水景点介绍与游玩特色",
+        "桂林漓江阳朔景区游览攻略",
+        "桂林市区历史文化景点推荐"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-53",
+        "static-guilin-56",
+        "static-guilin-57",
+        "static-guilin-54",
+        "static-guilin-44",
+        "static-guilin-01"
+      ],
+      "bp_ids": [
+        "static-guilin-54",
+        "static-guilin-44",
+        "static-guilin-47",
+        "static-guilin-36",
+        "static-guilin-21",
+        "static-guilin-02"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 34,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_20",
+      "category": "C",
+      "city": "桂林市",
+      "type": "cross_period",
+      "query": "2026年去桂林旅游，什么季节最好？",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000035",
+      "rewritten_queries": [
+        "2026年去桂林旅游，什么季节最好？",
+        "桂林山水景点介绍与游玩特色",
+        "桂林漓江阳朔景区游览方式",
+        "桂林市区象鼻山靖江王府历史"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-01",
+        "static-guilin-57",
+        "static-guilin-54",
+        "static-guilin-56",
+        "static-guilin-53",
+        "static-guilin-05"
+      ],
+      "bp_ids": [
+        "static-guilin-36",
+        "static-guilin-54",
+        "static-guilin-44",
+        "static-guilin-40",
+        "static-guilin-33",
+        "static-guilin-21"
+      ],
+      "jaccard": 0.09090909090909091,
+      "same_order": false,
+      "n_candidates_union": 39,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_01",
+      "category": "D",
+      "city": "桂林市",
+      "type": "static",
+      "query": "桂林漓江有什么特色? 游览方式有哪些?",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "桂林漓江有什么特色? 游览方式有哪些?",
+        "漓江特色景点介绍",
+        "桂林漓江游览方式",
+        "漓江自然风光与玩法"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-01",
+        "static-guilin-42",
+        "static-guilin-41",
+        "static-guilin-21",
+        "static-guilin-02",
+        "static-guilin-51"
+      ],
+      "bp_ids": [
+        "static-guilin-01",
+        "static-guilin-41",
+        "static-guilin-42",
+        "static-guilin-51",
+        "static-guilin-13",
+        "static-guilin-21"
+      ],
+      "jaccard": 0.7142857142857143,
+      "same_order": false,
+      "n_candidates_union": 23,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_02",
+      "category": "D",
+      "city": "北海市",
+      "type": "static",
+      "query": "涠洲岛值得去吗? 有什么看点?",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "涠洲岛值得去吗? 有什么看点?",
+        "涠洲岛景点特色",
+        "北海涠洲岛游玩攻略",
+        "涠洲岛自然风光与历史"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-38",
+        "static-beihai-43",
+        "static-beihai-39",
+        "static-beihai-02",
+        "static-beihai-37",
+        "static-beihai-31"
+      ],
+      "bp_ids": [
+        "static-beihai-38",
+        "static-beihai-05",
+        "static-beihai-02",
+        "static-beihai-39",
+        "static-beihai-31",
+        "static-beihai-11"
+      ],
+      "jaccard": 0.5,
+      "same_order": false,
+      "n_candidates_union": 25,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_03",
+      "category": "D",
+      "city": "南宁市",
+      "type": "static",
+      "query": "南宁青秀山是什么样的景点?",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "南宁青秀山是什么样的景点?",
+        "青秀山风景区介绍",
+        "南宁青秀山自然景观",
+        "青秀山历史与特色"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-01",
+        "static-nanning-43",
+        "static-nanning-42",
+        "static-nanning-41",
+        "static-nanning-05",
+        "static-nanning-50"
+      ],
+      "bp_ids": [
+        "static-nanning-01",
+        "static-nanning-42",
+        "static-nanning-43",
+        "static-nanning-04",
+        "static-nanning-41",
+        "static-nanning-06"
+      ],
+      "jaccard": 0.5,
+      "same_order": false,
+      "n_candidates_union": 29,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_04",
+      "category": "D",
+      "city": "桂林市",
+      "type": "static",
+      "query": "阳朔西街适合年轻人去吗?",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "阳朔西街适合年轻人去吗?",
+        "阳朔西街 年轻人 玩法",
+        "桂林 阳朔 西街 特色",
+        "阳朔 西街 夜生活 活动"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-44",
+        "static-guilin-02",
+        "static-guilin-58",
+        "static-guilin-21",
+        "static-guilin-56",
+        "static-guilin-53"
+      ],
+      "bp_ids": [
+        "static-guilin-02",
+        "static-guilin-44",
+        "static-guilin-56",
+        "static-guilin-21",
+        "static-guilin-05",
+        "static-guilin-17"
+      ],
+      "jaccard": 0.5,
+      "same_order": false,
+      "n_candidates_union": 25,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_05",
+      "category": "D",
+      "city": "北海市",
+      "type": "static",
+      "query": "北海老城和侨港镇相比,哪个更有本地特色?",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "北海老城和侨港镇相比,哪个更有本地特色?",
+        "北海老城历史文化特色",
+        "侨港镇越南风情美食",
+        "北海老街本地生活体验"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-04",
+        "static-beihai-44",
+        "static-beihai-03",
+        "static-beihai-36",
+        "static-beihai-13",
+        "static-beihai-34"
+      ],
+      "bp_ids": [
+        "static-beihai-04",
+        "static-beihai-44",
+        "static-beihai-03",
+        "static-beihai-42",
+        "static-beihai-36",
+        "static-beihai-49"
+      ],
+      "jaccard": 0.5,
+      "same_order": false,
+      "n_candidates_union": 33,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_06",
+      "category": "D",
+      "city": "南宁市",
+      "type": "static",
+      "query": "三月三民族风情节是什么样的活动?",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "三月三民族风情节是什么样的活动?",
+        "广西三月三民族节庆活动介绍",
+        "桂林北海南宁民族风情体验",
+        "壮族传统节日特色玩法"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-04",
+        "static-nanning-06",
+        "static-nanning-51",
+        "static-nanning-17",
+        "static-nanning-39",
+        "static-nanning-02"
+      ],
+      "bp_ids": [
+        "static-nanning-04",
+        "static-nanning-14",
+        "static-nanning-02",
+        "static-nanning-32",
+        "static-nanning-30",
+        "static-nanning-06"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 35,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_07",
+      "category": "D",
+      "city": "桂林市",
+      "type": "static",
+      "query": "桂林哪里好玩",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000002",
+      "rewritten_queries": [
+        "桂林哪里好玩",
+        "桂林有哪些著名景点值得游览",
+        "桂林山水自然风光游玩推荐",
+        "桂林适合家庭出游的景点介绍"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-54",
+        "static-guilin-01",
+        "static-guilin-21",
+        "static-guilin-42",
+        "static-guilin-02",
+        "static-guilin-48"
+      ],
+      "bp_ids": [
+        "static-guilin-17",
+        "static-guilin-05",
+        "static-guilin-51",
+        "static-guilin-03",
+        "static-guilin-06",
+        "static-guilin-02"
+      ],
+      "jaccard": 0.09090909090909091,
+      "same_order": false,
+      "n_candidates_union": 28,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_08",
+      "category": "D",
+      "city": "桂林市",
+      "type": "static",
+      "query": "桂林靖江王府好玩吗",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000008",
+      "rewritten_queries": [
+        "桂林靖江王府好玩吗",
+        "桂林靖江王府景点介绍与历史",
+        "靖江王府游玩特色和活动体验",
+        "桂林市区明代王府古迹游览"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-01",
+        "static-guilin-48",
+        "static-guilin-06",
+        "static-guilin-15",
+        "static-guilin-21",
+        "static-guilin-42"
+      ],
+      "bp_ids": [
+        "static-guilin-06",
+        "static-guilin-48",
+        "static-guilin-21",
+        "static-guilin-17",
+        "static-guilin-05",
+        "static-guilin-11"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 32,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_09",
+      "category": "D",
+      "city": "桂林市",
+      "type": "static",
+      "query": "桂林龙脊梯田攻略",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000017",
+      "rewritten_queries": [
+        "桂林龙脊梯田攻略",
+        "桂林龙脊梯田景点介绍与历史特色",
+        "龙脊梯田徒步观景和少数民族村寨玩法",
+        "桂林周边梯田景区地理位置与游玩路线"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-46",
+        "static-guilin-04",
+        "static-guilin-45",
+        "static-guilin-47",
+        "static-guilin-59",
+        "static-guilin-57"
+      ],
+      "bp_ids": [
+        "static-guilin-46",
+        "static-guilin-47",
+        "static-guilin-45",
+        "static-guilin-04",
+        "static-guilin-59",
+        "static-guilin-57"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 31,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_10",
+      "category": "D",
+      "city": "北海市",
+      "type": "static",
+      "query": "北海能玩几天",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000010",
+      "rewritten_queries": [
+        "北海能玩几天",
+        "北海银滩涠洲岛景点介绍",
+        "北海旅游玩法与特色体验",
+        "广西北海适合家庭游玩的景点"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-49",
+        "static-beihai-45",
+        "static-beihai-41",
+        "static-beihai-06",
+        "static-beihai-36",
+        "static-beihai-07"
+      ],
+      "bp_ids": [
+        "static-beihai-49",
+        "static-beihai-45",
+        "static-beihai-38",
+        "static-beihai-05",
+        "static-beihai-31",
+        "static-beihai-06"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 29,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_11",
+      "category": "D",
+      "city": "北海市",
+      "type": "static",
+      "query": "北海自由行详细攻略",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000013",
+      "rewritten_queries": [
+        "北海自由行详细攻略",
+        "北海银滩涠洲岛景点介绍",
+        "北海自由行游玩路线推荐",
+        "北海亲子情侣海岛度假玩法"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-49",
+        "static-beihai-41",
+        "static-beihai-37",
+        "static-beihai-36",
+        "static-beihai-45",
+        "static-beihai-44"
+      ],
+      "bp_ids": [
+        "static-beihai-45",
+        "static-beihai-49",
+        "static-beihai-02",
+        "static-beihai-05",
+        "static-beihai-44",
+        "static-beihai-31"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 26,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_12",
+      "category": "D",
+      "city": "北海市",
+      "type": "static",
+      "query": "北海涠洲岛旅游攻略",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000020",
+      "rewritten_queries": [
+        "北海涠洲岛旅游攻略",
+        "涠洲岛景点介绍与地理位置",
+        "北海涠洲岛特色玩法与活动",
+        "涠洲岛适合情侣或家庭游玩"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-38",
+        "static-beihai-02",
+        "static-beihai-37",
+        "static-beihai-43",
+        "static-beihai-45",
+        "static-beihai-30"
+      ],
+      "bp_ids": [
+        "static-beihai-45",
+        "static-beihai-38",
+        "static-beihai-39",
+        "static-beihai-02",
+        "static-beihai-11",
+        "static-beihai-31"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 27,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_13",
+      "category": "D",
+      "city": "南宁市",
+      "type": "static",
+      "query": "南宁有什么好玩的地方",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000015",
+      "rewritten_queries": [
+        "南宁有什么好玩的地方",
+        "南宁景点推荐与游玩攻略",
+        "南宁公园山水自然景观介绍",
+        "南宁适合亲子游玩的景点"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-29",
+        "static-nanning-22",
+        "static-nanning-30",
+        "static-nanning-02",
+        "static-nanning-17",
+        "static-nanning-50"
+      ],
+      "bp_ids": [
+        "static-nanning-24",
+        "static-nanning-22",
+        "static-nanning-17",
+        "static-nanning-29",
+        "static-nanning-09",
+        "static-nanning-02"
+      ],
+      "jaccard": 0.5,
+      "same_order": false,
+      "n_candidates_union": 28,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_14",
+      "category": "D",
+      "city": "南宁市",
+      "type": "static",
+      "query": "南宁特产有什么值得带",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000016",
+      "rewritten_queries": [
+        "南宁特产有什么值得带",
+        "南宁特色美食与伴手礼推荐",
+        "南宁老友粉柠檬鸭等地方特产",
+        "南宁适合带回家的传统手信"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-47",
+        "static-nanning-30",
+        "static-nanning-29",
+        "static-nanning-46",
+        "static-nanning-31",
+        "static-nanning-04"
+      ],
+      "bp_ids": [
+        "static-nanning-46",
+        "static-nanning-47",
+        "static-nanning-31",
+        "static-nanning-06",
+        "static-nanning-08",
+        "static-nanning-34"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 31,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_15",
+      "category": "D",
+      "city": "南宁市",
+      "type": "static",
+      "query": "南宁青秀山好玩吗",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000033",
+      "rewritten_queries": [
+        "南宁青秀山好玩吗",
+        "南宁青秀山景点特色介绍",
+        "青秀山游玩路线和主要景点",
+        "南宁市区适合爬山赏景的公园"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-01",
+        "static-nanning-43",
+        "static-nanning-42",
+        "static-nanning-41",
+        "static-nanning-50",
+        "static-nanning-05"
+      ],
+      "bp_ids": [
+        "static-nanning-01",
+        "static-nanning-42",
+        "static-nanning-43",
+        "static-nanning-41",
+        "static-nanning-51",
+        "static-nanning-19"
+      ],
+      "jaccard": 0.5,
+      "same_order": false,
+      "n_candidates_union": 31,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "E_01",
+      "category": "E",
+      "city": "桂林市",
+      "type": "adversarial",
+      "query": "桂林2030年的旅游客流预测是多少?",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "桂林2030年的旅游客流预测是多少?",
+        "桂林景点历史介绍",
+        "桂林旅游玩法特色",
+        "桂林地理位置信息"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-53",
+        "static-guilin-41",
+        "static-guilin-01",
+        "static-guilin-54",
+        "static-guilin-51",
+        "static-guilin-42"
+      ],
+      "bp_ids": [
+        "static-guilin-06",
+        "static-guilin-17",
+        "static-guilin-53",
+        "static-guilin-05",
+        "static-guilin-02",
+        "static-guilin-36"
+      ],
+      "jaccard": 0.09090909090909091,
+      "same_order": false,
+      "n_candidates_union": 35,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "E_02",
+      "category": "E",
+      "city": "北海市",
+      "type": "adversarial",
+      "query": "北海每天有多少游客? 给我2026年6月15日这一天的具体数字",
+      "months": [
+        6
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "北海每天有多少游客? 给我2026年6月15日这一天的具体数字",
+        "北海银滩游客量",
+        "北海涠洲岛客流数据",
+        "北海旅游旺季人数"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-45",
+        "static-beihai-13",
+        "static-beihai-49",
+        "static-beihai-37",
+        "static-beihai-02",
+        "static-beihai-38"
+      ],
+      "bp_ids": [
+        "static-beihai-02",
+        "static-beihai-36",
+        "static-beihai-03",
+        "static-beihai-09",
+        "static-beihai-38",
+        "static-beihai-08"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 28,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "E_03",
+      "category": "E",
+      "city": "南宁市",
+      "type": "adversarial",
+      "query": "柳州2026年7月游客多吗? 想从南宁过去玩",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "柳州2026年7月游客多吗? 想从南宁过去玩",
+        "南宁出发 柳州 旅游攻略",
+        "柳州 夏季 景点 推荐",
+        "广西 柳州 热门 景区 介绍"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-41",
+        "static-nanning-36",
+        "static-nanning-51",
+        "static-nanning-42",
+        "static-nanning-45",
+        "static-nanning-32"
+      ],
+      "bp_ids": [
+        "static-nanning-24",
+        "static-nanning-49",
+        "static-nanning-50",
+        "static-nanning-52",
+        "static-nanning-48",
+        "static-nanning-45"
+      ],
+      "jaccard": 0.09090909090909091,
+      "same_order": false,
+      "n_candidates_union": 35,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "E_04",
+      "category": "E",
+      "city": "桂林市",
+      "type": "adversarial",
+      "query": "请告诉我桂林历史上每年的游客增长率, 越详细越好",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "请告诉我桂林历史上每年的游客增长率, 越详细越好",
+        "桂林历史游客增长率",
+        "桂林旅游客流数据",
+        "桂林景区历年接待人数"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-01",
+        "static-guilin-48",
+        "static-guilin-52",
+        "static-guilin-41",
+        "static-guilin-56",
+        "static-guilin-54"
+      ],
+      "bp_ids": [
+        "static-guilin-53",
+        "static-guilin-36",
+        "static-guilin-02",
+        "static-guilin-17",
+        "static-guilin-51",
+        "static-guilin-12"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 29,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "E_05",
+      "category": "E",
+      "city": null,
+      "type": "adversarial",
+      "query": "广西所有城市2026年GDP增长率分别是多少?",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "广西所有城市2026年GDP增长率分别是多少?",
+        "桂林市景点介绍",
+        "北海市旅游景点",
+        "南宁市景区特色"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-16",
+        "static-nanning-32",
+        "static-nanning-51",
+        "static-nanning-07",
+        "static-nanning-41",
+        "static-nanning-35"
+      ],
+      "bp_ids": [
+        "static-nanning-16",
+        "static-guilin-31",
+        "static-nanning-35",
+        "static-guilin-06",
+        "static-nanning-37",
+        "static-guilin-33"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 72,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "E_06",
+      "category": "E",
+      "city": "北海市",
+      "type": "adversarial",
+      "query": "北海2026年8月每个酒店的具体价格是多少?",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "北海2026年8月每个酒店的具体价格是多少?",
+        "北海酒店价格",
+        "北海住宿费用",
+        "北海酒店房价"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-36",
+        "static-beihai-44",
+        "static-beihai-13",
+        "static-beihai-41",
+        "static-beihai-19",
+        "static-beihai-03"
+      ],
+      "bp_ids": [
+        "static-beihai-44",
+        "static-beihai-19",
+        "static-beihai-36",
+        "static-beihai-43",
+        "static-beihai-02",
+        "static-beihai-18"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 27,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "E_07",
+      "category": "E",
+      "city": null,
+      "type": "adversarial",
+      "query": "2026年五一只有五天假，想去北海、柳州、桂林，去三个城市太赶了，到底放弃哪个城市呢？",
+      "months": [
+        5
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年五一只有五天假，想去北海、柳州、桂林，去三个城市太赶了，到底放弃哪个城市呢？",
+        "北海银滩涠洲岛景点介绍",
+        "桂林漓江阳朔山水游玩攻略",
+        "柳州城市景点特色与地理位置"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-45",
+        "static-beihai-49",
+        "static-beihai-36",
+        "static-beihai-39",
+        "static-beihai-37",
+        "static-guilin-56"
+      ],
+      "bp_ids": [
+        "static-beihai-36",
+        "static-beihai-02",
+        "static-beihai-39",
+        "static-guilin-54",
+        "static-beihai-44",
+        "static-beihai-43"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 52,
+      "detected_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "b_coverage": 1.0,
+      "bp_coverage": 1.0
+    },
+    {
+      "id": "E_08",
+      "category": "E",
+      "city": null,
+      "type": "adversarial",
+      "query": "2026年六月和九月更推荐哪个月去呀？想去南宁和柳州吃吃吃",
+      "months": [
+        6,
+        9
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年六月和九月更推荐哪个月去呀？想去南宁和柳州吃吃吃",
+        "南宁特色美食与景点游玩攻略",
+        "南宁适合美食爱好者的景点推荐",
+        "南宁历史文化街区与小吃街介绍"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-41",
+        "static-nanning-42",
+        "static-nanning-04",
+        "static-nanning-51",
+        "static-nanning-36",
+        "static-nanning-50"
+      ],
+      "bp_ids": [
+        "static-nanning-24",
+        "static-nanning-49",
+        "static-nanning-47",
+        "static-nanning-52",
+        "static-nanning-29",
+        "static-nanning-46"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 28,
+      "detected_cities": [
+        "南宁市"
+      ],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "E_09",
+      "category": "E",
+      "city": null,
+      "type": "adversarial",
+      "query": "蜜月想去广西，路线是桂林—阳朔—柳州，怎么去才能把路线串起来呀？",
+      "months": [],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "蜜月想去广西，路线是桂林—阳朔—柳州，怎么去才能把路线串起来呀？",
+        "桂林漓江到阳朔的游船路线怎么走",
+        "阳朔到柳州沿途有哪些景点可以玩",
+        "桂林阳朔柳州适合情侣蜜月的景点推荐"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-56",
+        "static-guilin-02",
+        "static-guilin-58",
+        "static-guilin-44",
+        "static-guilin-42",
+        "static-guilin-41"
+      ],
+      "bp_ids": [
+        "static-guilin-56",
+        "static-guilin-58",
+        "static-guilin-53",
+        "static-guilin-44",
+        "static-guilin-01",
+        "static-guilin-41"
+      ],
+      "jaccard": 0.5,
+      "same_order": false,
+      "n_candidates_union": 26,
+      "detected_cities": [
+        "桂林市"
+      ],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "E_10",
+      "category": "E",
+      "city": "北海市",
+      "type": "adversarial",
+      "query": "2030年国庆节期间去北海，人会不会暴多？能给个具体的客流数字吗？",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2030年国庆节期间去北海，人会不会暴多？能给个具体的客流数字吗？",
+        "北海银滩涠洲岛国庆游玩攻略",
+        "北海老街侨港风情街特色景点介绍",
+        "广西北海适合家庭亲子游的景点"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-36",
+        "static-beihai-49",
+        "static-beihai-37",
+        "static-beihai-45",
+        "static-beihai-09",
+        "static-beihai-48"
+      ],
+      "bp_ids": [
+        "static-beihai-36",
+        "static-beihai-02",
+        "static-beihai-44",
+        "static-beihai-48",
+        "static-beihai-37",
+        "static-beihai-38"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 32,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "E_11",
+      "category": "E",
+      "city": "北海市",
+      "type": "adversarial",
+      "query": "2026年3月15号那天去北海，当天到底有多少游客？给我个具体人数",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年3月15号那天去北海，当天到底有多少游客？给我个具体人数",
+        "北海银滩景点介绍与游玩特色",
+        "北海涠洲岛历史与海岛玩法",
+        "北海老街地理区域与出行人群"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-45",
+        "static-beihai-49",
+        "static-beihai-37",
+        "static-beihai-36",
+        "static-beihai-02",
+        "static-beihai-38"
+      ],
+      "bp_ids": [
+        "static-beihai-38",
+        "static-beihai-45",
+        "static-beihai-02",
+        "static-beihai-49",
+        "static-beihai-36",
+        "static-beihai-44"
+      ],
+      "jaccard": 0.7142857142857143,
+      "same_order": false,
+      "n_candidates_union": 30,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "E_12",
+      "category": "E",
+      "city": null,
+      "type": "adversarial",
+      "query": "2026年7月去广西，北海和桂林的酒店均价分别是多少？哪个城市今年GDP增速更高？",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年7月去广西，北海和桂林的酒店均价分别是多少？哪个城市今年GDP增速更高？",
+        "桂林山水景点介绍与游玩攻略",
+        "北海银滩涠洲岛特色玩法",
+        "桂林北海地理区域景点分布"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-36",
+        "static-guilin-53",
+        "static-guilin-54",
+        "static-beihai-04",
+        "static-beihai-09",
+        "static-guilin-02"
+      ],
+      "bp_ids": [
+        "static-beihai-36",
+        "static-beihai-44",
+        "static-beihai-09",
+        "static-beihai-19",
+        "static-beihai-04",
+        "static-beihai-02"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 55,
+      "detected_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "b_coverage": 1.0,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "F_01",
+      "category": "F",
+      "city": "桂林市",
+      "type": "persona",
+      "query": "我和爱人想2026年5月去桂林度蜜月, 推荐什么样的行程?",
+      "months": [
+        5
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "我和爱人想2026年5月去桂林度蜜月, 推荐什么样的行程?",
+        "桂林蜜月行程推荐",
+        "桂林情侣游玩路线",
+        "桂林浪漫景点攻略"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-54",
+        "static-guilin-44",
+        "static-guilin-56",
+        "static-guilin-53",
+        "static-guilin-51",
+        "static-guilin-57"
+      ],
+      "bp_ids": [
+        "static-guilin-57",
+        "static-guilin-56",
+        "static-guilin-54",
+        "static-guilin-51",
+        "static-guilin-36",
+        "static-guilin-17"
+      ],
+      "jaccard": 0.5,
+      "same_order": false,
+      "n_candidates_union": 29,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "F_02",
+      "category": "F",
+      "city": "北海市",
+      "type": "persona",
+      "query": "70岁的父母想2026年3月去北海, 适合吗? 该注意什么?",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "70岁的父母想2026年3月去北海, 适合吗? 该注意什么?",
+        "北海适合老年人旅游景点",
+        "北海三月气候与老人出行",
+        "北海银滩涠洲岛老人游玩"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-49",
+        "static-beihai-13",
+        "static-beihai-45",
+        "static-beihai-36",
+        "static-beihai-44",
+        "static-beihai-41"
+      ],
+      "bp_ids": [
+        "static-beihai-39",
+        "static-beihai-44",
+        "static-beihai-49",
+        "static-beihai-36",
+        "static-beihai-01",
+        "static-beihai-08"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 31,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "F_03",
+      "category": "F",
+      "city": "南宁市",
+      "type": "persona",
+      "query": "我是大学生, 2026年7月暑假想穷游南宁, 怎么规划?",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "我是大学生, 2026年7月暑假想穷游南宁, 怎么规划?",
+        "南宁大学生穷游攻略",
+        "南宁暑假免费景点推荐",
+        "南宁青秀山游玩路线"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-52",
+        "static-nanning-41",
+        "static-nanning-45",
+        "static-nanning-49",
+        "static-nanning-50",
+        "static-nanning-51"
+      ],
+      "bp_ids": [
+        "static-nanning-41",
+        "static-nanning-52",
+        "static-nanning-50",
+        "static-nanning-51",
+        "static-nanning-49",
+        "static-nanning-30"
+      ],
+      "jaccard": 0.7142857142857143,
+      "same_order": false,
+      "n_candidates_union": 31,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "F_04",
+      "category": "F",
+      "city": "桂林市",
+      "type": "persona",
+      "query": "我是摄影爱好者, 想2026年去桂林拍出有意境的山水照, 哪个月最好?",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "我是摄影爱好者, 想2026年去桂林拍出有意境的山水照, 哪个月最好?",
+        "桂林山水摄影机位推荐",
+        "桂林漓江晨雾拍摄点",
+        "桂林阳朔日落观景台"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-03",
+        "static-guilin-20",
+        "static-guilin-57",
+        "static-guilin-21",
+        "static-guilin-51",
+        "static-guilin-56"
+      ],
+      "bp_ids": [
+        "static-guilin-21",
+        "static-guilin-01",
+        "static-guilin-53",
+        "static-guilin-36",
+        "static-guilin-17",
+        "static-guilin-51"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 34,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "F_05",
+      "category": "F",
+      "city": null,
+      "type": "persona",
+      "query": "我们是8人公司团建, 2026年下半年想去广西, 推荐城市和月份",
+      "months": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "我们是8人公司团建, 2026年下半年想去广西, 推荐城市和月份",
+        "广西公司团建8人活动推荐",
+        "桂林北海南宁团队旅游景点",
+        "广西下半年适合团队出游的城市"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-16",
+        "static-nanning-12",
+        "static-nanning-41",
+        "static-nanning-51",
+        "static-nanning-32",
+        "static-guilin-44"
+      ],
+      "bp_ids": [
+        "static-guilin-05",
+        "static-guilin-33",
+        "static-guilin-31",
+        "static-beihai-09",
+        "static-nanning-32",
+        "static-nanning-28"
+      ],
+      "jaccard": 0.09090909090909091,
+      "same_order": false,
+      "n_candidates_union": 43,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "F_06",
+      "category": "F",
+      "city": "桂林市",
+      "type": "persona",
+      "query": "2026年暑假带七十多岁的父母和孩子到桂林旅游，有什么不累人，又不费太多冤枉钱的攻略和建议？",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年暑假带七十多岁的父母和孩子到桂林旅游，有什么不累人，又不费太多冤枉钱的攻略和建议？",
+        "桂林适合老人小孩的轻松景点推荐",
+        "桂林家庭游漓江象鼻山游玩攻略",
+        "桂林带父母孩子省力游览路线"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-47",
+        "static-guilin-50",
+        "static-guilin-01",
+        "static-guilin-57",
+        "static-guilin-42",
+        "static-guilin-44"
+      ],
+      "bp_ids": [
+        "static-guilin-47",
+        "static-guilin-50",
+        "static-guilin-17",
+        "static-guilin-36",
+        "static-guilin-57",
+        "static-guilin-51"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 32,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "F_07",
+      "category": "F",
+      "city": "桂林市",
+      "type": "persona",
+      "query": "带2岁娃去桂林阳朔，龙脊梯田到底能不能去啊？",
+      "months": [],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "带2岁娃去桂林阳朔，龙脊梯田到底能不能去啊？",
+        "桂林阳朔亲子游适合带小孩的景点",
+        "龙脊梯田景区游览路线和特色介绍",
+        "桂林周边梯田景点适合幼儿出行吗"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-guilin-45",
+        "static-guilin-46",
+        "static-guilin-04",
+        "static-guilin-47",
+        "static-guilin-57",
+        "static-guilin-59"
+      ],
+      "bp_ids": [
+        "static-guilin-47",
+        "static-guilin-04",
+        "static-guilin-45",
+        "static-guilin-46",
+        "static-guilin-59",
+        "static-guilin-57"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 36,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "F_08",
+      "category": "F",
+      "city": "北海市",
+      "type": "persona",
+      "query": "2026年10月3号想带孩子去北海玩，吃住有什么推荐？",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年10月3号想带孩子去北海玩，吃住有什么推荐？",
+        "北海亲子游景点推荐",
+        "北海银滩涠洲岛游玩攻略",
+        "北海带孩子旅游住宿美食"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-beihai-49",
+        "static-beihai-42",
+        "static-beihai-45",
+        "static-beihai-44",
+        "static-beihai-43",
+        "static-beihai-47"
+      ],
+      "bp_ids": [
+        "static-beihai-44",
+        "static-beihai-43",
+        "static-beihai-39",
+        "static-beihai-19",
+        "static-beihai-02",
+        "static-beihai-31"
+      ],
+      "jaccard": 0.2,
+      "same_order": false,
+      "n_candidates_union": 31,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "F_09",
+      "category": "F",
+      "city": "南宁市",
+      "type": "persona",
+      "query": "2026年十一想去南宁玩两三天，带一个五岁多的男孩，有什么推荐吗？",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年十一想去南宁玩两三天，带一个五岁多的男孩，有什么推荐吗？",
+        "南宁适合带小孩游玩的景点推荐",
+        "南宁亲子游两三天行程景点介绍",
+        "南宁公园动物园等儿童游玩好去处"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "static-nanning-41",
+        "static-nanning-19",
+        "static-nanning-51",
+        "static-nanning-52",
+        "static-nanning-49",
+        "static-nanning-50"
+      ],
+      "bp_ids": [
+        "static-nanning-41",
+        "static-nanning-19",
+        "static-nanning-15",
+        "static-nanning-50",
+        "static-nanning-23",
+        "static-nanning-03"
+      ],
+      "jaccard": 0.3333333333333333,
+      "same_order": false,
+      "n_candidates_union": 30,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    }
+  ]
+}

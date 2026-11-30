@@ -1,0 +1,24 @@
+main 1 n 116 systems 4 n_gen_failed 0 recount 0 retry_rounds 0 run_id 1 commit 307a207 misses=0 cache_same=True degraded=False
+medium 1 n 116 systems 3 n_gen_failed 0 recount 0 retry_rounds 0 run_id 1 commit 307a207 
+loose 1 n 116 systems 3 n_gen_failed 0 recount 0 retry_rounds 0 run_id 1 commit 307a207 
+abl 1 valid 26 planned 26 failed 0 run_id 1 commit 307a207
+main 2 n 116 systems 4 n_gen_failed 0 recount 0 retry_rounds 0 run_id 2 commit 307a207 misses=0 cache_same=True degraded=False
+medium 2 n 116 systems 3 n_gen_failed 0 recount 0 retry_rounds 0 run_id 2 commit 307a207 
+loose 2 n 116 systems 3 n_gen_failed 0 recount 0 retry_rounds 0 run_id 2 commit 307a207 
+abl 2 valid 26 planned 26 failed 0 run_id 2 commit 307a207
+main 3 n 116 systems 4 n_gen_failed 0 recount 0 retry_rounds 0 run_id 3 commit 307a207 misses=0 cache_same=True degraded=False
+medium 3 n 116 systems 3 n_gen_failed 0 recount 0 retry_rounds 0 run_id 3 commit 307a207 
+loose 3 n 116 systems 3 n_gen_failed 0 recount 0 retry_rounds 0 run_id 3 commit 307a207 
+abl 3 valid 26 planned 26 failed 0 run_id 3 commit 307a207
+id_restore missing 0 forecast_meta_incomplete 0
+cross_run main pairs 464 order_or_set_diff 0 set_diff 0 examples []
+cross_run medium pairs 348 order_or_set_diff 0 set_diff 0 examples []
+cross_run loose pairs 348 order_or_set_diff 0 set_diff 0 examples []
+cross_run abl pairs 52 order_or_set_diff 0 set_diff 0 examples []
+B_eq_Bplus run 1 4 / 116
+B_eq_Bplus run 2 4 / 116
+B_eq_Bplus run 3 4 / 116
+identical_response main SystemA_PureLLM 0 / 116
+identical_response main SystemB_StaticRAG 0 / 116
+identical_response main SystemBplus_AdvancedRAG 0 / 116
+identical_response main SystemC_CA_ForecastRAG 0 / 116

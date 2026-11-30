@@ -1,0 +1,580 @@
+[告警] judge/(1, 'A_GL_03', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_GL_05', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_GL_05', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_01', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_01', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_02', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_05', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_05', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_06', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_06', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_NN_01', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_NN_01', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_NN_04', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_NN_06', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_NN_06', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_NN_06', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_GL_07', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_GL_07', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_GL_08', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_GL_10', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_08', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_08', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_08', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_09', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_09', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_09', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_10', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_10', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_10', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_10', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_NN_08', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_NN_08', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_NN_09', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_NN_09', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_GL_11', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_GL_11', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_GL_12', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_GL_12', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_GL_13', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_GL_13', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_GL_14', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_GL_14', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_GL_14', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_11', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_11', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_11', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_12', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_12', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_12', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_13', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_13', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_BH_14', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_NN_10', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_NN_12', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_NN_12', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'A_NN_12', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_01', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_02', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_02', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_02', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_02', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_03', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_04', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_04', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_04', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_05', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_07', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_08', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_09', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_09', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_10', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_11', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_12', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_14', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_15', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_16', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_17', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_17', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_18', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_19', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_19', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_20', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_20', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_20', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_21', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_21', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_22', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_22', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_24', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_26', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_26', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'B_26', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_02', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_03', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_03', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_04', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_07', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_07', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_07', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_08', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_09', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_09', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_11', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_11', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_12', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_14', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_14', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_14', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_15', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_15', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_16', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_17', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_17', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_18', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_18', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_19', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_20', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_20', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'C_20', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'F_02', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'F_04', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'F_06', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'F_07', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'F_07', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'F_07', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'F_08', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(1, 'F_09', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_GL_03', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_GL_03', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_GL_05', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_GL_05', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_GL_05', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_01', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_02', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_02', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_04', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_04', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_05', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_05', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_05', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_06', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_06', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_NN_01', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_NN_01', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_NN_01', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_NN_03', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_NN_03', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_NN_04', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_NN_04', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_NN_06', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_NN_06', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_NN_06', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_GL_07', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_GL_07', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_GL_08', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_GL_09', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_GL_10', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_GL_10', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_08', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_08', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_08', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_08', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_09', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_09', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_09', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_10', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_10', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_10', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_10', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_NN_08', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_NN_08', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_NN_09', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_NN_09', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_GL_11', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_GL_11', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_GL_11', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_GL_13', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_GL_13', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_GL_14', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_GL_14', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_GL_14', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_11', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_11', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_12', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_12', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_12', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_13', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_13', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_14', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_14', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_BH_14', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_NN_10', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_NN_11', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_NN_11', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_NN_12', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_NN_12', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'A_NN_12', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_01', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_02', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_02', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_02', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_03', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_03', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_04', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_04', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_05', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_06', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_08', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_08', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_08', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_09', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_10', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_10', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_11', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_12', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_12', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_13', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_14', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_18', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_18', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_19', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_19', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_20', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_20', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_20', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_21', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_21', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_22', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_22', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_23', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_24', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_24', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'B_26', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_01', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_01', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_02', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_02', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_02', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_03', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_07', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_07', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_07', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_09', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_09', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_10', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_11', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_11', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_11', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_12', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_13', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_13', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_14', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_15', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_15', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_16', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_17', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_17', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_18', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_19', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_20', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'C_20', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'F_04', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'F_07', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'F_07', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'F_09', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(2, 'F_09', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_01', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_02', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_03', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_03', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_05', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_05', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_05', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_05', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_06', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_01', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_01', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_01', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_02', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_02', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_04', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_04', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_04', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_NN_01', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_NN_03', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_NN_03', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_NN_04', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_NN_04', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_NN_06', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_NN_06', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_NN_06', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_07', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_07', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_07', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_08', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_08', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_10', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_10', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_07', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_08', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_08', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_08', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_09', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_09', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_10', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_10', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_10', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_10', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_NN_07', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_NN_09', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_NN_09', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_NN_09', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_11', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_11', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_11', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_12', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_13', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_13', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_14', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_GL_14', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_11', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_12', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_12', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_12', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_13', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_14', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_14', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_BH_14', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_NN_10', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_NN_12', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'A_NN_12', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_01', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_02', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_02', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_02', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_03', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_04', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_04', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_05', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_06', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_06', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_07', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_07', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_08', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_08', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_09', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_11', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_12', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_12', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_13', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_17', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_19', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_20', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_21', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_21', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_22', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_22', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_24', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_24', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_26', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'B_26', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_02', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_02', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_03', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_03', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_07', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_07', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_07', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_08', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_09', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_09', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_09', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_12', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_13', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_14', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_15', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_15', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_16', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_17', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_17', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_18', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_19', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_19', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_19', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_20', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_20', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'C_20', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'F_06', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'F_07', 'SystemA_PureLLM', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'F_07', 'SystemB_StaticRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'F_07', 'SystemBplus_AdvancedRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] judge/(3, 'F_08', 'SystemC_CA_ForecastRAG', 1)/temporal_specificity: null，不计 0、不进有效配对分母
+[告警] E3c/A_BH_01/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_01/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_01/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_01: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/A_BH_02/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_02/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_02/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_02: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/A_BH_04/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_04/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_05/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_05/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_06/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_06/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_07/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_08/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_08/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_08/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_08: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/A_BH_09/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_09/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_09/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_09: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/A_BH_10/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_10/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_10/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_10: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/A_BH_11/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_11/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_12/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_12/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_12/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_12: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/A_BH_13/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_14/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_BH_14/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_02/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_03/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_05/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_05/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_05/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_05: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/A_GL_07/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_07/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_07/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_07: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/A_GL_08/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_08/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_09/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_10/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_10/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_10/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_10: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/A_GL_11/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_11/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_12/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_12/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_13/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_13/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_13/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_13: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/A_GL_14/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_14/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_14/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_GL_14: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/A_NN_01/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_NN_01/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_NN_01/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_NN_01: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/A_NN_04/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_NN_04/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_NN_04/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_NN_04: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/A_NN_06/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_NN_06/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_NN_06/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_NN_06: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/A_NN_07/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_NN_08/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_NN_09/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_NN_09/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_NN_10/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_NN_12/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_NN_12/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_NN_12/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/A_NN_12: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/B_01/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_01/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_02/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_02/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_02/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_02: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/B_04/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_06/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_06/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_07/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_08/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_08/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_09/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_09/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_09/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_09: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/B_10/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_10/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_11/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_11/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_11/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_11: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/B_12/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_12/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_12/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_12: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/B_13/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_14/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_17/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_17/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_18/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_18/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_19/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_19/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_20/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_20/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_20/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_20: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/B_21/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_21/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_21/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_21: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/B_22/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_22/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_22/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_22: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/B_23/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_24/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_24/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_24/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_24: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/B_26/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/B_26/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_01/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_02/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_02/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_03/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_03/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_04/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_07/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_07/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_07/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_07: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/C_09/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_10/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_11/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_11/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_12/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_12/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_13/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_13/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_14/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_14/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_14/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_14: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/C_15/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_15/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_15/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_15: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/C_16/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_16/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_17/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_17/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_17/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_17: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] E3c/C_18/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_19/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_19/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_20/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_20/run2: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_20/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] E3c/C_20: 整题剔除；无任何双侧有效 run，缺失 run [1, 2, 3]
+[告警] DESC_JUDGE_F_D1/F_02/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] DESC_JUDGE_F_D1/F_04/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] DESC_JUDGE_F_D1/F_06/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] DESC_JUDGE_F_D1/F_07/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] DESC_JUDGE_F_D1/F_07/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] DESC_JUDGE_F_D1/F_08/run3: 双侧未同时有效，不计 0、不进配对分母
+[告警] DESC_JUDGE_F_D1/F_09/run1: 双侧未同时有效，不计 0、不进配对分母
+[告警] DESC_JUDGE_F_D1/F_09/run2: 双侧未同时有效，不计 0、不进配对分母
+[完成] data/results/R20_judge_full/significance_judge/significance.json
+[完成] data/results/R20_judge_full/significance_judge/significance.md

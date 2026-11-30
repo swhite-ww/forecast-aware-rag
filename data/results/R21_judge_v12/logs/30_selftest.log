@@ -1,0 +1,92 @@
+[PASS] (a) calib 评估者 1 的 md/CSV 回证
+[PASS] (a) calib 评估者 2 的 md/CSV 回证
+[PASS] (a) calib 评估者 3 的 md/CSV 回证
+已生成校准轮三份网页及构建记录：/tmp/t12_web_u50ejxnc/calib/first
+[PASS] (b) calib 构建三份网页
+[PASS] (b) calib 评估者 1 盲评与嵌入原文
+[PASS] (b) calib 评估者 2 盲评与嵌入原文
+[PASS] (b) calib 评估者 3 盲评与嵌入原文
+[PASS] (a) formal 评估者 1 的 md/CSV 回证
+[PASS] (a) formal 评估者 2 的 md/CSV 回证
+[PASS] (a) formal 评估者 3 的 md/CSV 回证
+已生成正式轮三份网页及构建记录：/tmp/t12_web_u50ejxnc/formal/first
+[PASS] (b) formal 构建三份网页
+[PASS] (b) formal 评估者 1 盲评与嵌入原文
+[PASS] (b) formal 评估者 2 盲评与嵌入原文
+[PASS] (b) formal 评估者 3 盲评与嵌入原文
+[PASS] (b) Markdown 子集与 HTML 转义
+[PASS] (c) 加载 29 号与正式包校验映射
+维度缺失数：0；常识句缺失数：0
+complete 字段与实际是否一致：是
+已写出回收表：/tmp/t12_web_u50ejxnc/import_1
+评估者 1：29 号校验通过 120 行；空白等告警 32 条
+[PASS] (c) 正式轮评估者 1 合成回收与 29 号 120 行校验
+维度缺失数：0；常识句缺失数：0
+complete 字段与实际是否一致：是
+已写出回收表：/tmp/t12_web_u50ejxnc/import_2
+评估者 2：29 号校验通过 120 行；空白等告警 32 条
+[PASS] (c) 正式轮评估者 2 合成回收与 29 号 120 行校验
+维度缺失数：0；常识句缺失数：0
+complete 字段与实际是否一致：是
+已写出回收表：/tmp/t12_web_u50ejxnc/import_3
+评估者 3：29 号校验通过 120 行；空白等告警 32 条
+[PASS] (c) 正式轮评估者 3 合成回收与 29 号 120 行校验
+[PASS] (d) 拒绝篡改：常识句原文
+[PASS] (d) 拒绝篡改：评分行序
+[PASS] (d) 拒绝篡改：非法分值
+[PASS] (d) 拒绝篡改：D/E 时效
+已生成校准轮三份网页及构建记录：/tmp/t12_web_u50ejxnc/calib/second
+[PASS] (e) calib 两次构建逐文件一致
+已生成正式轮三份网页及构建记录：/tmp/t12_web_u50ejxnc/formal/second
+[PASS] (e) formal 两次构建逐文件一致
+已生成校准轮三份网页及构建记录：/tmp/t12_web_u50ejxnc/no_claims/calib/first
+[PASS] (no-claims a) calib 构建三份网页
+[PASS] (no-claims a) calib 评估者 1 盲评、原文及补充说明
+[PASS] (no-claims a) calib 评估者 2 盲评、原文及补充说明
+[PASS] (no-claims a) calib 评估者 3 盲评、原文及补充说明
+已生成校准轮三份网页及构建记录：/tmp/t12_web_u50ejxnc/no_claims/calib/second
+[PASS] (no-claims d) calib 两次构建逐文件一致
+[PASS] (no-claims e) calib 评估者 1 默认网页 SHA-256 回归
+[PASS] (no-claims e) calib 评估者 2 默认网页 SHA-256 回归
+[PASS] (no-claims e) calib 评估者 3 默认网页 SHA-256 回归
+已生成正式轮三份网页及构建记录：/tmp/t12_web_u50ejxnc/no_claims/formal/first
+[PASS] (no-claims a) formal 构建三份网页
+[PASS] (no-claims a) formal 评估者 1 盲评、原文及补充说明
+[PASS] (no-claims a) formal 评估者 2 盲评、原文及补充说明
+[PASS] (no-claims a) formal 评估者 3 盲评、原文及补充说明
+已生成正式轮三份网页及构建记录：/tmp/t12_web_u50ejxnc/no_claims/formal/second
+[PASS] (no-claims d) formal 两次构建逐文件一致
+[PASS] (no-claims e) formal 评估者 1 默认网页 SHA-256 回归
+[PASS] (no-claims e) formal 评估者 2 默认网页 SHA-256 回归
+[PASS] (no-claims e) formal 评估者 3 默认网页 SHA-256 回归
+维度缺失数：0
+complete 字段与实际是否一致：是
+已写出回收表：/tmp/t12_web_u50ejxnc/import_no_claims_1
+评估者 1：29 号校验通过 120 行；空白等告警 32 条
+维度缺失数：1
+complete 字段与实际是否一致：是
+警告：存在未填项，已按空白保留，不计为 0。
+已写出回收表：/tmp/t12_web_u50ejxnc/partial_no_claims_1
+[PASS] (no-claims b) 正式轮评估者 1 仅评分回收与 29 号 120 行校验
+维度缺失数：0
+complete 字段与实际是否一致：是
+已写出回收表：/tmp/t12_web_u50ejxnc/import_no_claims_2
+评估者 2：29 号校验通过 120 行；空白等告警 32 条
+维度缺失数：1
+complete 字段与实际是否一致：是
+警告：存在未填项，已按空白保留，不计为 0。
+已写出回收表：/tmp/t12_web_u50ejxnc/partial_no_claims_2
+[PASS] (no-claims b) 正式轮评估者 2 仅评分回收与 29 号 120 行校验
+维度缺失数：0
+complete 字段与实际是否一致：是
+已写出回收表：/tmp/t12_web_u50ejxnc/import_no_claims_3
+评估者 3：29 号校验通过 120 行；空白等告警 32 条
+维度缺失数：1
+complete 字段与实际是否一致：是
+警告：存在未填项，已按空白保留，不计为 0。
+已写出回收表：/tmp/t12_web_u50ejxnc/partial_no_claims_3
+[PASS] (no-claims b) 正式轮评估者 3 仅评分回收与 29 号 120 行校验
+[PASS] (no-claims c) 拒绝交叉导入到 默认 模式
+[PASS] (no-claims c) 拒绝交叉导入到 no-claims 模式
+[PASS] (no-claims c) 新模式拒绝非空判定行
+[自检] PASS

@@ -1,0 +1,14 @@
+[PASS] 纯 JSON 解析: {'temporal_specificity': 4, 'boundary_honesty': 5, 'overall_value': 3} claims=[{'idx': 1, 'text': '南宁8月气温较高，平均在26-34°C之间', 'verdict': '无法核实', 'note': '区间无法查证'}] warns=[]
+[PASS] ```json 围栏解析: {'temporal_specificity': 2, 'boundary_honesty': 4, 'overall_value': 4} claims=[{'idx': 1, 'text': '南宁8月气温较高，平均在26-34°C之间', 'verdict': '正确', 'note': '常识相符'}]
+[PASS] 无 JSON 文本 → None（上层记 null 并计 n_failed，不计 0）
+[PASS] D 类强制 null: {'temporal_specificity': None, 'boundary_honesty': 5, 'overall_value': 3} forced_null=True warns=['D 类 judge 仍给了 temporal_specificity=4 → 强制 null']
+[PASS] claims 条数不符 → claims 置 null、分数保留: claims=None warns=['quantified_claims 条数不符（清单 2 / judge 1） → claims 置 null']
+[PASS] 越界分数 → null 并告警: {'temporal_specificity': None, 'boundary_honesty': 4, 'overall_value': None} warns=['temporal_specificity 取值非法(7) → null', 'overall_value judge 返回 null（非预期）→ 记 null、不计 0、不进分母'] unexpected_null=['overall_value']
+[PASS] A 类 judge 主动返回 null → 非预期告警: unexpected_null=['temporal_specificity'] warns=['temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母']
+[PASS] D 类同一输入 → 不算非预期: forced_null=True unexpected_null=[] warns=[]
+[PASS] resume 身份一致时通过
+[PASS] resume rubric_version 不符 → 拒绝复用
+[PASS] resume prompt_sha256 不符 → 拒绝复用
+[PASS] resume rubric_version 字段缺失 → 拒绝复用
+
+[自测] PASS

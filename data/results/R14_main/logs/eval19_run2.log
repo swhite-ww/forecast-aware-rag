@@ -1,0 +1,16 @@
+[INFO] 加载 chroma metadata: data/chroma_db
+[INFO] forecast metadata 36 条 / 全部 186 条
+[INFO] main: data/results/R14_main/run2/comparison_run2.json  schema=04  n=116
+[PASS] main: 单调性 18 cell 全部成立
+[INFO] main: 相对锚点的城市级翻转 240 条
+[INFO] medium: data/results/R14_main/run2/prompt_ablation_medium_run2.json  schema=04  n=116
+[PASS] medium: 单调性 18 cell 全部成立
+[INFO] medium: 相对锚点的城市级翻转 234 条
+[INFO] loose: data/results/R14_main/run2/prompt_ablation_loose_run2.json  schema=04  n=116
+[PASS] loose: 单调性 18 cell 全部成立
+[INFO] loose: 相对锚点的城市级翻转 243 条
+[INFO] ablation: data/results/R14_main/run2/ablation_b_20261010_115346.json  schema=06  n=26
+[PASS] ablation: 单调性 18 cell 全部成立
+[INFO] ablation: 相对锚点的城市级翻转 178 条
+[OK] JSON: data/results/R14_main/run2/eval/19/vh_robustness_20261010_122622.json
+[OK] MD:   data/results/R14_main/run2/eval/19/vh_robustness_20261010_122622.md

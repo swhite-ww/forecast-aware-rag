@@ -1,0 +1,38 @@
+[INFO] B 类问题数: 2  |  no-llm: False
+[INFO] 实例化 SystemC ...
+[embedder] 尝试加载 BAAI/bge-small-zh-v1.5 ...
+[embedder] OK: 使用真实 bge-small-zh (dim=512)
+[INFO] 实例化 SystemC_CA ...
+[embedder] 尝试加载 BAAI/bge-small-zh-v1.5 ...
+[embedder] OK: 使用真实 bge-small-zh (dim=512)
+
+[1/2] B_01 | 我想在2026年7月去广西玩, 桂林和北海哪个更合适?...
+    SystemC_ForecastRAG             target_dist=[桂林:2, 北海:1]  num_cov=1.00
+    SystemC_CA_ForecastRAG          target_dist=[桂林:2, 北海:1]  num_cov=1.00
+
+[2/2] B_02 | 2026年春节期间, 广西三个城市哪里最热闹?...
+    SystemC_ForecastRAG             target_dist=[桂林:1, 北海:1, 南宁:1]  num_cov=1.00
+    SystemC_CA_ForecastRAG          target_dist=[桂林:1, 北海:1, 南宁:1]  num_cov=1.00
+
+[OK] JSON: data/results/R14_main/smoke/ablation_b_20261010_112902.json
+[OK] MD:   data/results/R14_main/smoke/ablation_b_20261010_112902.md
+
+============================================================
+汇总
+============================================================
+
+SystemC_ForecastRAG
+  avg_city_coverage                   = 1.000
+  avg_city_number_coverage            = 1.000
+  avg_retrieved_target_coverage       = 1.000
+  rate_perfect_number_coverage        = 1.000
+  avg_n_forecasts_retrieved           = 3.000
+  avg_response_len                    = 443.000
+
+SystemC_CA_ForecastRAG
+  avg_city_coverage                   = 1.000
+  avg_city_number_coverage            = 1.000
+  avg_retrieved_target_coverage       = 1.000
+  rate_perfect_number_coverage        = 1.000
+  avg_n_forecasts_retrieved           = 3.000
+  avg_response_len                    = 500.000

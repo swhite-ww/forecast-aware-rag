@@ -1,0 +1,12 @@
+data/results/R14_main/run1/comparison_run1.json
+data/results/R14_main/run1/prompt_ablation_medium_run1.json
+data/results/R14_main/run1/prompt_ablation_loose_run1.json
+data/results/R14_main/run1/ablation_b_20261010_115319.json
+data/results/R14_main/run2/comparison_run2.json
+data/results/R14_main/run2/prompt_ablation_medium_run2.json
+data/results/R14_main/run2/prompt_ablation_loose_run2.json
+data/results/R14_main/run2/ablation_b_20261010_115346.json
+data/results/R14_main/run3/comparison_run3.json
+data/results/R14_main/run3/prompt_ablation_medium_run3.json
+data/results/R14_main/run3/prompt_ablation_loose_run3.json
+data/results/R14_main/run3/ablation_b_20261010_122001.json

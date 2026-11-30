@@ -1,0 +1,12 @@
+1 13_build_reference_contexts.py rc=0
+2 26_queryset_finalize_check.py --mock-passthrough rc=0
+3 26_queryset_finalize_check.py --rewriter-test rc=1
+3 df6f6af 26_queryset_finalize_check.py --rewriter-test rc=0
+4 df6f6af 17_da_extract.py --self-test rc=0
+4 df6f6af 20_eval_rubric.py --self-test rc=0
+4 df6f6af 21_llm_judge.py --self-test rc=0
+5 df6f6af 22_human_eval_pack.py pack1 rc=0
+5 df6f6af 22_human_eval_pack.py pack2 rc=0
+6 df6f6af 24_query_pool_from_dureader.py --self-test rc=1
+7 df6f6af 25_query_expand_controlled.py rc=0
+8 df6f6af 26_queryset_finalize_check.py audit rc=0

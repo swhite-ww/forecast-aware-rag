@@ -1,0 +1,72 @@
+  [10/240] 已完成
+  ⚠ A_GL_07/SystemB_StaticRAG/run1: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ A_GL_07/SystemBplus_AdvancedRAG/run1: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ A_GL_08/SystemBplus_AdvancedRAG/run1: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  [20/240] 已完成
+  ⚠ A_NN_09/SystemBplus_AdvancedRAG/run1: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ A_NN_10/SystemB_StaticRAG/run1: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  [30/240] 已完成
+  ⚠ B_02/SystemA_PureLLM/run1: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ B_02/SystemB_StaticRAG/run1: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ B_02/SystemBplus_AdvancedRAG/run1: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ B_02/SystemC_CA_ForecastRAG/run1: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ B_09/SystemBplus_AdvancedRAG/run1: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ B_09/SystemC_CA_ForecastRAG/run1: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  [40/240] 已完成
+  ⚠ B_19/SystemB_StaticRAG/run1: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ B_19/SystemBplus_AdvancedRAG/run1: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  [50/240] 已完成
+  ⚠ B_22/SystemBplus_AdvancedRAG/run1: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ B_22/SystemC_CA_ForecastRAG/run1: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ C_01/SystemB_StaticRAG/run1: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  [60/240] 已完成
+  ⚠ C_02/SystemB_StaticRAG/run1: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  [70/240] 已完成
+  ⚠ C_17/SystemB_StaticRAG/run1: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  [80/240] 已完成
+  [90/240] 已完成
+  [100/240] 已完成
+  [110/240] 已完成
+  ⚠ F_02/SystemC_CA_ForecastRAG/run1: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  [120/240] 已完成
+  [130/240] 已完成
+  ⚠ A_GL_07/SystemB_StaticRAG/run2: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ A_GL_07/SystemBplus_AdvancedRAG/run2: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  [140/240] 已完成
+  ⚠ A_NN_01/SystemB_StaticRAG/run2: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ A_NN_09/SystemBplus_AdvancedRAG/run2: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ A_NN_10/SystemA_PureLLM/run2: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ A_NN_10/SystemB_StaticRAG/run2: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  [150/240] 已完成
+  ⚠ B_02/SystemA_PureLLM/run2: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ B_02/SystemB_StaticRAG/run2: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ B_02/SystemBplus_AdvancedRAG/run2: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ B_02/SystemC_CA_ForecastRAG/run2: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ B_09/SystemBplus_AdvancedRAG/run2: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  [160/240] 已完成
+  ⚠ B_18/SystemBplus_AdvancedRAG/run2: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ B_19/SystemB_StaticRAG/run2: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ B_19/SystemBplus_AdvancedRAG/run2: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  [170/240] 已完成
+  ⚠ B_22/SystemBplus_AdvancedRAG/run2: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ B_22/SystemC_CA_ForecastRAG/run2: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  [180/240] 已完成
+  ⚠ C_02/SystemB_StaticRAG/run2: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  [190/240] 已完成
+  ⚠ C_17/SystemB_StaticRAG/run2: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ C_17/SystemBplus_AdvancedRAG/run2: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  [200/240] 已完成
+  [210/240] 已完成
+  [220/240] 已完成
+  [230/240] 已完成
+  ⚠ F_02/SystemC_CA_ForecastRAG/run2: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  ⚠ F_04/SystemA_PureLLM/run2: temporal_specificity judge 返回 null（非预期）→ 记 null、不计 0、不进分母
+  [240/240] 已完成
+
+[save] data/results/R21_judge_v12/selfcons/judge_selfcons_qwenmax_20261026_013705.json
+[save] data/results/R21_judge_v12/selfcons/judge_selfcons_qwenmax_20261026_013705.md
+n_items=240  n_failed=0  n_gen_failed=0
+SystemA_PureLLM: n_valid=60, n_gen_failed=0, n_failed=0, failed_ids=[]
+SystemB_StaticRAG: n_valid=60, n_gen_failed=0, n_failed=0, failed_ids=[]
+SystemBplus_AdvancedRAG: n_valid=60, n_gen_failed=0, n_failed=0, failed_ids=[]
+SystemC_CA_ForecastRAG: n_valid=60, n_gen_failed=0, n_failed=0, failed_ids=[]

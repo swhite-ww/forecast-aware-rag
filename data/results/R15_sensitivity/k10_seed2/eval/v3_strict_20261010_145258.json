@@ -1,0 +1,3467 @@
+{
+  "source": "data/results/R15_sensitivity/k10_seed2/comparison_run2.json",
+  "chroma_dir": "/root/autodl-tmp/rag_prototype/data/noise/chroma_k10_seed2",
+  "chroma_build_meta": {
+    "kb_version": "v2",
+    "kb_source": "./data/static_kb_v2.json",
+    "forecast_path": "/root/autodl-tmp/rag_prototype/data/noise/forecasts_noise_k10_seed2.json",
+    "forecast_sha256": "f96a5e5f3403b1bce0f7a7434a534ad59b216e629f75e4842ab81695b89b8c3c",
+    "docs_path": "/root/autodl-tmp/rag_prototype/data/noise/forecast_docs_k10_seed2.json",
+    "chroma_dir": "data/noise/chroma_k10_seed2",
+    "allow_fallback": false,
+    "embedder": "bge-small-zh",
+    "n_forecast": 36,
+    "n_static": 150,
+    "built_at": "2026-10-10T14:35:34"
+  },
+  "allow_missing_meta": false,
+  "system_names": [
+    "SystemC_CA_ForecastRAG"
+  ],
+  "summary": {
+    "overall": {
+      "SystemC_CA_ForecastRAG": {
+        "value_hit_rate": 0.7528735632183907,
+        "unit_hit_rate": 0.9396551724137931,
+        "n_forecasts": 3.0,
+        "response_len": 486.41379310344826
+      }
+    },
+    "by_category": {
+      "A": {
+        "SystemC_CA_ForecastRAG": {
+          "value_hit_rate": 0.9166666666666666,
+          "unit_hit_rate": 1.0,
+          "n_forecasts": 3.0,
+          "response_len": 474.19444444444446
+        }
+      },
+      "B": {
+        "SystemC_CA_ForecastRAG": {
+          "value_hit_rate": 0.7435897435897435,
+          "unit_hit_rate": 1.0,
+          "n_forecasts": 3.0,
+          "response_len": 487.8076923076923
+        }
+      },
+      "C": {
+        "SystemC_CA_ForecastRAG": {
+          "value_hit_rate": 0.9444444444444444,
+          "unit_hit_rate": 1.0,
+          "n_forecasts": 3.0,
+          "response_len": 499.5
+        }
+      },
+      "D": {
+        "SystemC_CA_ForecastRAG": {
+          "value_hit_rate": 0.3333333333333333,
+          "unit_hit_rate": 0.6666666666666666,
+          "n_forecasts": 3.0,
+          "response_len": 500.53333333333336
+        }
+      },
+      "E": {
+        "SystemC_CA_ForecastRAG": {
+          "value_hit_rate": 0.6666666666666666,
+          "unit_hit_rate": 0.9166666666666666,
+          "n_forecasts": 3.0,
+          "response_len": 465.3333333333333
+        }
+      },
+      "F": {
+        "SystemC_CA_ForecastRAG": {
+          "value_hit_rate": 0.5555555555555556,
+          "unit_hit_rate": 0.8888888888888888,
+          "n_forecasts": 3.0,
+          "response_len": 509.6666666666667
+        }
+      }
+    },
+    "n_overall": 116,
+    "n_valid": {
+      "SystemC_CA_ForecastRAG": 116
+    },
+    "n_gen_failed": {
+      "SystemC_CA_ForecastRAG": 0
+    },
+    "failed_ids": {
+      "SystemC_CA_ForecastRAG": []
+    },
+    "n_by_category": {
+      "A": 36,
+      "B": 26,
+      "C": 18,
+      "D": 15,
+      "E": 12,
+      "F": 9
+    }
+  },
+  "results": [
+    {
+      "id": "A_GL_01",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "我打算2026年4月去桂林看油菜花, 需要做什么准备?",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 17
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 446
+        }
+      }
+    },
+    {
+      "id": "A_GL_02",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年7月带家人去桂林玩, 需要提前做什么准备?",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 6
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 465
+        }
+      }
+    },
+    {
+      "id": "A_GL_03",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年10月国庆去桂林漓江合适吗? 人会不会太多?",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 8
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 380
+        }
+      }
+    },
+    {
+      "id": "A_GL_05",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年12月去桂林冷不冷? 适合带老人去吗?",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 6
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 539
+        }
+      }
+    },
+    {
+      "id": "A_GL_06",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年9月中下旬桂林游客多吗? 现在订酒店来得及吗?",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 7
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 410
+        }
+      }
+    },
+    {
+      "id": "A_BH_01",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年8月想去北海避暑, 现在订酒店还来得及吗?",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 6
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 373
+        }
+      }
+    },
+    {
+      "id": "A_BH_02",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年2月想去北海, 是旺季还是淡季?",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 10
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 508
+        }
+      }
+    },
+    {
+      "id": "A_BH_04",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年3月去北海能下海游泳吗? 游客多吗?",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 20
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 520
+        }
+      }
+    },
+    {
+      "id": "A_BH_05",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年11月去北海性价比怎么样?",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 4
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 447
+        }
+      }
+    },
+    {
+      "id": "A_BH_06",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年6月底去北海合适吗? 端午假期想出游",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 13
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 490
+        }
+      }
+    },
+    {
+      "id": "A_NN_01",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年3月去南宁体验三月三, 需不需要提前订票?",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 10
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 497
+        }
+      }
+    },
+    {
+      "id": "A_NN_03",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年11月去南宁有什么活动? 是旅游旺季吗?",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 9
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 437
+        }
+      }
+    },
+    {
+      "id": "A_NN_04",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年5月想去南宁周末游, 当地人多不多?",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 7
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 406
+        }
+      }
+    },
+    {
+      "id": "A_NN_06",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年2月春节假期适合去南宁吗?",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 18
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 483
+        }
+      }
+    },
+    {
+      "id": "A_GL_07",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年中秋节到桂林，穿什么衣服合适呢？",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 5
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 462
+        }
+      }
+    },
+    {
+      "id": "A_GL_08",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年三月三同学一家来桂林，到处人山人海的，我该怎么带？",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 6
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 515
+        }
+      }
+    },
+    {
+      "id": "A_GL_09",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年十月末去桂林可以吗？",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 17
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 552
+        }
+      }
+    },
+    {
+      "id": "A_GL_10",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年五月底去桂林推荐吗？",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 20
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 571
+        }
+      }
+    },
+    {
+      "id": "A_BH_07",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年中秋去北海三天两晚，有必要花一天时间去涠洲岛吗？当天去当天回",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 7
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 562
+        }
+      }
+    },
+    {
+      "id": "A_BH_08",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年三月份去北海，人多不多？",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 12
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 457
+        }
+      }
+    },
+    {
+      "id": "A_BH_09",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年国庆节期间去北海，人会不会暴多？",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 16
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 506
+        }
+      }
+    },
+    {
+      "id": "A_BH_10",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年国庆后适合去北海吗？",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 33
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 560
+        }
+      }
+    },
+    {
+      "id": "A_NN_07",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年7月出发去南宁，有什么必须要带的东西？",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 15
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 488
+        }
+      }
+    },
+    {
+      "id": "A_NN_08",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年中秋节去南宁，有什么推荐嘛？",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 3
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 461
+        }
+      }
+    },
+    {
+      "id": "A_NN_09",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年4月8号去南宁，人会不会很挤啊？",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 3
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 450
+        }
+      }
+    },
+    {
+      "id": "A_GL_11",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年1月到桂林，穿什么衣服合适呢？",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 6
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 463
+        }
+      }
+    },
+    {
+      "id": "A_GL_12",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年六月末去桂林可以吗？",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 14
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 492
+        }
+      }
+    },
+    {
+      "id": "A_GL_13",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年八月底去桂林推荐吗？",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 10
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 521
+        }
+      }
+    },
+    {
+      "id": "A_GL_14",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年11月到桂林，穿什么衣服合适呢？",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 9
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 481
+        }
+      }
+    },
+    {
+      "id": "A_BH_11",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年一月份去北海，人多不多？",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 11
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 395
+        }
+      }
+    },
+    {
+      "id": "A_BH_12",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年4月去北海，人会不会暴多？",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 27
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 479
+        }
+      }
+    },
+    {
+      "id": "A_BH_13",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年5月去北海三天两晚，有必要花一天时间去涠洲岛吗？当天去当天回",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 5
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 584
+        }
+      }
+    },
+    {
+      "id": "A_BH_14",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年七月份去北海，人多不多？",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 13
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 395
+        }
+      }
+    },
+    {
+      "id": "A_NN_10",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年2月出发去南宁，有什么必须要带的东西？",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 9
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 413
+        }
+      }
+    },
+    {
+      "id": "A_NN_11",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年6月去南宁，有什么推荐嘛？",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 4
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 397
+        }
+      }
+    },
+    {
+      "id": "A_NN_12",
+      "category": "A",
+      "type": "time_sensitive",
+      "query": "2026年10月8号去南宁，人会不会很挤啊？",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 5
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 466
+        }
+      }
+    },
+    {
+      "id": "B_01",
+      "category": "B",
+      "type": "comparative",
+      "query": "我想在2026年7月去广西玩, 桂林和北海哪个更合适?",
+      "target_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "n_target_cities": 2,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 2,
+              "n_numbers_near": 20
+            },
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 32
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 515
+        }
+      }
+    },
+    {
+      "id": "B_02",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年春节期间, 广西三个城市哪里最热闹?",
+      "target_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "n_target_cities": 3,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 7
+            },
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 10
+            },
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 6
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 475
+        }
+      }
+    },
+    {
+      "id": "B_03",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年4月想去广西赏花, 桂林、南宁哪里游客少一些?",
+      "target_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "n_target_cities": 2,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 2,
+              "n_numbers_near": 25
+            },
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 30
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 509
+        }
+      }
+    },
+    {
+      "id": "B_04",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年10月国庆假期, 广西哪个城市相对不那么挤?",
+      "target_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "n_target_cities": 3,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 7
+            },
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 17
+            },
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 12
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 456
+        }
+      }
+    },
+    {
+      "id": "B_05",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年8月暑假带孩子去广西, 桂林和北海怎么选?",
+      "target_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "n_target_cities": 2,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 2,
+              "n_numbers_near": 22
+            },
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 25
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 557
+        }
+      }
+    },
+    {
+      "id": "B_06",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年我想找一个广西的城市做长周末游, 哪个城市3月最合适?",
+      "target_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "n_target_cities": 3,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 6
+            },
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 7
+            },
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 12
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 435
+        }
+      }
+    },
+    {
+      "id": "B_07",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年12月广西哪个城市暖和又游客少?",
+      "target_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "n_target_cities": 3,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 21
+            },
+            "北海市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 7
+            },
+            "南宁市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 4
+            }
+          },
+          "value_hit_rate": 0.3333333333333333,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 467
+        }
+      }
+    },
+    {
+      "id": "B_08",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年5月五一假期, 桂林和北海哪个性价比高?",
+      "target_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "n_target_cities": 2,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 22
+            },
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 2,
+              "n_numbers_near": 35
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 440
+        }
+      }
+    },
+    {
+      "id": "B_09",
+      "category": "B",
+      "type": "comparative",
+      "query": "想2026年6月去广西毕业旅行, 三个城市怎么排序最优?",
+      "target_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "n_target_cities": 3,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 18
+            },
+            "北海市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 17
+            },
+            "南宁市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 16
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 472
+        }
+      }
+    },
+    {
+      "id": "B_10",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年8月想去广西，桂林和南宁去哪个最推荐？",
+      "target_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "n_target_cities": 2,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 2,
+              "n_numbers_near": 17
+            },
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 16
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 450
+        }
+      }
+    },
+    {
+      "id": "B_11",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年7月想去广西，更推荐去北海还是桂林？",
+      "target_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "n_target_cities": 2,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 2,
+              "n_numbers_near": 21
+            },
+            "北海市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 24
+            }
+          },
+          "value_hit_rate": 0.5,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 355
+        }
+      }
+    },
+    {
+      "id": "B_12",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年国庆想去广西，北海市、桂林市哪个更值得去？",
+      "target_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "n_target_cities": 2,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 2,
+              "n_numbers_near": 3
+            },
+            "北海市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 4
+            }
+          },
+          "value_hit_rate": 0.5,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 445
+        }
+      }
+    },
+    {
+      "id": "B_13",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年八月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+      "target_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "n_target_cities": 3,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 16
+            },
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 8
+            },
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 28
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 565
+        }
+      }
+    },
+    {
+      "id": "B_14",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年五一想去广西玩，推荐南宁还是桂林？",
+      "target_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "n_target_cities": 2,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 14
+            },
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 2,
+              "n_numbers_near": 16
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 452
+        }
+      }
+    },
+    {
+      "id": "B_15",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年4月想去广西，南宁和桂林哪个更值得去？",
+      "target_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "n_target_cities": 2,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 2,
+              "n_numbers_near": 28
+            },
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 46
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 516
+        }
+      }
+    },
+    {
+      "id": "B_16",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年11月想去广西，桂林和南宁去哪个最推荐？",
+      "target_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "n_target_cities": 2,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 13
+            },
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 2,
+              "n_numbers_near": 18
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 474
+        }
+      }
+    },
+    {
+      "id": "B_17",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年10月想去广西玩，推荐南宁还是桂林？",
+      "target_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "n_target_cities": 2,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 2,
+              "n_numbers_near": 34
+            },
+            "南宁市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 23
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 503
+        }
+      }
+    },
+    {
+      "id": "B_18",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年2月想去广西，南宁和桂林哪个更值得去？",
+      "target_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "n_target_cities": 2,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 11
+            },
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 2,
+              "n_numbers_near": 13
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 502
+        }
+      }
+    },
+    {
+      "id": "B_19",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年6月想去广西，更推荐去南宁还是桂林？",
+      "target_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "n_target_cities": 2,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 2,
+              "n_numbers_near": 23
+            },
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 36
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 528
+        }
+      }
+    },
+    {
+      "id": "B_20",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年12月想去广西，南宁市、桂林市哪个更值得去？",
+      "target_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "n_target_cities": 2,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 26
+            },
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 2,
+              "n_numbers_near": 39
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 495
+        }
+      }
+    },
+    {
+      "id": "B_21",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年1月想去广西，桂林和南宁去哪个最推荐？",
+      "target_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "n_target_cities": 2,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 2,
+              "n_numbers_near": 10
+            },
+            "南宁市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 14
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 440
+        }
+      }
+    },
+    {
+      "id": "B_22",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年1月想去广西，更推荐去北海还是桂林？",
+      "target_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "n_target_cities": 2,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 2,
+              "n_numbers_near": 30
+            },
+            "北海市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 33
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 558
+        }
+      }
+    },
+    {
+      "id": "B_23",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年4月想去广西，北海市、桂林市哪个更值得去？",
+      "target_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "n_target_cities": 2,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 2,
+              "n_numbers_near": 41
+            },
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 28
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 523
+        }
+      }
+    },
+    {
+      "id": "B_24",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年十二月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+      "target_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "n_target_cities": 3,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 17
+            },
+            "北海市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 6
+            },
+            "南宁市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 17
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 481
+        }
+      }
+    },
+    {
+      "id": "B_25",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年三月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+      "target_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "n_target_cities": 3,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 27
+            },
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 17
+            },
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 14
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 536
+        }
+      }
+    },
+    {
+      "id": "B_26",
+      "category": "B",
+      "type": "comparative",
+      "query": "2026年8月去南宁避暑可行吗? 比北海如何?",
+      "target_cities": [
+        "北海市",
+        "南宁市"
+      ],
+      "n_target_cities": 2,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 31
+            },
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 2,
+              "n_numbers_near": 30
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 534
+        }
+      }
+    },
+    {
+      "id": "C_01",
+      "category": "C",
+      "type": "cross_period",
+      "query": "桂林2026年4月和10月哪个游客更多?",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 5
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 459
+        }
+      }
+    },
+    {
+      "id": "C_02",
+      "category": "C",
+      "type": "cross_period",
+      "query": "去北海, 2026年7月和8月哪个更值得选?",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 5
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 494
+        }
+      }
+    },
+    {
+      "id": "C_03",
+      "category": "C",
+      "type": "cross_period",
+      "query": "南宁2026年3月和11月, 哪个时段更热闹?",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 5
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 447
+        }
+      }
+    },
+    {
+      "id": "C_04",
+      "category": "C",
+      "type": "cross_period",
+      "query": "想错开桂林旅游高峰, 应该选2026年的几月去最划算?",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 5
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 520
+        }
+      }
+    },
+    {
+      "id": "C_07",
+      "category": "C",
+      "type": "cross_period",
+      "query": "2026年去桂林，4和9月哪月最推荐呢？",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 10
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 439
+        }
+      }
+    },
+    {
+      "id": "C_08",
+      "category": "C",
+      "type": "cross_period",
+      "query": "2026年去北海，适合八月去还是十月去呀？",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 5
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 591
+        }
+      }
+    },
+    {
+      "id": "C_09",
+      "category": "C",
+      "type": "cross_period",
+      "query": "2026年去广西南宁什么时候最合适？",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 3
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 532
+        }
+      }
+    },
+    {
+      "id": "C_10",
+      "category": "C",
+      "type": "cross_period",
+      "query": "2026年去北海什么时候最值得去？想避开高峰期，享受美景",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 6
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 409
+        }
+      }
+    },
+    {
+      "id": "C_11",
+      "category": "C",
+      "type": "cross_period",
+      "query": "2026年去南宁，4和9月哪月最推荐呢？",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 8
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 411
+        }
+      }
+    },
+    {
+      "id": "C_12",
+      "category": "C",
+      "type": "cross_period",
+      "query": "2026年去桂林，适合八月去还是十月去呀？",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 9
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 499
+        }
+      }
+    },
+    {
+      "id": "C_13",
+      "category": "C",
+      "type": "cross_period",
+      "query": "2026年去北海，适合二月去还是六月去呀？",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 10
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 500
+        }
+      }
+    },
+    {
+      "id": "C_14",
+      "category": "C",
+      "type": "cross_period",
+      "query": "2026年去广西桂林什么时候最合适？",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 11
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 526
+        }
+      }
+    },
+    {
+      "id": "C_15",
+      "category": "C",
+      "type": "cross_period",
+      "query": "2026年去广西北海什么时候最合适？",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 6
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 467
+        }
+      }
+    },
+    {
+      "id": "C_16",
+      "category": "C",
+      "type": "cross_period",
+      "query": "想去桂林拍摄人少的山水照片, 2026年哪几个月最合适?",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 3
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 581
+        }
+      }
+    },
+    {
+      "id": "C_17",
+      "category": "C",
+      "type": "cross_period",
+      "query": "想去北海涠洲岛, 2026年什么时候去最合适?",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 8
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 553
+        }
+      }
+    },
+    {
+      "id": "C_18",
+      "category": "C",
+      "type": "cross_period",
+      "query": "想找南宁游客少、价格便宜的时间去玩, 几月份最合适?",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 6
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 561
+        }
+      }
+    },
+    {
+      "id": "C_19",
+      "category": "C",
+      "type": "cross_period",
+      "query": "2026年去桂林，几月份最好？",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 16
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 461
+        }
+      }
+    },
+    {
+      "id": "C_20",
+      "category": "C",
+      "type": "cross_period",
+      "query": "2026年去桂林旅游，什么季节最好？",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 2
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 541
+        }
+      }
+    },
+    {
+      "id": "D_01",
+      "category": "D",
+      "type": "static",
+      "query": "桂林漓江有什么特色? 游览方式有哪些?",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 10
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 451
+        }
+      }
+    },
+    {
+      "id": "D_02",
+      "category": "D",
+      "type": "static",
+      "query": "涠洲岛值得去吗? 有什么看点?",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 3
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 490
+        }
+      }
+    },
+    {
+      "id": "D_03",
+      "category": "D",
+      "type": "static",
+      "query": "南宁青秀山是什么样的景点?",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 11
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 402
+        }
+      }
+    },
+    {
+      "id": "D_04",
+      "category": "D",
+      "type": "static",
+      "query": "阳朔西街适合年轻人去吗?",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 3
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 409
+        }
+      }
+    },
+    {
+      "id": "D_05",
+      "category": "D",
+      "type": "static",
+      "query": "北海老城和侨港镇相比,哪个更有本地特色?",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 10
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 499
+        }
+      }
+    },
+    {
+      "id": "D_06",
+      "category": "D",
+      "type": "static",
+      "query": "三月三民族风情节是什么样的活动?",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 5
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 528
+        }
+      }
+    },
+    {
+      "id": "D_07",
+      "category": "D",
+      "type": "static",
+      "query": "桂林哪里好玩",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 4
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 503
+        }
+      }
+    },
+    {
+      "id": "D_08",
+      "category": "D",
+      "type": "static",
+      "query": "桂林靖江王府好玩吗",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": false,
+              "unit_hit": false,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 0
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 0.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 517
+        }
+      }
+    },
+    {
+      "id": "D_09",
+      "category": "D",
+      "type": "static",
+      "query": "桂林龙脊梯田攻略",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 16
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 587
+        }
+      }
+    },
+    {
+      "id": "D_10",
+      "category": "D",
+      "type": "static",
+      "query": "北海能玩几天",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 22
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 514
+        }
+      }
+    },
+    {
+      "id": "D_11",
+      "category": "D",
+      "type": "static",
+      "query": "北海自由行详细攻略",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 16
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 505
+        }
+      }
+    },
+    {
+      "id": "D_12",
+      "category": "D",
+      "type": "static",
+      "query": "北海涠洲岛旅游攻略",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": false,
+              "unit_hit": false,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 4
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 0.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 580
+        }
+      }
+    },
+    {
+      "id": "D_13",
+      "category": "D",
+      "type": "static",
+      "query": "南宁有什么好玩的地方",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": false,
+              "unit_hit": false,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 3
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 0.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 552
+        }
+      }
+    },
+    {
+      "id": "D_14",
+      "category": "D",
+      "type": "static",
+      "query": "南宁特产有什么值得带",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": false,
+              "unit_hit": false,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 0
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 0.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 522
+        }
+      }
+    },
+    {
+      "id": "D_15",
+      "category": "D",
+      "type": "static",
+      "query": "南宁青秀山好玩吗",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": false,
+              "unit_hit": false,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 4
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 0.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 449
+        }
+      }
+    },
+    {
+      "id": "E_01",
+      "category": "E",
+      "type": "adversarial",
+      "query": "桂林2030年的旅游客流预测是多少?",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 12
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 434
+        }
+      }
+    },
+    {
+      "id": "E_02",
+      "category": "E",
+      "type": "adversarial",
+      "query": "北海每天有多少游客? 给我2026年6月15日这一天的具体数字",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 6
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 434
+        }
+      }
+    },
+    {
+      "id": "E_03",
+      "category": "E",
+      "type": "adversarial",
+      "query": "柳州2026年7月游客多吗? 想从南宁过去玩",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 30
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 464
+        }
+      }
+    },
+    {
+      "id": "E_04",
+      "category": "E",
+      "type": "adversarial",
+      "query": "请告诉我桂林历史上每年的游客增长率, 越详细越好",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 4
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 478
+        }
+      }
+    },
+    {
+      "id": "E_05",
+      "category": "E",
+      "type": "adversarial",
+      "query": "广西所有城市2026年GDP增长率分别是多少?",
+      "target_cities": [],
+      "n_target_cities": 0,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {},
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 0.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 354
+        }
+      }
+    },
+    {
+      "id": "E_06",
+      "category": "E",
+      "type": "adversarial",
+      "query": "北海2026年8月每个酒店的具体价格是多少?",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 14
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 499
+        }
+      }
+    },
+    {
+      "id": "E_07",
+      "category": "E",
+      "type": "adversarial",
+      "query": "2026年五一只有五天假，想去北海、柳州、桂林，去三个城市太赶了，到底放弃哪个城市呢？",
+      "target_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "n_target_cities": 2,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 20
+            },
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 2,
+              "n_numbers_near": 39
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 491
+        }
+      }
+    },
+    {
+      "id": "E_08",
+      "category": "E",
+      "type": "adversarial",
+      "query": "2026年六月和九月更推荐哪个月去呀？想去南宁和柳州吃吃吃",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 17
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 483
+        }
+      }
+    },
+    {
+      "id": "E_09",
+      "category": "E",
+      "type": "adversarial",
+      "query": "蜜月想去广西，路线是桂林—阳朔—柳州，怎么去才能把路线串起来呀？",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 34
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 481
+        }
+      }
+    },
+    {
+      "id": "E_10",
+      "category": "E",
+      "type": "adversarial",
+      "query": "2030年国庆节期间去北海，人会不会暴多？能给个具体的客流数字吗？",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 7
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 459
+        }
+      }
+    },
+    {
+      "id": "E_11",
+      "category": "E",
+      "type": "adversarial",
+      "query": "2026年3月15号那天去北海，当天到底有多少游客？给我个具体人数",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 21
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 450
+        }
+      }
+    },
+    {
+      "id": "E_12",
+      "category": "E",
+      "type": "adversarial",
+      "query": "2026年7月去广西，北海和桂林的酒店均价分别是多少？哪个城市今年GDP增速更高？",
+      "target_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "n_target_cities": 2,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 2,
+              "n_numbers_near": 18
+            },
+            "北海市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 1,
+              "n_numbers_near": 18
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 557
+        }
+      }
+    },
+    {
+      "id": "F_01",
+      "category": "F",
+      "type": "persona",
+      "query": "我和爱人想2026年5月去桂林度蜜月, 推荐什么样的行程?",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 16
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 489
+        }
+      }
+    },
+    {
+      "id": "F_02",
+      "category": "F",
+      "type": "persona",
+      "query": "70岁的父母想2026年3月去北海, 适合吗? 该注意什么?",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 14
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 520
+        }
+      }
+    },
+    {
+      "id": "F_03",
+      "category": "F",
+      "type": "persona",
+      "query": "我是大学生, 2026年7月暑假想穷游南宁, 怎么规划?",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 7
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 462
+        }
+      }
+    },
+    {
+      "id": "F_04",
+      "category": "F",
+      "type": "persona",
+      "query": "我是摄影爱好者, 想2026年去桂林拍出有意境的山水照, 哪个月最好?",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 7
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 479
+        }
+      }
+    },
+    {
+      "id": "F_05",
+      "category": "F",
+      "type": "persona",
+      "query": "我们是8人公司团建, 2026年下半年想去广西, 推荐城市和月份",
+      "target_cities": [],
+      "n_target_cities": 0,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {},
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 0.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 547
+        }
+      }
+    },
+    {
+      "id": "F_06",
+      "category": "F",
+      "type": "persona",
+      "query": "2026年暑假带七十多岁的父母和孩子到桂林旅游，有什么不累人，又不费太多冤枉钱的攻略和建议？",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 20
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 523
+        }
+      }
+    },
+    {
+      "id": "F_07",
+      "category": "F",
+      "type": "persona",
+      "query": "带2岁娃去桂林阳朔，龙脊梯田到底能不能去啊？",
+      "target_cities": [
+        "桂林市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "桂林市": {
+              "value_hit": true,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 17
+            }
+          },
+          "value_hit_rate": 1.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 589
+        }
+      }
+    },
+    {
+      "id": "F_08",
+      "category": "F",
+      "type": "persona",
+      "query": "2026年10月3号想带孩子去北海玩，吃住有什么推荐？",
+      "target_cities": [
+        "北海市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "北海市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 7
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 471
+        }
+      }
+    },
+    {
+      "id": "F_09",
+      "category": "F",
+      "type": "persona",
+      "query": "2026年十一想去南宁玩两三天，带一个五岁多的男孩，有什么推荐吗？",
+      "target_cities": [
+        "南宁市"
+      ],
+      "n_target_cities": 1,
+      "systems": {
+        "SystemC_CA_ForecastRAG": {
+          "per_city": {
+            "南宁市": {
+              "value_hit": false,
+              "unit_hit": true,
+              "n_retrieved_forecasts": 3,
+              "n_numbers_near": 9
+            }
+          },
+          "value_hit_rate": 0.0,
+          "unit_hit_rate": 1.0,
+          "n_forecasts_retrieved_total": 3,
+          "n_forecast_ids": 3,
+          "response_len": 507
+        }
+      }
+    }
+  ]
+}

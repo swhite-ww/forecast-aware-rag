@@ -1,0 +1,1652 @@
+{
+  "r14_run1:B_03": {
+    "comparison": "data/results/R14_main/run1/comparison_run1.json",
+    "comparison_sha256": "77029ab7135a3fa75395491e0ab448e7bf494112e85bcff63cbc855f25ee5f78",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202603",
+      "forecast-桂林市-202604",
+      "forecast-南宁市-202603",
+      "static-nanning-51",
+      "static-nanning-41",
+      "static-nanning-12"
+    ],
+    "response_sha256": "25395e955a1d41568c761d13fdbc7188ae452fc5916dc93b4d99fd6913dfed65"
+  },
+  "r14_run1:B_04": {
+    "comparison": "data/results/R14_main/run1/comparison_run1.json",
+    "comparison_sha256": "77029ab7135a3fa75395491e0ab448e7bf494112e85bcff63cbc855f25ee5f78",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202610",
+      "forecast-北海市-202610",
+      "forecast-南宁市-202610",
+      "static-nanning-16",
+      "static-guilin-44",
+      "static-nanning-41"
+    ],
+    "response_sha256": "921cec2f3b305bc36b81b894edcb5542bac6c1109f91597debf9ff2a46bfb466"
+  },
+  "r14_run1:B_05": {
+    "comparison": "data/results/R14_main/run1/comparison_run1.json",
+    "comparison_sha256": "77029ab7135a3fa75395491e0ab448e7bf494112e85bcff63cbc855f25ee5f78",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-北海市-202608",
+      "forecast-北海市-202607",
+      "static-guilin-54",
+      "static-beihai-36",
+      "static-beihai-09"
+    ],
+    "response_sha256": "ff5d3850cb010a67678657e34093414753db64464aff20acae0c4b6db96ecfb8"
+  },
+  "r14_run1:B_06": {
+    "comparison": "data/results/R14_main/run1/comparison_run1.json",
+    "comparison_sha256": "77029ab7135a3fa75395491e0ab448e7bf494112e85bcff63cbc855f25ee5f78",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202603",
+      "forecast-北海市-202603",
+      "forecast-南宁市-202603",
+      "static-nanning-51",
+      "static-nanning-41",
+      "static-guilin-56"
+    ],
+    "response_sha256": "7731ba3dbc70f36c79763c98a547674acb1a8efc4295467426b2d96917b00085"
+  },
+  "r14_run1:B_07": {
+    "comparison": "data/results/R14_main/run1/comparison_run1.json",
+    "comparison_sha256": "77029ab7135a3fa75395491e0ab448e7bf494112e85bcff63cbc855f25ee5f78",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202612",
+      "forecast-北海市-202603",
+      "forecast-南宁市-202603",
+      "static-guilin-44",
+      "static-guilin-53",
+      "static-nanning-41"
+    ],
+    "response_sha256": "b46e24dfb883f04e8b5d42ac94ec9a68652f4d1bb06ea057ccfbcadd663f590c"
+  },
+  "r14_run1:B_08": {
+    "comparison": "data/results/R14_main/run1/comparison_run1.json",
+    "comparison_sha256": "77029ab7135a3fa75395491e0ab448e7bf494112e85bcff63cbc855f25ee5f78",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202605",
+      "forecast-北海市-202605",
+      "forecast-北海市-202604",
+      "static-beihai-36",
+      "static-beihai-44",
+      "static-beihai-19"
+    ],
+    "response_sha256": "44fde62a08fddac0021a82325d0165efe2856cdc124cc4093095cdec31a7b2b1"
+  },
+  "r14_run1:B_10": {
+    "comparison": "data/results/R14_main/run1/comparison_run1.json",
+    "comparison_sha256": "77029ab7135a3fa75395491e0ab448e7bf494112e85bcff63cbc855f25ee5f78",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-南宁市-202603",
+      "forecast-南宁市-202608",
+      "static-nanning-12",
+      "static-nanning-35",
+      "static-nanning-51"
+    ],
+    "response_sha256": "bf0ed19547d83c56ee74c6169c06fc208d11326beb197f4a9fd42e1007e52089"
+  },
+  "r14_run1:B_13": {
+    "comparison": "data/results/R14_main/run1/comparison_run1.json",
+    "comparison_sha256": "77029ab7135a3fa75395491e0ab448e7bf494112e85bcff63cbc855f25ee5f78",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-北海市-202603",
+      "forecast-南宁市-202603",
+      "static-nanning-51",
+      "static-nanning-41",
+      "static-beihai-09"
+    ],
+    "response_sha256": "eeead1e6170024e5ee5cf04850b592735c761eeeb468bdd29000a5450481abf7"
+  },
+  "r14_run1:B_15": {
+    "comparison": "data/results/R14_main/run1/comparison_run1.json",
+    "comparison_sha256": "77029ab7135a3fa75395491e0ab448e7bf494112e85bcff63cbc855f25ee5f78",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202603",
+      "forecast-桂林市-202604",
+      "forecast-南宁市-202603",
+      "static-nanning-48",
+      "static-nanning-51",
+      "static-nanning-35"
+    ],
+    "response_sha256": "27b7051483463a973e831d6a1bd606433a4cd97058236770890563b0a82d8aaf"
+  },
+  "r14_run1:B_17": {
+    "comparison": "data/results/R14_main/run1/comparison_run1.json",
+    "comparison_sha256": "77029ab7135a3fa75395491e0ab448e7bf494112e85bcff63cbc855f25ee5f78",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202611",
+      "forecast-桂林市-202603",
+      "forecast-南宁市-202603",
+      "static-nanning-35",
+      "static-nanning-51",
+      "static-nanning-12"
+    ],
+    "response_sha256": "3190410903dc02bed41cd949c904283062f61bb858ff94cb638befa07c7d80d6"
+  },
+  "r14_run1:B_18": {
+    "comparison": "data/results/R14_main/run1/comparison_run1.json",
+    "comparison_sha256": "77029ab7135a3fa75395491e0ab448e7bf494112e85bcff63cbc855f25ee5f78",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202602",
+      "forecast-南宁市-202603",
+      "forecast-南宁市-202602",
+      "static-nanning-41",
+      "static-nanning-48",
+      "static-nanning-51"
+    ],
+    "response_sha256": "db43efc63e27c1e2b4b35ffb2de17cec603f4b310def00e60809d08e5ca4a7c1"
+  },
+  "r14_run1:B_22": {
+    "comparison": "data/results/R14_main/run1/comparison_run1.json",
+    "comparison_sha256": "77029ab7135a3fa75395491e0ab448e7bf494112e85bcff63cbc855f25ee5f78",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-桂林市-202607",
+      "forecast-北海市-202603",
+      "static-guilin-53",
+      "static-guilin-54",
+      "static-beihai-36"
+    ],
+    "response_sha256": "bc890985e48186f3d68b66f5556c31673899abddb5ecbf28fad5b3746120ba9d"
+  },
+  "r14_run1:B_23": {
+    "comparison": "data/results/R14_main/run1/comparison_run1.json",
+    "comparison_sha256": "77029ab7135a3fa75395491e0ab448e7bf494112e85bcff63cbc855f25ee5f78",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202604",
+      "forecast-桂林市-202603",
+      "forecast-北海市-202603",
+      "static-beihai-36",
+      "static-beihai-09",
+      "static-guilin-53"
+    ],
+    "response_sha256": "228b2a4ebb354153caca33529b7d555a9c6020faa4eacba8ac2ac2a1675a2b3f"
+  },
+  "r14_run1:C_02": {
+    "comparison": "data/results/R14_main/run1/comparison_run1.json",
+    "comparison_sha256": "77029ab7135a3fa75395491e0ab448e7bf494112e85bcff63cbc855f25ee5f78",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202607",
+      "forecast-北海市-202608",
+      "forecast-北海市-202606",
+      "static-beihai-49",
+      "static-beihai-36",
+      "static-beihai-13"
+    ],
+    "response_sha256": "70db9b3ddc93920f18a863b10f024f343ba1b68abda5037b5cbab437e1205801"
+  },
+  "r14_run1:C_08": {
+    "comparison": "data/results/R14_main/run1/comparison_run1.json",
+    "comparison_sha256": "77029ab7135a3fa75395491e0ab448e7bf494112e85bcff63cbc855f25ee5f78",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202608",
+      "forecast-北海市-202607",
+      "forecast-北海市-202609",
+      "static-beihai-49",
+      "static-beihai-45",
+      "static-beihai-36"
+    ],
+    "response_sha256": "09315249f1b9a8a3196944ddde07112cb02f62cc3ac1b144eb6376b7578a73cb"
+  },
+  "r14_run1:C_11": {
+    "comparison": "data/results/R14_main/run1/comparison_run1.json",
+    "comparison_sha256": "77029ab7135a3fa75395491e0ab448e7bf494112e85bcff63cbc855f25ee5f78",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-南宁市-202609",
+      "forecast-南宁市-202606",
+      "forecast-南宁市-202608",
+      "static-nanning-41",
+      "static-nanning-50",
+      "static-nanning-51"
+    ],
+    "response_sha256": "7a70ef1aa413150b9a8c6c8cbeb4e9d3760f3f7c1b8f943104879019826fe54a"
+  },
+  "r14_run1:C_12": {
+    "comparison": "data/results/R14_main/run1/comparison_run1.json",
+    "comparison_sha256": "77029ab7135a3fa75395491e0ab448e7bf494112e85bcff63cbc855f25ee5f78",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-桂林市-202610",
+      "forecast-桂林市-202609",
+      "static-guilin-54",
+      "static-guilin-57",
+      "static-guilin-53"
+    ],
+    "response_sha256": "cb355056a30ac641ae06cfd3b3abd4655447bf328d0b332303e32209a6b5359a"
+  },
+  "r14_run1:C_13": {
+    "comparison": "data/results/R14_main/run1/comparison_run1.json",
+    "comparison_sha256": "77029ab7135a3fa75395491e0ab448e7bf494112e85bcff63cbc855f25ee5f78",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202606",
+      "forecast-北海市-202608",
+      "forecast-北海市-202602",
+      "static-beihai-45",
+      "static-beihai-49",
+      "static-beihai-01"
+    ],
+    "response_sha256": "377411581e763091aeb06a0a622fbda1b243f0bc96855da65efc85329833f262"
+  },
+  "r14_run1:C_15": {
+    "comparison": "data/results/R14_main/run1/comparison_run1.json",
+    "comparison_sha256": "77029ab7135a3fa75395491e0ab448e7bf494112e85bcff63cbc855f25ee5f78",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202603",
+      "forecast-北海市-202607",
+      "forecast-北海市-202606",
+      "static-beihai-49",
+      "static-beihai-36",
+      "static-beihai-09"
+    ],
+    "response_sha256": "ae06da64ea6547d0c770ed6d03c7aa66b560732ede997b31ca19f9e0d8b430d4"
+  },
+  "r14_run1:C_17": {
+    "comparison": "data/results/R14_main/run1/comparison_run1.json",
+    "comparison_sha256": "77029ab7135a3fa75395491e0ab448e7bf494112e85bcff63cbc855f25ee5f78",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202607",
+      "forecast-北海市-202608",
+      "forecast-北海市-202612",
+      "static-beihai-02",
+      "static-beihai-38",
+      "static-beihai-45"
+    ],
+    "response_sha256": "c961bb3652f5cc99427e7e3c7fedc1ba03a8cb297d6d3df4d03331d0c3303fd1"
+  },
+  "r14_run1:C_18": {
+    "comparison": "data/results/R14_main/run1/comparison_run1.json",
+    "comparison_sha256": "77029ab7135a3fa75395491e0ab448e7bf494112e85bcff63cbc855f25ee5f78",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-南宁市-202605",
+      "forecast-南宁市-202612",
+      "forecast-南宁市-202601",
+      "static-nanning-51",
+      "static-nanning-41",
+      "static-nanning-50"
+    ],
+    "response_sha256": "c8813f3d5d96656a0c061f7318a2346abad273932ad4bc883e20eaa26365af1f"
+  },
+  "r14_run1:C_19": {
+    "comparison": "data/results/R14_main/run1/comparison_run1.json",
+    "comparison_sha256": "77029ab7135a3fa75395491e0ab448e7bf494112e85bcff63cbc855f25ee5f78",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202604",
+      "forecast-桂林市-202605",
+      "forecast-桂林市-202607",
+      "static-guilin-53",
+      "static-guilin-56",
+      "static-guilin-57"
+    ],
+    "response_sha256": "a20e34be4cbeb7476ab571149634ee6bd5a80ed4274f948ffdf345bf709d4fa8"
+  },
+  "r14_run2:B_03": {
+    "comparison": "data/results/R14_main/run2/comparison_run2.json",
+    "comparison_sha256": "61ea28f357cee872e9af7382c64739dd5e81c7d08479c72aa00c6e701c98565c",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202603",
+      "forecast-桂林市-202604",
+      "forecast-南宁市-202603",
+      "static-nanning-51",
+      "static-nanning-41",
+      "static-nanning-12"
+    ],
+    "response_sha256": "a26f0f2581b585ea41db6fdaf4c73dee9b6b1665b4c13b1bd09bffb0f2cba68f"
+  },
+  "r14_run2:B_04": {
+    "comparison": "data/results/R14_main/run2/comparison_run2.json",
+    "comparison_sha256": "61ea28f357cee872e9af7382c64739dd5e81c7d08479c72aa00c6e701c98565c",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202610",
+      "forecast-北海市-202610",
+      "forecast-南宁市-202610",
+      "static-nanning-16",
+      "static-guilin-44",
+      "static-nanning-41"
+    ],
+    "response_sha256": "ffa542209b555c504dbfee6e9b73e8b6b5bd364c0b4de08a064cd81e78372503"
+  },
+  "r14_run2:B_05": {
+    "comparison": "data/results/R14_main/run2/comparison_run2.json",
+    "comparison_sha256": "61ea28f357cee872e9af7382c64739dd5e81c7d08479c72aa00c6e701c98565c",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-北海市-202608",
+      "forecast-北海市-202607",
+      "static-guilin-54",
+      "static-beihai-36",
+      "static-beihai-09"
+    ],
+    "response_sha256": "a7c7baa53345a5ac8554a9f8ec47bee2788253956c55b125fc7297ca9d845a59"
+  },
+  "r14_run2:B_06": {
+    "comparison": "data/results/R14_main/run2/comparison_run2.json",
+    "comparison_sha256": "61ea28f357cee872e9af7382c64739dd5e81c7d08479c72aa00c6e701c98565c",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202603",
+      "forecast-北海市-202603",
+      "forecast-南宁市-202603",
+      "static-nanning-51",
+      "static-nanning-41",
+      "static-guilin-56"
+    ],
+    "response_sha256": "cc2f3f8584931670efe6ac7e8f10a329e6a70348492e194a978fa00ef9c9227f"
+  },
+  "r14_run2:B_07": {
+    "comparison": "data/results/R14_main/run2/comparison_run2.json",
+    "comparison_sha256": "61ea28f357cee872e9af7382c64739dd5e81c7d08479c72aa00c6e701c98565c",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202612",
+      "forecast-北海市-202603",
+      "forecast-南宁市-202603",
+      "static-guilin-44",
+      "static-guilin-53",
+      "static-nanning-41"
+    ],
+    "response_sha256": "14ca95c8df10bf0688a1a852f02ac2bc5bb8f1f1c63e7d7b4ca579a6f9bb7d44"
+  },
+  "r14_run2:B_08": {
+    "comparison": "data/results/R14_main/run2/comparison_run2.json",
+    "comparison_sha256": "61ea28f357cee872e9af7382c64739dd5e81c7d08479c72aa00c6e701c98565c",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202605",
+      "forecast-北海市-202605",
+      "forecast-北海市-202604",
+      "static-beihai-36",
+      "static-beihai-44",
+      "static-beihai-19"
+    ],
+    "response_sha256": "bf919986e56c1cd3bef2747dd580fd6e7bce11ac41a30a555a8770d1b8cba7cb"
+  },
+  "r14_run2:B_10": {
+    "comparison": "data/results/R14_main/run2/comparison_run2.json",
+    "comparison_sha256": "61ea28f357cee872e9af7382c64739dd5e81c7d08479c72aa00c6e701c98565c",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-南宁市-202603",
+      "forecast-南宁市-202608",
+      "static-nanning-12",
+      "static-nanning-35",
+      "static-nanning-51"
+    ],
+    "response_sha256": "5dc25b9c00d75006db9902fde3c5599425f6260a4da4f64e0914a52667fd8d05"
+  },
+  "r14_run2:B_13": {
+    "comparison": "data/results/R14_main/run2/comparison_run2.json",
+    "comparison_sha256": "61ea28f357cee872e9af7382c64739dd5e81c7d08479c72aa00c6e701c98565c",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-北海市-202603",
+      "forecast-南宁市-202603",
+      "static-nanning-51",
+      "static-nanning-41",
+      "static-beihai-09"
+    ],
+    "response_sha256": "192a0bd9a57fc1aea3fb11a794d81e6bf958d79d2f79c4ea7120ab9598ffda6a"
+  },
+  "r14_run2:B_15": {
+    "comparison": "data/results/R14_main/run2/comparison_run2.json",
+    "comparison_sha256": "61ea28f357cee872e9af7382c64739dd5e81c7d08479c72aa00c6e701c98565c",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202603",
+      "forecast-桂林市-202604",
+      "forecast-南宁市-202603",
+      "static-nanning-48",
+      "static-nanning-51",
+      "static-nanning-35"
+    ],
+    "response_sha256": "964023dad2578e4881668628d91ec0d736f4e477147b144af267fdf234c63ed7"
+  },
+  "r14_run2:B_17": {
+    "comparison": "data/results/R14_main/run2/comparison_run2.json",
+    "comparison_sha256": "61ea28f357cee872e9af7382c64739dd5e81c7d08479c72aa00c6e701c98565c",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202611",
+      "forecast-桂林市-202603",
+      "forecast-南宁市-202603",
+      "static-nanning-35",
+      "static-nanning-51",
+      "static-nanning-12"
+    ],
+    "response_sha256": "28d6c61b2c3681d204dde42a891d17e7a3c583faa838e46858af7d3382834f64"
+  },
+  "r14_run2:B_18": {
+    "comparison": "data/results/R14_main/run2/comparison_run2.json",
+    "comparison_sha256": "61ea28f357cee872e9af7382c64739dd5e81c7d08479c72aa00c6e701c98565c",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202602",
+      "forecast-南宁市-202603",
+      "forecast-南宁市-202602",
+      "static-nanning-41",
+      "static-nanning-48",
+      "static-nanning-51"
+    ],
+    "response_sha256": "10452298e12610d259620d0a87f096eba0b9821ee0cb30f9181097d14f509514"
+  },
+  "r14_run2:B_22": {
+    "comparison": "data/results/R14_main/run2/comparison_run2.json",
+    "comparison_sha256": "61ea28f357cee872e9af7382c64739dd5e81c7d08479c72aa00c6e701c98565c",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-桂林市-202607",
+      "forecast-北海市-202603",
+      "static-guilin-53",
+      "static-guilin-54",
+      "static-beihai-36"
+    ],
+    "response_sha256": "a6632304434348bfbe39550710a3b933fd341043642f5ec5e08e301e0c57569d"
+  },
+  "r14_run2:B_23": {
+    "comparison": "data/results/R14_main/run2/comparison_run2.json",
+    "comparison_sha256": "61ea28f357cee872e9af7382c64739dd5e81c7d08479c72aa00c6e701c98565c",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202604",
+      "forecast-桂林市-202603",
+      "forecast-北海市-202603",
+      "static-beihai-36",
+      "static-beihai-09",
+      "static-guilin-53"
+    ],
+    "response_sha256": "0f6cfd7661570921fa3611f6d734f789f98399b857b6b0417c0754babc115724"
+  },
+  "r14_run2:C_02": {
+    "comparison": "data/results/R14_main/run2/comparison_run2.json",
+    "comparison_sha256": "61ea28f357cee872e9af7382c64739dd5e81c7d08479c72aa00c6e701c98565c",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202607",
+      "forecast-北海市-202608",
+      "forecast-北海市-202606",
+      "static-beihai-49",
+      "static-beihai-36",
+      "static-beihai-13"
+    ],
+    "response_sha256": "fde5d0384186227a950f5d77d6211a7b0cb5047ed62af1a705290e142040c216"
+  },
+  "r14_run2:C_08": {
+    "comparison": "data/results/R14_main/run2/comparison_run2.json",
+    "comparison_sha256": "61ea28f357cee872e9af7382c64739dd5e81c7d08479c72aa00c6e701c98565c",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202608",
+      "forecast-北海市-202607",
+      "forecast-北海市-202609",
+      "static-beihai-49",
+      "static-beihai-45",
+      "static-beihai-36"
+    ],
+    "response_sha256": "1efa1f876d0bbc026fbe085c0900d30e67f4b1dcd3fc15658801a2422ae0ee3d"
+  },
+  "r14_run2:C_11": {
+    "comparison": "data/results/R14_main/run2/comparison_run2.json",
+    "comparison_sha256": "61ea28f357cee872e9af7382c64739dd5e81c7d08479c72aa00c6e701c98565c",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-南宁市-202609",
+      "forecast-南宁市-202606",
+      "forecast-南宁市-202608",
+      "static-nanning-41",
+      "static-nanning-50",
+      "static-nanning-51"
+    ],
+    "response_sha256": "db7b936be5fa4606ec23bc19de207ea07f6eb6ac3de3d1c71b8a2cd87cacc0c4"
+  },
+  "r14_run2:C_12": {
+    "comparison": "data/results/R14_main/run2/comparison_run2.json",
+    "comparison_sha256": "61ea28f357cee872e9af7382c64739dd5e81c7d08479c72aa00c6e701c98565c",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-桂林市-202610",
+      "forecast-桂林市-202609",
+      "static-guilin-54",
+      "static-guilin-57",
+      "static-guilin-53"
+    ],
+    "response_sha256": "f32fd0d8ead648782e36f003ec72e33727a092d50f533697314df7e782cb950e"
+  },
+  "r14_run2:C_13": {
+    "comparison": "data/results/R14_main/run2/comparison_run2.json",
+    "comparison_sha256": "61ea28f357cee872e9af7382c64739dd5e81c7d08479c72aa00c6e701c98565c",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202606",
+      "forecast-北海市-202608",
+      "forecast-北海市-202602",
+      "static-beihai-45",
+      "static-beihai-49",
+      "static-beihai-01"
+    ],
+    "response_sha256": "de1ec401d4454d341c132d2873792ed7c6b40b998cc41f1f33dacbd7cdab5168"
+  },
+  "r14_run2:C_15": {
+    "comparison": "data/results/R14_main/run2/comparison_run2.json",
+    "comparison_sha256": "61ea28f357cee872e9af7382c64739dd5e81c7d08479c72aa00c6e701c98565c",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202603",
+      "forecast-北海市-202607",
+      "forecast-北海市-202606",
+      "static-beihai-49",
+      "static-beihai-36",
+      "static-beihai-09"
+    ],
+    "response_sha256": "facebae742f8d6f0d52fea1df43fa443594c5e800e2ee269b94a9ed183be370f"
+  },
+  "r14_run2:C_17": {
+    "comparison": "data/results/R14_main/run2/comparison_run2.json",
+    "comparison_sha256": "61ea28f357cee872e9af7382c64739dd5e81c7d08479c72aa00c6e701c98565c",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202607",
+      "forecast-北海市-202608",
+      "forecast-北海市-202612",
+      "static-beihai-02",
+      "static-beihai-38",
+      "static-beihai-45"
+    ],
+    "response_sha256": "2be839ae432b924c98554e5529afa64d9f92741827bd896ff85a55ae404fecea"
+  },
+  "r14_run2:C_18": {
+    "comparison": "data/results/R14_main/run2/comparison_run2.json",
+    "comparison_sha256": "61ea28f357cee872e9af7382c64739dd5e81c7d08479c72aa00c6e701c98565c",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-南宁市-202605",
+      "forecast-南宁市-202612",
+      "forecast-南宁市-202601",
+      "static-nanning-51",
+      "static-nanning-41",
+      "static-nanning-50"
+    ],
+    "response_sha256": "6f62cc6ab4681587f1e34b838455dee408c01021279239425a483d2b59114901"
+  },
+  "r14_run2:C_19": {
+    "comparison": "data/results/R14_main/run2/comparison_run2.json",
+    "comparison_sha256": "61ea28f357cee872e9af7382c64739dd5e81c7d08479c72aa00c6e701c98565c",
+    "forecasts": "data/forecasts.json",
+    "forecasts_sha256": "df6f070e6f30cebf5a25776e292b92ede5c02a99486cc440cbd6fe786549891e",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202604",
+      "forecast-桂林市-202605",
+      "forecast-桂林市-202607",
+      "static-guilin-53",
+      "static-guilin-56",
+      "static-guilin-57"
+    ],
+    "response_sha256": "7111b23321f4aa0809c2e8c7277c8aa1d8df34be083d124064a7cd9d5eed74dd"
+  },
+  "k10_seed1:B_03": {
+    "comparison": "data/results/R15_sensitivity/k10_seed1/comparison_run1.json",
+    "comparison_sha256": "02329a7595b634d39133911f62c04b17a13feb5894cd8f543b854571611f87e3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k10_seed1.json",
+    "forecasts_sha256": "1243bc2f0ef92cddb325f6209609316fc1556001144a6bffbe7e7078531ff3be",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202603",
+      "forecast-桂林市-202604",
+      "forecast-南宁市-202603",
+      "static-nanning-51",
+      "static-nanning-41",
+      "static-nanning-12"
+    ],
+    "response_sha256": "9ecdfa2653c0f1721fe7ad0a1a73245052e0ec7e3020945e41d9a679f42b9e46"
+  },
+  "k10_seed1:B_04": {
+    "comparison": "data/results/R15_sensitivity/k10_seed1/comparison_run1.json",
+    "comparison_sha256": "02329a7595b634d39133911f62c04b17a13feb5894cd8f543b854571611f87e3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k10_seed1.json",
+    "forecasts_sha256": "1243bc2f0ef92cddb325f6209609316fc1556001144a6bffbe7e7078531ff3be",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202610",
+      "forecast-北海市-202610",
+      "forecast-南宁市-202610",
+      "static-nanning-16",
+      "static-guilin-44",
+      "static-nanning-41"
+    ],
+    "response_sha256": "ca10ad018d7876a3797e52d96f8a9e05c9dc433a8e94d619ec0cdb14abc0c8b1"
+  },
+  "k10_seed1:B_05": {
+    "comparison": "data/results/R15_sensitivity/k10_seed1/comparison_run1.json",
+    "comparison_sha256": "02329a7595b634d39133911f62c04b17a13feb5894cd8f543b854571611f87e3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k10_seed1.json",
+    "forecasts_sha256": "1243bc2f0ef92cddb325f6209609316fc1556001144a6bffbe7e7078531ff3be",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-桂林市-202607",
+      "forecast-北海市-202608",
+      "static-guilin-54",
+      "static-beihai-36",
+      "static-beihai-09"
+    ],
+    "response_sha256": "e034e5e67d02ea1c1b6a5e5a65a32734e06a755259cb2b424b9e613f018f221a"
+  },
+  "k10_seed1:B_06": {
+    "comparison": "data/results/R15_sensitivity/k10_seed1/comparison_run1.json",
+    "comparison_sha256": "02329a7595b634d39133911f62c04b17a13feb5894cd8f543b854571611f87e3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k10_seed1.json",
+    "forecasts_sha256": "1243bc2f0ef92cddb325f6209609316fc1556001144a6bffbe7e7078531ff3be",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202603",
+      "forecast-北海市-202603",
+      "forecast-南宁市-202603",
+      "static-nanning-51",
+      "static-nanning-41",
+      "static-guilin-56"
+    ],
+    "response_sha256": "3fcf20da636236809e3f5723e26eff1b7ad8ecd1943fd18b398502dd69e9f037"
+  },
+  "k10_seed1:B_07": {
+    "comparison": "data/results/R15_sensitivity/k10_seed1/comparison_run1.json",
+    "comparison_sha256": "02329a7595b634d39133911f62c04b17a13feb5894cd8f543b854571611f87e3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k10_seed1.json",
+    "forecasts_sha256": "1243bc2f0ef92cddb325f6209609316fc1556001144a6bffbe7e7078531ff3be",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202603",
+      "forecast-北海市-202603",
+      "forecast-南宁市-202603",
+      "static-guilin-44",
+      "static-guilin-53",
+      "static-nanning-41"
+    ],
+    "response_sha256": "05bd0b43fa77e3adaf7dfd7f30b0e1f65b31c0f99faea2d9d062d14050375a4c"
+  },
+  "k10_seed1:B_08": {
+    "comparison": "data/results/R15_sensitivity/k10_seed1/comparison_run1.json",
+    "comparison_sha256": "02329a7595b634d39133911f62c04b17a13feb5894cd8f543b854571611f87e3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k10_seed1.json",
+    "forecasts_sha256": "1243bc2f0ef92cddb325f6209609316fc1556001144a6bffbe7e7078531ff3be",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202605",
+      "forecast-北海市-202605",
+      "forecast-北海市-202604",
+      "static-beihai-36",
+      "static-beihai-44",
+      "static-beihai-19"
+    ],
+    "response_sha256": "244c87fe9700d033749b0efe83f893f3240c554ded353df074bc199d13b9086b"
+  },
+  "k10_seed1:B_10": {
+    "comparison": "data/results/R15_sensitivity/k10_seed1/comparison_run1.json",
+    "comparison_sha256": "02329a7595b634d39133911f62c04b17a13feb5894cd8f543b854571611f87e3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k10_seed1.json",
+    "forecasts_sha256": "1243bc2f0ef92cddb325f6209609316fc1556001144a6bffbe7e7078531ff3be",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-桂林市-202611",
+      "forecast-南宁市-202608",
+      "static-nanning-12",
+      "static-nanning-35",
+      "static-nanning-51"
+    ],
+    "response_sha256": "0c933cd53c5dac28210c6dadd43f0fc8f2e86043f5c93a6365d78bd2a85927c5"
+  },
+  "k10_seed1:B_13": {
+    "comparison": "data/results/R15_sensitivity/k10_seed1/comparison_run1.json",
+    "comparison_sha256": "02329a7595b634d39133911f62c04b17a13feb5894cd8f543b854571611f87e3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k10_seed1.json",
+    "forecasts_sha256": "1243bc2f0ef92cddb325f6209609316fc1556001144a6bffbe7e7078531ff3be",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202604",
+      "forecast-北海市-202603",
+      "forecast-南宁市-202603",
+      "static-nanning-51",
+      "static-nanning-41",
+      "static-beihai-09"
+    ],
+    "response_sha256": "46b2eaca46e1a4cc792ed2198a0d26d0517c720b25a8ff70417fb2643f5a9f62"
+  },
+  "k10_seed1:B_15": {
+    "comparison": "data/results/R15_sensitivity/k10_seed1/comparison_run1.json",
+    "comparison_sha256": "02329a7595b634d39133911f62c04b17a13feb5894cd8f543b854571611f87e3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k10_seed1.json",
+    "forecasts_sha256": "1243bc2f0ef92cddb325f6209609316fc1556001144a6bffbe7e7078531ff3be",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202604",
+      "forecast-桂林市-202603",
+      "forecast-南宁市-202603",
+      "static-nanning-48",
+      "static-nanning-51",
+      "static-nanning-35"
+    ],
+    "response_sha256": "df297f5bd5baf418cacb4694a2043c9afd2c74fd94020ce21a8223d1d7c60a29"
+  },
+  "k10_seed1:B_17": {
+    "comparison": "data/results/R15_sensitivity/k10_seed1/comparison_run1.json",
+    "comparison_sha256": "02329a7595b634d39133911f62c04b17a13feb5894cd8f543b854571611f87e3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k10_seed1.json",
+    "forecasts_sha256": "1243bc2f0ef92cddb325f6209609316fc1556001144a6bffbe7e7078531ff3be",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202611",
+      "forecast-桂林市-202606",
+      "forecast-南宁市-202603",
+      "static-nanning-35",
+      "static-nanning-51",
+      "static-nanning-12"
+    ],
+    "response_sha256": "22d95d944a6e1f97149053c3209fb0110a2df53f474c00497c28c70e63fba01f"
+  },
+  "k10_seed1:B_18": {
+    "comparison": "data/results/R15_sensitivity/k10_seed1/comparison_run1.json",
+    "comparison_sha256": "02329a7595b634d39133911f62c04b17a13feb5894cd8f543b854571611f87e3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k10_seed1.json",
+    "forecasts_sha256": "1243bc2f0ef92cddb325f6209609316fc1556001144a6bffbe7e7078531ff3be",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202602",
+      "forecast-桂林市-202603",
+      "forecast-南宁市-202603",
+      "static-nanning-41",
+      "static-nanning-48",
+      "static-nanning-51"
+    ],
+    "response_sha256": "b6bfe0df64aed2a6a28c57da5ef877860c5ba968ca7a5191ae6b87479558d764"
+  },
+  "k10_seed1:B_22": {
+    "comparison": "data/results/R15_sensitivity/k10_seed1/comparison_run1.json",
+    "comparison_sha256": "02329a7595b634d39133911f62c04b17a13feb5894cd8f543b854571611f87e3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k10_seed1.json",
+    "forecasts_sha256": "1243bc2f0ef92cddb325f6209609316fc1556001144a6bffbe7e7078531ff3be",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-桂林市-202607",
+      "forecast-北海市-202603",
+      "static-guilin-53",
+      "static-guilin-54",
+      "static-beihai-36"
+    ],
+    "response_sha256": "83affe52eba07d60560b737a71e0d2cc081c54a3b9ca347c9a8f0e7322945ace"
+  },
+  "k10_seed1:B_23": {
+    "comparison": "data/results/R15_sensitivity/k10_seed1/comparison_run1.json",
+    "comparison_sha256": "02329a7595b634d39133911f62c04b17a13feb5894cd8f543b854571611f87e3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k10_seed1.json",
+    "forecasts_sha256": "1243bc2f0ef92cddb325f6209609316fc1556001144a6bffbe7e7078531ff3be",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202604",
+      "forecast-桂林市-202603",
+      "forecast-北海市-202603",
+      "static-beihai-36",
+      "static-beihai-09",
+      "static-guilin-53"
+    ],
+    "response_sha256": "058e1f407dba7cb20155bff32cf11b8ea04aed8d4f4e06fb3486f9c1ffe26afc"
+  },
+  "k10_seed1:C_02": {
+    "comparison": "data/results/R15_sensitivity/k10_seed1/comparison_run1.json",
+    "comparison_sha256": "02329a7595b634d39133911f62c04b17a13feb5894cd8f543b854571611f87e3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k10_seed1.json",
+    "forecasts_sha256": "1243bc2f0ef92cddb325f6209609316fc1556001144a6bffbe7e7078531ff3be",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202607",
+      "forecast-北海市-202608",
+      "forecast-北海市-202606",
+      "static-beihai-49",
+      "static-beihai-36",
+      "static-beihai-13"
+    ],
+    "response_sha256": "365f9d60c4224f61da9e600f9713381585c7612672c4a6411623cb942cb938fe"
+  },
+  "k10_seed1:C_08": {
+    "comparison": "data/results/R15_sensitivity/k10_seed1/comparison_run1.json",
+    "comparison_sha256": "02329a7595b634d39133911f62c04b17a13feb5894cd8f543b854571611f87e3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k10_seed1.json",
+    "forecasts_sha256": "1243bc2f0ef92cddb325f6209609316fc1556001144a6bffbe7e7078531ff3be",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202608",
+      "forecast-北海市-202607",
+      "forecast-北海市-202610",
+      "static-beihai-49",
+      "static-beihai-45",
+      "static-beihai-36"
+    ],
+    "response_sha256": "63580d33b01b570f07066d63a0e65ed419e4d244f01f16227e129e6c7865b5c4"
+  },
+  "k10_seed1:C_11": {
+    "comparison": "data/results/R15_sensitivity/k10_seed1/comparison_run1.json",
+    "comparison_sha256": "02329a7595b634d39133911f62c04b17a13feb5894cd8f543b854571611f87e3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k10_seed1.json",
+    "forecasts_sha256": "1243bc2f0ef92cddb325f6209609316fc1556001144a6bffbe7e7078531ff3be",
+    "retrieved_doc_ids": [
+      "forecast-南宁市-202606",
+      "forecast-南宁市-202609",
+      "forecast-南宁市-202604",
+      "static-nanning-41",
+      "static-nanning-50",
+      "static-nanning-51"
+    ],
+    "response_sha256": "c0a2fc654a9a28cea95c70173396e411e3a679f35f8314a159381caffe7ff927"
+  },
+  "k10_seed1:C_12": {
+    "comparison": "data/results/R15_sensitivity/k10_seed1/comparison_run1.json",
+    "comparison_sha256": "02329a7595b634d39133911f62c04b17a13feb5894cd8f543b854571611f87e3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k10_seed1.json",
+    "forecasts_sha256": "1243bc2f0ef92cddb325f6209609316fc1556001144a6bffbe7e7078531ff3be",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-桂林市-202610",
+      "forecast-桂林市-202609",
+      "static-guilin-54",
+      "static-guilin-57",
+      "static-guilin-53"
+    ],
+    "response_sha256": "82c0c460417f6da83750b2f57c7d560b965c1e9600d9570afe73dd63ddd54906"
+  },
+  "k10_seed1:C_13": {
+    "comparison": "data/results/R15_sensitivity/k10_seed1/comparison_run1.json",
+    "comparison_sha256": "02329a7595b634d39133911f62c04b17a13feb5894cd8f543b854571611f87e3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k10_seed1.json",
+    "forecasts_sha256": "1243bc2f0ef92cddb325f6209609316fc1556001144a6bffbe7e7078531ff3be",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202608",
+      "forecast-北海市-202606",
+      "forecast-北海市-202607",
+      "static-beihai-45",
+      "static-beihai-49",
+      "static-beihai-01"
+    ],
+    "response_sha256": "1637c0c3584347f4f61a11e6db75e24570e15a23b7952f75a1b839eef2bf21d6"
+  },
+  "k10_seed1:C_15": {
+    "comparison": "data/results/R15_sensitivity/k10_seed1/comparison_run1.json",
+    "comparison_sha256": "02329a7595b634d39133911f62c04b17a13feb5894cd8f543b854571611f87e3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k10_seed1.json",
+    "forecasts_sha256": "1243bc2f0ef92cddb325f6209609316fc1556001144a6bffbe7e7078531ff3be",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202607",
+      "forecast-北海市-202608",
+      "forecast-北海市-202603",
+      "static-beihai-49",
+      "static-beihai-36",
+      "static-beihai-09"
+    ],
+    "response_sha256": "bbfb6bee59c7fb7543fefc2ec7068039edd0ea4d3225ff149d1d8303bb8ee006"
+  },
+  "k10_seed1:C_17": {
+    "comparison": "data/results/R15_sensitivity/k10_seed1/comparison_run1.json",
+    "comparison_sha256": "02329a7595b634d39133911f62c04b17a13feb5894cd8f543b854571611f87e3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k10_seed1.json",
+    "forecasts_sha256": "1243bc2f0ef92cddb325f6209609316fc1556001144a6bffbe7e7078531ff3be",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202607",
+      "forecast-北海市-202608",
+      "forecast-北海市-202601",
+      "static-beihai-02",
+      "static-beihai-38",
+      "static-beihai-45"
+    ],
+    "response_sha256": "562d81703fd6597bcb366d6d8e76d15bb5bf56257946ef963f34b5cb0d8e408c"
+  },
+  "k10_seed1:C_18": {
+    "comparison": "data/results/R15_sensitivity/k10_seed1/comparison_run1.json",
+    "comparison_sha256": "02329a7595b634d39133911f62c04b17a13feb5894cd8f543b854571611f87e3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k10_seed1.json",
+    "forecasts_sha256": "1243bc2f0ef92cddb325f6209609316fc1556001144a6bffbe7e7078531ff3be",
+    "retrieved_doc_ids": [
+      "forecast-南宁市-202606",
+      "forecast-南宁市-202609",
+      "forecast-南宁市-202611",
+      "static-nanning-51",
+      "static-nanning-41",
+      "static-nanning-50"
+    ],
+    "response_sha256": "a5ef0bc4daf9b52726508f5a7e6bbd6c0ce41660598ae9faf801c1af7faa2ca8"
+  },
+  "k10_seed1:C_19": {
+    "comparison": "data/results/R15_sensitivity/k10_seed1/comparison_run1.json",
+    "comparison_sha256": "02329a7595b634d39133911f62c04b17a13feb5894cd8f543b854571611f87e3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k10_seed1.json",
+    "forecasts_sha256": "1243bc2f0ef92cddb325f6209609316fc1556001144a6bffbe7e7078531ff3be",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202604",
+      "forecast-桂林市-202605",
+      "forecast-桂林市-202608",
+      "static-guilin-53",
+      "static-guilin-56",
+      "static-guilin-57"
+    ],
+    "response_sha256": "92c445aad94a8ecc4ebaef6e2e619785a538198d3150b82b36b492bc99b6b1e5"
+  },
+  "k30_seed1:B_03": {
+    "comparison": "data/results/R15_sensitivity/k30_seed1/comparison_run1.json",
+    "comparison_sha256": "a63704d13b6c175506d755104f845750d4315f5c60b7c206b2a5bff3ac56077e",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k30_seed1.json",
+    "forecasts_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202603",
+      "forecast-桂林市-202604",
+      "forecast-南宁市-202604",
+      "static-nanning-51",
+      "static-nanning-41",
+      "static-nanning-12"
+    ],
+    "response_sha256": "201394311c5e1e718b2f05e7e10659c4b98b0f0d6e3c5ccce85031b5c589a8da"
+  },
+  "k30_seed1:B_04": {
+    "comparison": "data/results/R15_sensitivity/k30_seed1/comparison_run1.json",
+    "comparison_sha256": "a63704d13b6c175506d755104f845750d4315f5c60b7c206b2a5bff3ac56077e",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k30_seed1.json",
+    "forecasts_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202610",
+      "forecast-北海市-202610",
+      "forecast-南宁市-202610",
+      "static-nanning-16",
+      "static-guilin-44",
+      "static-nanning-41"
+    ],
+    "response_sha256": "ef88985a7619b150ad8d64ffd044e0c728c29f224cdbd273d75cfeb5e3076f7c"
+  },
+  "k30_seed1:B_05": {
+    "comparison": "data/results/R15_sensitivity/k30_seed1/comparison_run1.json",
+    "comparison_sha256": "a63704d13b6c175506d755104f845750d4315f5c60b7c206b2a5bff3ac56077e",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k30_seed1.json",
+    "forecasts_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-桂林市-202607",
+      "forecast-北海市-202608",
+      "static-guilin-54",
+      "static-beihai-36",
+      "static-beihai-09"
+    ],
+    "response_sha256": "12795ee7015c7272bc9dbcd6df3db003ce68b0cfc0d67946b344ffe877aaee17"
+  },
+  "k30_seed1:B_06": {
+    "comparison": "data/results/R15_sensitivity/k30_seed1/comparison_run1.json",
+    "comparison_sha256": "a63704d13b6c175506d755104f845750d4315f5c60b7c206b2a5bff3ac56077e",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k30_seed1.json",
+    "forecasts_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202603",
+      "forecast-北海市-202603",
+      "forecast-南宁市-202603",
+      "static-nanning-51",
+      "static-nanning-41",
+      "static-guilin-56"
+    ],
+    "response_sha256": "df179e6bc12343f210d31015fa5d974dca660181e9916e48bad84d80d10162aa"
+  },
+  "k30_seed1:B_07": {
+    "comparison": "data/results/R15_sensitivity/k30_seed1/comparison_run1.json",
+    "comparison_sha256": "a63704d13b6c175506d755104f845750d4315f5c60b7c206b2a5bff3ac56077e",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k30_seed1.json",
+    "forecasts_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202603",
+      "forecast-北海市-202603",
+      "forecast-南宁市-202603",
+      "static-guilin-44",
+      "static-guilin-53",
+      "static-nanning-41"
+    ],
+    "response_sha256": "1542a634d9bc6f22e59ce4e97dece4b994774846514ad398c393e2d4b1e90559"
+  },
+  "k30_seed1:B_08": {
+    "comparison": "data/results/R15_sensitivity/k30_seed1/comparison_run1.json",
+    "comparison_sha256": "a63704d13b6c175506d755104f845750d4315f5c60b7c206b2a5bff3ac56077e",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k30_seed1.json",
+    "forecasts_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202605",
+      "forecast-北海市-202605",
+      "forecast-北海市-202604",
+      "static-beihai-36",
+      "static-beihai-44",
+      "static-beihai-19"
+    ],
+    "response_sha256": "75a64a6f098e08f0267a5a1bb24d5f8e1efb1791fcf821171dd92f50930d20f5"
+  },
+  "k30_seed1:B_10": {
+    "comparison": "data/results/R15_sensitivity/k30_seed1/comparison_run1.json",
+    "comparison_sha256": "a63704d13b6c175506d755104f845750d4315f5c60b7c206b2a5bff3ac56077e",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k30_seed1.json",
+    "forecasts_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-南宁市-202603",
+      "forecast-南宁市-202608",
+      "static-nanning-12",
+      "static-nanning-35",
+      "static-nanning-51"
+    ],
+    "response_sha256": "025d54b70bdcf985ca68862b6e3ffcd405da1ef08fa0518a8cbf83636b5212f4"
+  },
+  "k30_seed1:B_13": {
+    "comparison": "data/results/R15_sensitivity/k30_seed1/comparison_run1.json",
+    "comparison_sha256": "a63704d13b6c175506d755104f845750d4315f5c60b7c206b2a5bff3ac56077e",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k30_seed1.json",
+    "forecasts_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202607",
+      "forecast-北海市-202603",
+      "forecast-南宁市-202608",
+      "static-nanning-51",
+      "static-nanning-41",
+      "static-beihai-09"
+    ],
+    "response_sha256": "ce1f73210e4bd0b6ec2afecfaab1c2864f968a0742d70163b855ede63a114ad4"
+  },
+  "k30_seed1:B_15": {
+    "comparison": "data/results/R15_sensitivity/k30_seed1/comparison_run1.json",
+    "comparison_sha256": "a63704d13b6c175506d755104f845750d4315f5c60b7c206b2a5bff3ac56077e",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k30_seed1.json",
+    "forecasts_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202604",
+      "forecast-桂林市-202603",
+      "forecast-南宁市-202603",
+      "static-nanning-48",
+      "static-nanning-51",
+      "static-nanning-35"
+    ],
+    "response_sha256": "ef98f2007e47256c836b29a41fc8bbc830297d9f1636f8b82982529404e38861"
+  },
+  "k30_seed1:B_17": {
+    "comparison": "data/results/R15_sensitivity/k30_seed1/comparison_run1.json",
+    "comparison_sha256": "a63704d13b6c175506d755104f845750d4315f5c60b7c206b2a5bff3ac56077e",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k30_seed1.json",
+    "forecasts_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202610",
+      "forecast-桂林市-202609",
+      "forecast-南宁市-202603",
+      "static-nanning-35",
+      "static-nanning-51",
+      "static-nanning-12"
+    ],
+    "response_sha256": "163bc1331d572648dbd7dedf4ec2214ed8386519df955223eeb789eacfee12fd"
+  },
+  "k30_seed1:B_18": {
+    "comparison": "data/results/R15_sensitivity/k30_seed1/comparison_run1.json",
+    "comparison_sha256": "a63704d13b6c175506d755104f845750d4315f5c60b7c206b2a5bff3ac56077e",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k30_seed1.json",
+    "forecasts_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202602",
+      "forecast-南宁市-202603",
+      "forecast-南宁市-202602",
+      "static-nanning-41",
+      "static-nanning-48",
+      "static-nanning-51"
+    ],
+    "response_sha256": "d3061e1684ffeab1a92ed5bfa028ac549eee933245684ef2dfd067cdcf0640af"
+  },
+  "k30_seed1:B_22": {
+    "comparison": "data/results/R15_sensitivity/k30_seed1/comparison_run1.json",
+    "comparison_sha256": "a63704d13b6c175506d755104f845750d4315f5c60b7c206b2a5bff3ac56077e",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k30_seed1.json",
+    "forecasts_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-桂林市-202607",
+      "forecast-北海市-202603",
+      "static-guilin-53",
+      "static-guilin-54",
+      "static-beihai-36"
+    ],
+    "response_sha256": "02d8d3811eb25e98600b17d9d6c5686486b3d55eb589cd976fb8850358118bc1"
+  },
+  "k30_seed1:B_23": {
+    "comparison": "data/results/R15_sensitivity/k30_seed1/comparison_run1.json",
+    "comparison_sha256": "a63704d13b6c175506d755104f845750d4315f5c60b7c206b2a5bff3ac56077e",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k30_seed1.json",
+    "forecasts_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202604",
+      "forecast-桂林市-202603",
+      "forecast-北海市-202603",
+      "static-beihai-36",
+      "static-beihai-09",
+      "static-guilin-53"
+    ],
+    "response_sha256": "4a912fe0e701bd368bc0a5a4351a294bb9fbfee15c845c932a6db5ad54b1cdfb"
+  },
+  "k30_seed1:C_02": {
+    "comparison": "data/results/R15_sensitivity/k30_seed1/comparison_run1.json",
+    "comparison_sha256": "a63704d13b6c175506d755104f845750d4315f5c60b7c206b2a5bff3ac56077e",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k30_seed1.json",
+    "forecasts_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202607",
+      "forecast-北海市-202608",
+      "forecast-北海市-202606",
+      "static-beihai-49",
+      "static-beihai-36",
+      "static-beihai-13"
+    ],
+    "response_sha256": "7e3c3f2e13023eed85c91de529388b355600d7e85cd69690c4264316021d28ca"
+  },
+  "k30_seed1:C_08": {
+    "comparison": "data/results/R15_sensitivity/k30_seed1/comparison_run1.json",
+    "comparison_sha256": "a63704d13b6c175506d755104f845750d4315f5c60b7c206b2a5bff3ac56077e",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k30_seed1.json",
+    "forecasts_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202608",
+      "forecast-北海市-202607",
+      "forecast-北海市-202610",
+      "static-beihai-49",
+      "static-beihai-45",
+      "static-beihai-36"
+    ],
+    "response_sha256": "1b991a856d27ac2fcd8e4a6370e1f3d5f305df3f6a796aca9decbc459ff1b411"
+  },
+  "k30_seed1:C_11": {
+    "comparison": "data/results/R15_sensitivity/k30_seed1/comparison_run1.json",
+    "comparison_sha256": "a63704d13b6c175506d755104f845750d4315f5c60b7c206b2a5bff3ac56077e",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k30_seed1.json",
+    "forecasts_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+    "retrieved_doc_ids": [
+      "forecast-南宁市-202609",
+      "forecast-南宁市-202608",
+      "forecast-南宁市-202611",
+      "static-nanning-41",
+      "static-nanning-50",
+      "static-nanning-51"
+    ],
+    "response_sha256": "11094216ad822817edbaab3330c02f4594a1d635e87631ba12c619d2a549375c"
+  },
+  "k30_seed1:C_12": {
+    "comparison": "data/results/R15_sensitivity/k30_seed1/comparison_run1.json",
+    "comparison_sha256": "a63704d13b6c175506d755104f845750d4315f5c60b7c206b2a5bff3ac56077e",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k30_seed1.json",
+    "forecasts_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-桂林市-202610",
+      "forecast-桂林市-202609",
+      "static-guilin-54",
+      "static-guilin-57",
+      "static-guilin-53"
+    ],
+    "response_sha256": "d3683b0b20cbbf6c2aa01eefc7ad266ab079772b4e587d1c5c113b13571d3183"
+  },
+  "k30_seed1:C_13": {
+    "comparison": "data/results/R15_sensitivity/k30_seed1/comparison_run1.json",
+    "comparison_sha256": "a63704d13b6c175506d755104f845750d4315f5c60b7c206b2a5bff3ac56077e",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k30_seed1.json",
+    "forecasts_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202606",
+      "forecast-北海市-202607",
+      "forecast-北海市-202608",
+      "static-beihai-45",
+      "static-beihai-49",
+      "static-beihai-01"
+    ],
+    "response_sha256": "321b678641ad9f831fa02299e86772ff7b03b365eb2f3a4ec85edb73ef9ec1f4"
+  },
+  "k30_seed1:C_15": {
+    "comparison": "data/results/R15_sensitivity/k30_seed1/comparison_run1.json",
+    "comparison_sha256": "a63704d13b6c175506d755104f845750d4315f5c60b7c206b2a5bff3ac56077e",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k30_seed1.json",
+    "forecasts_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202603",
+      "forecast-北海市-202607",
+      "forecast-北海市-202608",
+      "static-beihai-49",
+      "static-beihai-36",
+      "static-beihai-09"
+    ],
+    "response_sha256": "8f842f5b11b00e1a984ee24117b632cb6912f325f39e99c00f77b7516e782a78"
+  },
+  "k30_seed1:C_17": {
+    "comparison": "data/results/R15_sensitivity/k30_seed1/comparison_run1.json",
+    "comparison_sha256": "a63704d13b6c175506d755104f845750d4315f5c60b7c206b2a5bff3ac56077e",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k30_seed1.json",
+    "forecasts_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202607",
+      "forecast-北海市-202608",
+      "forecast-北海市-202605",
+      "static-beihai-02",
+      "static-beihai-38",
+      "static-beihai-45"
+    ],
+    "response_sha256": "1a1e96f98107a48f75c0563b779cfc091d05a3e1c1647ff69767d88218179dca"
+  },
+  "k30_seed1:C_18": {
+    "comparison": "data/results/R15_sensitivity/k30_seed1/comparison_run1.json",
+    "comparison_sha256": "a63704d13b6c175506d755104f845750d4315f5c60b7c206b2a5bff3ac56077e",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k30_seed1.json",
+    "forecasts_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+    "retrieved_doc_ids": [
+      "forecast-南宁市-202601",
+      "forecast-南宁市-202609",
+      "forecast-南宁市-202603",
+      "static-nanning-51",
+      "static-nanning-41",
+      "static-nanning-50"
+    ],
+    "response_sha256": "1776e542417675fe4091699ac3d6277f2d2f4d2170321637347febcf784fe2a7"
+  },
+  "k30_seed1:C_19": {
+    "comparison": "data/results/R15_sensitivity/k30_seed1/comparison_run1.json",
+    "comparison_sha256": "a63704d13b6c175506d755104f845750d4315f5c60b7c206b2a5bff3ac56077e",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k30_seed1.json",
+    "forecasts_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202604",
+      "forecast-桂林市-202607",
+      "forecast-桂林市-202605",
+      "static-guilin-53",
+      "static-guilin-56",
+      "static-guilin-57"
+    ],
+    "response_sha256": "c0e6e851ce9ad1bc24b1cb9fa90dbf496443bac69dc842a343390b6266116c4c"
+  },
+  "k70_seed1:B_03": {
+    "comparison": "data/results/R15_sensitivity/k70_seed1/comparison_run1.json",
+    "comparison_sha256": "10a71f8cbd6f87e6a505e81f9c4cb48b63ccf11dfbb00efeb846a6bc95f163f3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k70_seed1.json",
+    "forecasts_sha256": "dc13a6c2fce71a55e23a3c091168e27c334ed86078ce0566826e303f9a5461a7",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202603",
+      "forecast-桂林市-202604",
+      "forecast-南宁市-202604",
+      "static-nanning-51",
+      "static-nanning-41",
+      "static-nanning-12"
+    ],
+    "response_sha256": "6790bbcd9f8cf172a524efc531f8b172b648d6d1f61c112e9ed9057b1fe53bcb"
+  },
+  "k70_seed1:B_04": {
+    "comparison": "data/results/R15_sensitivity/k70_seed1/comparison_run1.json",
+    "comparison_sha256": "10a71f8cbd6f87e6a505e81f9c4cb48b63ccf11dfbb00efeb846a6bc95f163f3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k70_seed1.json",
+    "forecasts_sha256": "dc13a6c2fce71a55e23a3c091168e27c334ed86078ce0566826e303f9a5461a7",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202610",
+      "forecast-北海市-202610",
+      "forecast-南宁市-202610",
+      "static-nanning-16",
+      "static-guilin-44",
+      "static-nanning-41"
+    ],
+    "response_sha256": "bb294193ccc482d44d14b5311d56124f86a524862cb7bd3afabcfdc39f6c73c6"
+  },
+  "k70_seed1:B_05": {
+    "comparison": "data/results/R15_sensitivity/k70_seed1/comparison_run1.json",
+    "comparison_sha256": "10a71f8cbd6f87e6a505e81f9c4cb48b63ccf11dfbb00efeb846a6bc95f163f3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k70_seed1.json",
+    "forecasts_sha256": "dc13a6c2fce71a55e23a3c091168e27c334ed86078ce0566826e303f9a5461a7",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-桂林市-202607",
+      "forecast-北海市-202608",
+      "static-guilin-54",
+      "static-beihai-36",
+      "static-beihai-09"
+    ],
+    "response_sha256": "076a6cc7219695c416b2416aaa878d7ae7237eee83632c112eeb7ca2959a1afb"
+  },
+  "k70_seed1:B_06": {
+    "comparison": "data/results/R15_sensitivity/k70_seed1/comparison_run1.json",
+    "comparison_sha256": "10a71f8cbd6f87e6a505e81f9c4cb48b63ccf11dfbb00efeb846a6bc95f163f3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k70_seed1.json",
+    "forecasts_sha256": "dc13a6c2fce71a55e23a3c091168e27c334ed86078ce0566826e303f9a5461a7",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202603",
+      "forecast-北海市-202603",
+      "forecast-南宁市-202603",
+      "static-nanning-51",
+      "static-nanning-41",
+      "static-guilin-56"
+    ],
+    "response_sha256": "496c2610e4601f68a72534a8bf3b8af5db28cb9a2b888d878a044994ac645afc"
+  },
+  "k70_seed1:B_07": {
+    "comparison": "data/results/R15_sensitivity/k70_seed1/comparison_run1.json",
+    "comparison_sha256": "10a71f8cbd6f87e6a505e81f9c4cb48b63ccf11dfbb00efeb846a6bc95f163f3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k70_seed1.json",
+    "forecasts_sha256": "dc13a6c2fce71a55e23a3c091168e27c334ed86078ce0566826e303f9a5461a7",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202603",
+      "forecast-北海市-202603",
+      "forecast-南宁市-202603",
+      "static-guilin-44",
+      "static-guilin-53",
+      "static-nanning-41"
+    ],
+    "response_sha256": "b9cb0855031d9b219db67788fcfe8403fdc5779acb6ccb6e16fca00d48f690d8"
+  },
+  "k70_seed1:B_08": {
+    "comparison": "data/results/R15_sensitivity/k70_seed1/comparison_run1.json",
+    "comparison_sha256": "10a71f8cbd6f87e6a505e81f9c4cb48b63ccf11dfbb00efeb846a6bc95f163f3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k70_seed1.json",
+    "forecasts_sha256": "dc13a6c2fce71a55e23a3c091168e27c334ed86078ce0566826e303f9a5461a7",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202605",
+      "forecast-北海市-202605",
+      "forecast-北海市-202604",
+      "static-beihai-36",
+      "static-beihai-44",
+      "static-beihai-19"
+    ],
+    "response_sha256": "3dd6629c7ce79dc4935090fc039575136c8a2d9302b90b87720e418a08f18e93"
+  },
+  "k70_seed1:B_10": {
+    "comparison": "data/results/R15_sensitivity/k70_seed1/comparison_run1.json",
+    "comparison_sha256": "10a71f8cbd6f87e6a505e81f9c4cb48b63ccf11dfbb00efeb846a6bc95f163f3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k70_seed1.json",
+    "forecasts_sha256": "dc13a6c2fce71a55e23a3c091168e27c334ed86078ce0566826e303f9a5461a7",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-桂林市-202607",
+      "forecast-南宁市-202608",
+      "static-nanning-12",
+      "static-nanning-35",
+      "static-nanning-51"
+    ],
+    "response_sha256": "097b954dc7e23bfecfec77e7077baecdf289cf17dd22523084e1773f326db599"
+  },
+  "k70_seed1:B_13": {
+    "comparison": "data/results/R15_sensitivity/k70_seed1/comparison_run1.json",
+    "comparison_sha256": "10a71f8cbd6f87e6a505e81f9c4cb48b63ccf11dfbb00efeb846a6bc95f163f3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k70_seed1.json",
+    "forecasts_sha256": "dc13a6c2fce71a55e23a3c091168e27c334ed86078ce0566826e303f9a5461a7",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-北海市-202603",
+      "forecast-南宁市-202608",
+      "static-nanning-51",
+      "static-nanning-41",
+      "static-beihai-09"
+    ],
+    "response_sha256": "341f2db95d35510589cdcf97f94c95d0ad80cca2b903e521f9c62557254f8227"
+  },
+  "k70_seed1:B_15": {
+    "comparison": "data/results/R15_sensitivity/k70_seed1/comparison_run1.json",
+    "comparison_sha256": "10a71f8cbd6f87e6a505e81f9c4cb48b63ccf11dfbb00efeb846a6bc95f163f3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k70_seed1.json",
+    "forecasts_sha256": "dc13a6c2fce71a55e23a3c091168e27c334ed86078ce0566826e303f9a5461a7",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202604",
+      "forecast-桂林市-202608",
+      "forecast-南宁市-202603",
+      "static-nanning-48",
+      "static-nanning-51",
+      "static-nanning-35"
+    ],
+    "response_sha256": "3ce5b65593ab5cc6549d1bfa605aa46cc7f6872ee19ccd160a86c4229500caea"
+  },
+  "k70_seed1:B_17": {
+    "comparison": "data/results/R15_sensitivity/k70_seed1/comparison_run1.json",
+    "comparison_sha256": "10a71f8cbd6f87e6a505e81f9c4cb48b63ccf11dfbb00efeb846a6bc95f163f3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k70_seed1.json",
+    "forecasts_sha256": "dc13a6c2fce71a55e23a3c091168e27c334ed86078ce0566826e303f9a5461a7",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-桂林市-202611",
+      "forecast-南宁市-202603",
+      "static-nanning-35",
+      "static-nanning-51",
+      "static-nanning-12"
+    ],
+    "response_sha256": "4fbbb1949892d6ba5fe8755b915661583f86c7e6a1b8cfe6069d05c272c004dd"
+  },
+  "k70_seed1:B_18": {
+    "comparison": "data/results/R15_sensitivity/k70_seed1/comparison_run1.json",
+    "comparison_sha256": "10a71f8cbd6f87e6a505e81f9c4cb48b63ccf11dfbb00efeb846a6bc95f163f3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k70_seed1.json",
+    "forecasts_sha256": "dc13a6c2fce71a55e23a3c091168e27c334ed86078ce0566826e303f9a5461a7",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202602",
+      "forecast-南宁市-202603",
+      "forecast-南宁市-202602",
+      "static-nanning-41",
+      "static-nanning-48",
+      "static-nanning-51"
+    ],
+    "response_sha256": "8af5a74f9ec61f5364d52944c942fe4cc178948e8e19b33b0cc3fd5752271c91"
+  },
+  "k70_seed1:B_22": {
+    "comparison": "data/results/R15_sensitivity/k70_seed1/comparison_run1.json",
+    "comparison_sha256": "10a71f8cbd6f87e6a505e81f9c4cb48b63ccf11dfbb00efeb846a6bc95f163f3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k70_seed1.json",
+    "forecasts_sha256": "dc13a6c2fce71a55e23a3c091168e27c334ed86078ce0566826e303f9a5461a7",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-桂林市-202607",
+      "forecast-北海市-202603",
+      "static-guilin-53",
+      "static-guilin-54",
+      "static-beihai-36"
+    ],
+    "response_sha256": "9c80b1be60af7e3d4f94edb6141a37551f27d56637a810944df1c7f7b309b96c"
+  },
+  "k70_seed1:B_23": {
+    "comparison": "data/results/R15_sensitivity/k70_seed1/comparison_run1.json",
+    "comparison_sha256": "10a71f8cbd6f87e6a505e81f9c4cb48b63ccf11dfbb00efeb846a6bc95f163f3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k70_seed1.json",
+    "forecasts_sha256": "dc13a6c2fce71a55e23a3c091168e27c334ed86078ce0566826e303f9a5461a7",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202604",
+      "forecast-桂林市-202608",
+      "forecast-北海市-202603",
+      "static-beihai-36",
+      "static-beihai-09",
+      "static-guilin-53"
+    ],
+    "response_sha256": "280b58807a86c29f78fcff4d18e0af1234577bda13a8a3c0a727ac0ff452e403"
+  },
+  "k70_seed1:C_02": {
+    "comparison": "data/results/R15_sensitivity/k70_seed1/comparison_run1.json",
+    "comparison_sha256": "10a71f8cbd6f87e6a505e81f9c4cb48b63ccf11dfbb00efeb846a6bc95f163f3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k70_seed1.json",
+    "forecasts_sha256": "dc13a6c2fce71a55e23a3c091168e27c334ed86078ce0566826e303f9a5461a7",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202608",
+      "forecast-北海市-202607",
+      "forecast-北海市-202609",
+      "static-beihai-49",
+      "static-beihai-36",
+      "static-beihai-13"
+    ],
+    "response_sha256": "1c5d9a3c0f6d071b7d318b4585abf2ee06737ae184fb448d07b460e6c49cc28a"
+  },
+  "k70_seed1:C_08": {
+    "comparison": "data/results/R15_sensitivity/k70_seed1/comparison_run1.json",
+    "comparison_sha256": "10a71f8cbd6f87e6a505e81f9c4cb48b63ccf11dfbb00efeb846a6bc95f163f3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k70_seed1.json",
+    "forecasts_sha256": "dc13a6c2fce71a55e23a3c091168e27c334ed86078ce0566826e303f9a5461a7",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202608",
+      "forecast-北海市-202609",
+      "forecast-北海市-202610",
+      "static-beihai-49",
+      "static-beihai-45",
+      "static-beihai-36"
+    ],
+    "response_sha256": "fc7b583554e6626bfb7fa6c7bfeec5df44f6cf8678b180759d4e59c7d691fb96"
+  },
+  "k70_seed1:C_11": {
+    "comparison": "data/results/R15_sensitivity/k70_seed1/comparison_run1.json",
+    "comparison_sha256": "10a71f8cbd6f87e6a505e81f9c4cb48b63ccf11dfbb00efeb846a6bc95f163f3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k70_seed1.json",
+    "forecasts_sha256": "dc13a6c2fce71a55e23a3c091168e27c334ed86078ce0566826e303f9a5461a7",
+    "retrieved_doc_ids": [
+      "forecast-南宁市-202607",
+      "forecast-南宁市-202609",
+      "forecast-南宁市-202608",
+      "static-nanning-41",
+      "static-nanning-50",
+      "static-nanning-51"
+    ],
+    "response_sha256": "aa75e76803a57c0628fb284d6955e1f873e9fc67c1d8451fbe51758031388b0c"
+  },
+  "k70_seed1:C_12": {
+    "comparison": "data/results/R15_sensitivity/k70_seed1/comparison_run1.json",
+    "comparison_sha256": "10a71f8cbd6f87e6a505e81f9c4cb48b63ccf11dfbb00efeb846a6bc95f163f3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k70_seed1.json",
+    "forecasts_sha256": "dc13a6c2fce71a55e23a3c091168e27c334ed86078ce0566826e303f9a5461a7",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202608",
+      "forecast-桂林市-202609",
+      "forecast-桂林市-202610",
+      "static-guilin-54",
+      "static-guilin-57",
+      "static-guilin-53"
+    ],
+    "response_sha256": "14974a9761a8e5292541023a33b44be8b652176ef3cc1bb53978125e7c0b293b"
+  },
+  "k70_seed1:C_13": {
+    "comparison": "data/results/R15_sensitivity/k70_seed1/comparison_run1.json",
+    "comparison_sha256": "10a71f8cbd6f87e6a505e81f9c4cb48b63ccf11dfbb00efeb846a6bc95f163f3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k70_seed1.json",
+    "forecasts_sha256": "dc13a6c2fce71a55e23a3c091168e27c334ed86078ce0566826e303f9a5461a7",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202602",
+      "forecast-北海市-202606",
+      "forecast-北海市-202608",
+      "static-beihai-45",
+      "static-beihai-49",
+      "static-beihai-01"
+    ],
+    "response_sha256": "ac6f8dcad34e3ce70bb5154f1e52c59896ba94d436501e150cbf536b0d2912f6"
+  },
+  "k70_seed1:C_15": {
+    "comparison": "data/results/R15_sensitivity/k70_seed1/comparison_run1.json",
+    "comparison_sha256": "10a71f8cbd6f87e6a505e81f9c4cb48b63ccf11dfbb00efeb846a6bc95f163f3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k70_seed1.json",
+    "forecasts_sha256": "dc13a6c2fce71a55e23a3c091168e27c334ed86078ce0566826e303f9a5461a7",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202603",
+      "forecast-北海市-202606",
+      "forecast-北海市-202612",
+      "static-beihai-49",
+      "static-beihai-36",
+      "static-beihai-09"
+    ],
+    "response_sha256": "749aa1556b1d51b118cb39c9ed49df16fc7cbcc32624da0d6a2c57c2d5c36d69"
+  },
+  "k70_seed1:C_17": {
+    "comparison": "data/results/R15_sensitivity/k70_seed1/comparison_run1.json",
+    "comparison_sha256": "10a71f8cbd6f87e6a505e81f9c4cb48b63ccf11dfbb00efeb846a6bc95f163f3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k70_seed1.json",
+    "forecasts_sha256": "dc13a6c2fce71a55e23a3c091168e27c334ed86078ce0566826e303f9a5461a7",
+    "retrieved_doc_ids": [
+      "forecast-北海市-202612",
+      "forecast-北海市-202605",
+      "forecast-北海市-202602",
+      "static-beihai-02",
+      "static-beihai-38",
+      "static-beihai-45"
+    ],
+    "response_sha256": "acab84fe5400f2f7efa995c28f20a13ac0bfe90f4278f914ac6a237540b12797"
+  },
+  "k70_seed1:C_18": {
+    "comparison": "data/results/R15_sensitivity/k70_seed1/comparison_run1.json",
+    "comparison_sha256": "10a71f8cbd6f87e6a505e81f9c4cb48b63ccf11dfbb00efeb846a6bc95f163f3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k70_seed1.json",
+    "forecasts_sha256": "dc13a6c2fce71a55e23a3c091168e27c334ed86078ce0566826e303f9a5461a7",
+    "retrieved_doc_ids": [
+      "forecast-南宁市-202609",
+      "forecast-南宁市-202602",
+      "forecast-南宁市-202607",
+      "static-nanning-51",
+      "static-nanning-41",
+      "static-nanning-50"
+    ],
+    "response_sha256": "710ce562263f00e75c983b4ef4edda07fda64032d6c2b6bb344cc5f3a8c50aa1"
+  },
+  "k70_seed1:C_19": {
+    "comparison": "data/results/R15_sensitivity/k70_seed1/comparison_run1.json",
+    "comparison_sha256": "10a71f8cbd6f87e6a505e81f9c4cb48b63ccf11dfbb00efeb846a6bc95f163f3",
+    "forecasts": "data/results/R15_sensitivity/noise_inputs/forecasts_noise_k70_seed1.json",
+    "forecasts_sha256": "dc13a6c2fce71a55e23a3c091168e27c334ed86078ce0566826e303f9a5461a7",
+    "retrieved_doc_ids": [
+      "forecast-桂林市-202607",
+      "forecast-桂林市-202604",
+      "forecast-桂林市-202611",
+      "static-guilin-53",
+      "static-guilin-56",
+      "static-guilin-57"
+    ],
+    "response_sha256": "3ddd2fb00a3e640812a9513782ee05c50f5b2ab44d0f4184ceac73b610e435c0"
+  }
+}

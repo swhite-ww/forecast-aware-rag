@@ -1,0 +1,106 @@
+{
+  "source_file": "data/results/R14_main/run1/comparison_run1.json",
+  "per_cat": {
+    "A": 8,
+    "B": 6,
+    "C": 5,
+    "D": 3,
+    "E": 5,
+    "F": 3
+  },
+  "sample_seed": 20261006,
+  "label_seed": 20261006,
+  "exclude_ids": [
+    "A_GL_03",
+    "B_04",
+    "D_01",
+    "E_02"
+  ],
+  "sampling": "分层配额抽样，种子 20261006",
+  "n_total": 30,
+  "ids_by_category": {
+    "A": [
+      "A_BH_07",
+      "A_BH_08",
+      "A_GL_06",
+      "A_GL_07",
+      "A_GL_08",
+      "A_NN_01",
+      "A_NN_09",
+      "A_NN_10"
+    ],
+    "B": [
+      "B_02",
+      "B_09",
+      "B_18",
+      "B_19",
+      "B_22",
+      "B_25"
+    ],
+    "C": [
+      "C_01",
+      "C_02",
+      "C_04",
+      "C_10",
+      "C_17"
+    ],
+    "D": [
+      "D_06",
+      "D_09",
+      "D_13"
+    ],
+    "E": [
+      "E_01",
+      "E_05",
+      "E_07",
+      "E_08",
+      "E_11"
+    ],
+    "F": [
+      "F_02",
+      "F_03",
+      "F_04"
+    ]
+  },
+  "ids": [
+    "A_BH_07",
+    "A_BH_08",
+    "A_GL_06",
+    "A_GL_07",
+    "A_GL_08",
+    "A_NN_01",
+    "A_NN_09",
+    "A_NN_10",
+    "B_02",
+    "B_09",
+    "B_18",
+    "B_19",
+    "B_22",
+    "B_25",
+    "C_01",
+    "C_02",
+    "C_04",
+    "C_10",
+    "C_17",
+    "D_06",
+    "D_09",
+    "D_13",
+    "E_01",
+    "E_05",
+    "E_07",
+    "E_08",
+    "E_11",
+    "F_02",
+    "F_03",
+    "F_04"
+  ],
+  "systems": [
+    "SystemA_PureLLM",
+    "SystemB_StaticRAG",
+    "SystemBplus_AdvancedRAG",
+    "SystemC_CA_ForecastRAG"
+  ],
+  "evaluators": 3,
+  "rubric_version": "v1.1",
+  "prompt_sha256": "3694b513b950c339fe2072d0abe0f50bcab9511444a090283e263d8fec024477"
+}

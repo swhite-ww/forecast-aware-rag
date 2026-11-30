@@ -1,0 +1,4900 @@
+{
+  "note": "检索层扫描, KB 18 条, 单次运行",
+  "timestamp": "2026-10-09T17:30:16.746882",
+  "kb_meta": {
+    "test_data": true
+  },
+  "meta": {
+    "queryset_sha256": "65fb468fd6327415e2002a002a81a5a3e438daa2d8ea834711f3eb22e2c3dbe9",
+    "kb_meta": {
+      "test_data": true
+    },
+    "models": {
+      "test_data": true,
+      "models_mocked": true
+    },
+    "rewriter": {
+      "hit": 0,
+      "miss": 116,
+      "parse_fail": 0,
+      "api_fail": 0,
+      "multi_array": 1,
+      "multi_array_records": [
+        {
+          "query": "带2岁娃去桂林阳朔，龙脊梯田到底能不能去啊？",
+          "raw": "[\"桂林阳朔亲子游适合幼儿的景点\"]  \n[\"龙脊梯田景区游览路线和特色\"]  \n[\"带小孩去龙脊梯田的玩法体验\"]"
+        }
+      ]
+    },
+    "cache_path": "/root/autodl-tmp/rag_prototype/data/results/R13_queryset_finalize/20261009T092935Z/mock/mock_query_rewrites.json",
+    "cache_sha256_before": null,
+    "cache_sha256_after": "e6e5e5302384d2c44ef9b6e69454468525fee08a83e34437b68cc7f7298bd20c"
+  },
+  "n_final": 6,
+  "n_candidates_per_query": 18,
+  "selector": {
+    "strategy": "cross_encoder",
+    "rerank_model": "mock",
+    "degraded": false
+  },
+  "summary": {
+    "n_kb": 18,
+    "n_queries": 116,
+    "n_fail": 0,
+    "n_set_equal": 84,
+    "n_set_equal_with_city": 84,
+    "n_with_city": 84,
+    "n_set_equal_no_city": 0,
+    "n_no_city": 32,
+    "n_order_equal": 0,
+    "jaccard_mean": 0.7241379310344828
+  },
+  "rows": [
+    {
+      "id": "A_GL_01",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "我打算2026年4月去桂林看油菜花, 需要做什么准备?",
+      "months": [
+        4
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "我打算2026年4月去桂林看油菜花, 需要做什么准备?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_02",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年7月带家人去桂林玩, 需要提前做什么准备?",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年7月带家人去桂林玩, 需要提前做什么准备?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_03",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年10月国庆去桂林漓江合适吗? 人会不会太多?",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年10月国庆去桂林漓江合适吗? 人会不会太多?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_05",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年12月去桂林冷不冷? 适合带老人去吗?",
+      "months": [
+        12
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年12月去桂林冷不冷? 适合带老人去吗?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_06",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年9月中下旬桂林游客多吗? 现在订酒店来得及吗?",
+      "months": [
+        9
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年9月中下旬桂林游客多吗? 现在订酒店来得及吗?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_01",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年8月想去北海避暑, 现在订酒店还来得及吗?",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年8月想去北海避暑, 现在订酒店还来得及吗?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_02",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年2月想去北海, 是旺季还是淡季?",
+      "months": [
+        2
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年2月想去北海, 是旺季还是淡季?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_04",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年3月去北海能下海游泳吗? 游客多吗?",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年3月去北海能下海游泳吗? 游客多吗?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_05",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年11月去北海性价比怎么样?",
+      "months": [
+        11
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年11月去北海性价比怎么样?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_06",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年6月底去北海合适吗? 端午假期想出游",
+      "months": [
+        6
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年6月底去北海合适吗? 端午假期想出游",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_NN_01",
+      "category": "A",
+      "city": "南宁市",
+      "type": "time_sensitive",
+      "query": "2026年3月去南宁体验三月三, 需不需要提前订票?",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年3月去南宁体验三月三, 需不需要提前订票?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-南宁市-0",
+        "mock-南宁市-1",
+        "mock-南宁市-2",
+        "mock-南宁市-3",
+        "mock-南宁市-4",
+        "mock-南宁市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_NN_03",
+      "category": "A",
+      "city": "南宁市",
+      "type": "time_sensitive",
+      "query": "2026年11月去南宁有什么活动? 是旅游旺季吗?",
+      "months": [
+        11
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年11月去南宁有什么活动? 是旅游旺季吗?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-南宁市-0",
+        "mock-南宁市-1",
+        "mock-南宁市-2",
+        "mock-南宁市-3",
+        "mock-南宁市-4",
+        "mock-南宁市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_NN_04",
+      "category": "A",
+      "city": "南宁市",
+      "type": "time_sensitive",
+      "query": "2026年5月想去南宁周末游, 当地人多不多?",
+      "months": [
+        5
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年5月想去南宁周末游, 当地人多不多?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-南宁市-0",
+        "mock-南宁市-1",
+        "mock-南宁市-2",
+        "mock-南宁市-3",
+        "mock-南宁市-4",
+        "mock-南宁市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_NN_06",
+      "category": "A",
+      "city": "南宁市",
+      "type": "time_sensitive",
+      "query": "2026年2月春节假期适合去南宁吗?",
+      "months": [
+        2
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年2月春节假期适合去南宁吗?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-南宁市-0",
+        "mock-南宁市-1",
+        "mock-南宁市-2",
+        "mock-南宁市-3",
+        "mock-南宁市-4",
+        "mock-南宁市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_07",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年中秋节到桂林，穿什么衣服合适呢？",
+      "months": [
+        9
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年中秋节到桂林，穿什么衣服合适呢？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_08",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年三月三同学一家来桂林，到处人山人海的，我该怎么带？",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年三月三同学一家来桂林，到处人山人海的，我该怎么带？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_09",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年十月末去桂林可以吗？",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年十月末去桂林可以吗？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_10",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年五月底去桂林推荐吗？",
+      "months": [
+        5
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年五月底去桂林推荐吗？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_07",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年中秋去北海三天两晚，有必要花一天时间去涠洲岛吗？当天去当天回",
+      "months": [
+        9
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年中秋去北海三天两晚，有必要花一天时间去涠洲岛吗？当天去当天回",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_08",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年三月份去北海，人多不多？",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年三月份去北海，人多不多？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_09",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年国庆节期间去北海，人会不会暴多？",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年国庆节期间去北海，人会不会暴多？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_10",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年国庆后适合去北海吗？",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年国庆后适合去北海吗？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_NN_07",
+      "category": "A",
+      "city": "南宁市",
+      "type": "time_sensitive",
+      "query": "2026年7月出发去南宁，有什么必须要带的东西？",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年7月出发去南宁，有什么必须要带的东西？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-南宁市-0",
+        "mock-南宁市-1",
+        "mock-南宁市-2",
+        "mock-南宁市-3",
+        "mock-南宁市-4",
+        "mock-南宁市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_NN_08",
+      "category": "A",
+      "city": "南宁市",
+      "type": "time_sensitive",
+      "query": "2026年中秋节去南宁，有什么推荐嘛？",
+      "months": [
+        9
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年中秋节去南宁，有什么推荐嘛？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-南宁市-0",
+        "mock-南宁市-1",
+        "mock-南宁市-2",
+        "mock-南宁市-3",
+        "mock-南宁市-4",
+        "mock-南宁市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_NN_09",
+      "category": "A",
+      "city": "南宁市",
+      "type": "time_sensitive",
+      "query": "2026年4月8号去南宁，人会不会很挤啊？",
+      "months": [
+        4
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年4月8号去南宁，人会不会很挤啊？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-南宁市-0",
+        "mock-南宁市-1",
+        "mock-南宁市-2",
+        "mock-南宁市-3",
+        "mock-南宁市-4",
+        "mock-南宁市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_11",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年1月到桂林，穿什么衣服合适呢？",
+      "months": [
+        1
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_GL_07",
+      "rewritten_queries": [
+        "2026年1月到桂林，穿什么衣服合适呢？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_12",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年六月末去桂林可以吗？",
+      "months": [
+        6
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_GL_09",
+      "rewritten_queries": [
+        "2026年六月末去桂林可以吗？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_13",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年八月底去桂林推荐吗？",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_GL_10",
+      "rewritten_queries": [
+        "2026年八月底去桂林推荐吗？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_GL_14",
+      "category": "A",
+      "city": "桂林市",
+      "type": "time_sensitive",
+      "query": "2026年11月到桂林，穿什么衣服合适呢？",
+      "months": [
+        11
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_GL_07",
+      "rewritten_queries": [
+        "2026年11月到桂林，穿什么衣服合适呢？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_11",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年一月份去北海，人多不多？",
+      "months": [
+        1
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_BH_08",
+      "rewritten_queries": [
+        "2026年一月份去北海，人多不多？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_12",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年4月去北海，人会不会暴多？",
+      "months": [
+        4
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_BH_09",
+      "rewritten_queries": [
+        "2026年4月去北海，人会不会暴多？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_13",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年5月去北海三天两晚，有必要花一天时间去涠洲岛吗？当天去当天回",
+      "months": [
+        5
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_BH_07",
+      "rewritten_queries": [
+        "2026年5月去北海三天两晚，有必要花一天时间去涠洲岛吗？当天去当天回",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_BH_14",
+      "category": "A",
+      "city": "北海市",
+      "type": "time_sensitive",
+      "query": "2026年七月份去北海，人多不多？",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_BH_08",
+      "rewritten_queries": [
+        "2026年七月份去北海，人多不多？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_NN_10",
+      "category": "A",
+      "city": "南宁市",
+      "type": "time_sensitive",
+      "query": "2026年2月出发去南宁，有什么必须要带的东西？",
+      "months": [
+        2
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_NN_07",
+      "rewritten_queries": [
+        "2026年2月出发去南宁，有什么必须要带的东西？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-南宁市-0",
+        "mock-南宁市-1",
+        "mock-南宁市-2",
+        "mock-南宁市-3",
+        "mock-南宁市-4",
+        "mock-南宁市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_NN_11",
+      "category": "A",
+      "city": "南宁市",
+      "type": "time_sensitive",
+      "query": "2026年6月去南宁，有什么推荐嘛？",
+      "months": [
+        6
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_NN_08",
+      "rewritten_queries": [
+        "2026年6月去南宁，有什么推荐嘛？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-南宁市-0",
+        "mock-南宁市-1",
+        "mock-南宁市-2",
+        "mock-南宁市-3",
+        "mock-南宁市-4",
+        "mock-南宁市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "A_NN_12",
+      "category": "A",
+      "city": "南宁市",
+      "type": "time_sensitive",
+      "query": "2026年10月8号去南宁，人会不会很挤啊？",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "A_NN_09",
+      "rewritten_queries": [
+        "2026年10月8号去南宁，人会不会很挤啊？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-南宁市-0",
+        "mock-南宁市-1",
+        "mock-南宁市-2",
+        "mock-南宁市-3",
+        "mock-南宁市-4",
+        "mock-南宁市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "B_01",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "我想在2026年7月去广西玩, 桂林和北海哪个更合适?",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "我想在2026年7月去广西玩, 桂林和北海哪个更合适?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.0
+    },
+    {
+      "id": "B_02",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年春节期间, 广西三个城市哪里最热闹?",
+      "months": [
+        2
+      ],
+      "flow_pref": "high",
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年春节期间, 广西三个城市哪里最热闹?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "b_coverage": 0.3333333333333333,
+      "bp_coverage": 0.3333333333333333
+    },
+    {
+      "id": "B_03",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年4月想去广西赏花, 桂林、南宁哪里游客少一些?",
+      "months": [
+        4
+      ],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年4月想去广西赏花, 桂林、南宁哪里游客少一些?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_04",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年10月国庆假期, 广西哪个城市相对不那么挤?",
+      "months": [
+        10
+      ],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年10月国庆假期, 广西哪个城市相对不那么挤?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "b_coverage": 0.3333333333333333,
+      "bp_coverage": 0.3333333333333333
+    },
+    {
+      "id": "B_05",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年8月暑假带孩子去广西, 桂林和北海怎么选?",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年8月暑假带孩子去广西, 桂林和北海怎么选?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.0
+    },
+    {
+      "id": "B_06",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年我想找一个广西的城市做长周末游, 哪个城市3月最合适?",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年我想找一个广西的城市做长周末游, 哪个城市3月最合适?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "b_coverage": 0.3333333333333333,
+      "bp_coverage": 0.3333333333333333
+    },
+    {
+      "id": "B_07",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年12月广西哪个城市暖和又游客少?",
+      "months": [
+        12
+      ],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年12月广西哪个城市暖和又游客少?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "b_coverage": 0.3333333333333333,
+      "bp_coverage": 0.3333333333333333
+    },
+    {
+      "id": "B_08",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年5月五一假期, 桂林和北海哪个性价比高?",
+      "months": [
+        5
+      ],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "2026年5月五一假期, 桂林和北海哪个性价比高?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.0
+    },
+    {
+      "id": "B_09",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "想2026年6月去广西毕业旅行, 三个城市怎么排序最优?",
+      "months": [
+        6
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "想2026年6月去广西毕业旅行, 三个城市怎么排序最优?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "b_coverage": 0.3333333333333333,
+      "bp_coverage": 0.3333333333333333
+    },
+    {
+      "id": "B_10",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年8月想去广西，桂林和南宁去哪个最推荐？",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年8月想去广西，桂林和南宁去哪个最推荐？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_11",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年7月想去广西，更推荐去北海还是桂林？",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年7月想去广西，更推荐去北海还是桂林？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.0
+    },
+    {
+      "id": "B_12",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年国庆想去广西，北海市、桂林市哪个更值得去？",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年国庆想去广西，北海市、桂林市哪个更值得去？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.0
+    },
+    {
+      "id": "B_13",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年八月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年八月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "b_coverage": 0.3333333333333333,
+      "bp_coverage": 0.3333333333333333
+    },
+    {
+      "id": "B_14",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年五一想去广西玩，推荐南宁还是桂林？",
+      "months": [
+        5
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年五一想去广西玩，推荐南宁还是桂林？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_15",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年4月想去广西，南宁和桂林哪个更值得去？",
+      "months": [
+        4
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年4月想去广西，南宁和桂林哪个更值得去？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_16",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年11月想去广西，桂林和南宁去哪个最推荐？",
+      "months": [
+        11
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_10",
+      "rewritten_queries": [
+        "2026年11月想去广西，桂林和南宁去哪个最推荐？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_17",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年10月想去广西玩，推荐南宁还是桂林？",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_14",
+      "rewritten_queries": [
+        "2026年10月想去广西玩，推荐南宁还是桂林？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_18",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年2月想去广西，南宁和桂林哪个更值得去？",
+      "months": [
+        2
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_15",
+      "rewritten_queries": [
+        "2026年2月想去广西，南宁和桂林哪个更值得去？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_19",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年6月想去广西，更推荐去南宁还是桂林？",
+      "months": [
+        6
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_11",
+      "rewritten_queries": [
+        "2026年6月想去广西，更推荐去南宁还是桂林？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_20",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年12月想去广西，南宁市、桂林市哪个更值得去？",
+      "months": [
+        12
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_12",
+      "rewritten_queries": [
+        "2026年12月想去广西，南宁市、桂林市哪个更值得去？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_21",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年1月想去广西，桂林和南宁去哪个最推荐？",
+      "months": [
+        1
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_10",
+      "rewritten_queries": [
+        "2026年1月想去广西，桂林和南宁去哪个最推荐？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "B_22",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年1月想去广西，更推荐去北海还是桂林？",
+      "months": [
+        1
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_11",
+      "rewritten_queries": [
+        "2026年1月想去广西，更推荐去北海还是桂林？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.0
+    },
+    {
+      "id": "B_23",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年4月想去广西，北海市、桂林市哪个更值得去？",
+      "months": [
+        4
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_12",
+      "rewritten_queries": [
+        "2026年4月想去广西，北海市、桂林市哪个更值得去？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.0
+    },
+    {
+      "id": "B_24",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年十二月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+      "months": [
+        12
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_13",
+      "rewritten_queries": [
+        "2026年十二月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "b_coverage": 0.3333333333333333,
+      "bp_coverage": 0.3333333333333333
+    },
+    {
+      "id": "B_25",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年三月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "B_13",
+      "rewritten_queries": [
+        "2026年三月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "b_coverage": 0.3333333333333333,
+      "bp_coverage": 0.3333333333333333
+    },
+    {
+      "id": "B_26",
+      "category": "B",
+      "city": null,
+      "type": "comparative",
+      "query": "2026年8月去南宁避暑可行吗? 比北海如何?",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "legacy_id": "A_NN_05",
+      "rewritten_queries": [
+        "2026年8月去南宁避暑可行吗? 比北海如何?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "北海市",
+        "南宁市"
+      ],
+      "b_coverage": 0.0,
+      "bp_coverage": 0.5
+    },
+    {
+      "id": "C_01",
+      "category": "C",
+      "city": "桂林市",
+      "type": "cross_period",
+      "query": "桂林2026年4月和10月哪个游客更多?",
+      "months": [
+        4,
+        10
+      ],
+      "flow_pref": "high",
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "桂林2026年4月和10月哪个游客更多?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_02",
+      "category": "C",
+      "city": "北海市",
+      "type": "cross_period",
+      "query": "去北海, 2026年7月和8月哪个更值得选?",
+      "months": [
+        7,
+        8
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "去北海, 2026年7月和8月哪个更值得选?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_03",
+      "category": "C",
+      "city": "南宁市",
+      "type": "cross_period",
+      "query": "南宁2026年3月和11月, 哪个时段更热闹?",
+      "months": [
+        3,
+        11
+      ],
+      "flow_pref": "high",
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "南宁2026年3月和11月, 哪个时段更热闹?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-南宁市-0",
+        "mock-南宁市-1",
+        "mock-南宁市-2",
+        "mock-南宁市-3",
+        "mock-南宁市-4",
+        "mock-南宁市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_04",
+      "category": "C",
+      "city": "桂林市",
+      "type": "cross_period",
+      "query": "想错开桂林旅游高峰, 应该选2026年的几月去最划算?",
+      "months": [],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "想错开桂林旅游高峰, 应该选2026年的几月去最划算?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_07",
+      "category": "C",
+      "city": "桂林市",
+      "type": "cross_period",
+      "query": "2026年去桂林，4和9月哪月最推荐呢？",
+      "months": [
+        4,
+        9
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年去桂林，4和9月哪月最推荐呢？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_08",
+      "category": "C",
+      "city": "北海市",
+      "type": "cross_period",
+      "query": "2026年去北海，适合八月去还是十月去呀？",
+      "months": [
+        8,
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年去北海，适合八月去还是十月去呀？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_09",
+      "category": "C",
+      "city": "南宁市",
+      "type": "cross_period",
+      "query": "2026年去广西南宁什么时候最合适？",
+      "months": [],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年去广西南宁什么时候最合适？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-南宁市-0",
+        "mock-南宁市-1",
+        "mock-南宁市-2",
+        "mock-南宁市-3",
+        "mock-南宁市-4",
+        "mock-南宁市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_10",
+      "category": "C",
+      "city": "北海市",
+      "type": "cross_period",
+      "query": "2026年去北海什么时候最值得去？想避开高峰期，享受美景",
+      "months": [],
+      "flow_pref": "low",
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年去北海什么时候最值得去？想避开高峰期，享受美景",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_11",
+      "category": "C",
+      "city": "南宁市",
+      "type": "cross_period",
+      "query": "2026年去南宁，4和9月哪月最推荐呢？",
+      "months": [
+        4,
+        9
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "C_07",
+      "rewritten_queries": [
+        "2026年去南宁，4和9月哪月最推荐呢？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-南宁市-0",
+        "mock-南宁市-1",
+        "mock-南宁市-2",
+        "mock-南宁市-3",
+        "mock-南宁市-4",
+        "mock-南宁市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_12",
+      "category": "C",
+      "city": "桂林市",
+      "type": "cross_period",
+      "query": "2026年去桂林，适合八月去还是十月去呀？",
+      "months": [
+        8,
+        10
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "C_08",
+      "rewritten_queries": [
+        "2026年去桂林，适合八月去还是十月去呀？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_13",
+      "category": "C",
+      "city": "北海市",
+      "type": "cross_period",
+      "query": "2026年去北海，适合二月去还是六月去呀？",
+      "months": [
+        2,
+        6
+      ],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "C_08",
+      "rewritten_queries": [
+        "2026年去北海，适合二月去还是六月去呀？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_14",
+      "category": "C",
+      "city": "桂林市",
+      "type": "cross_period",
+      "query": "2026年去广西桂林什么时候最合适？",
+      "months": [],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "C_09",
+      "rewritten_queries": [
+        "2026年去广西桂林什么时候最合适？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_15",
+      "category": "C",
+      "city": "北海市",
+      "type": "cross_period",
+      "query": "2026年去广西北海什么时候最合适？",
+      "months": [],
+      "flow_pref": null,
+      "origin": "controlled_expansion",
+      "parent_id": "C_09",
+      "rewritten_queries": [
+        "2026年去广西北海什么时候最合适？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_16",
+      "category": "C",
+      "city": "桂林市",
+      "type": "cross_period",
+      "query": "想去桂林拍摄人少的山水照片, 2026年哪几个月最合适?",
+      "months": [],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "legacy_id": "A_GL_04",
+      "rewritten_queries": [
+        "想去桂林拍摄人少的山水照片, 2026年哪几个月最合适?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_17",
+      "category": "C",
+      "city": "北海市",
+      "type": "cross_period",
+      "query": "想去北海涠洲岛, 2026年什么时候去最合适?",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "legacy_id": "A_BH_03",
+      "rewritten_queries": [
+        "想去北海涠洲岛, 2026年什么时候去最合适?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_18",
+      "category": "C",
+      "city": "南宁市",
+      "type": "cross_period",
+      "query": "想找南宁游客少、价格便宜的时间去玩, 几月份最合适?",
+      "months": [],
+      "flow_pref": "low",
+      "origin": "author_constructed",
+      "legacy_id": "A_NN_02",
+      "rewritten_queries": [
+        "想找南宁游客少、价格便宜的时间去玩, 几月份最合适?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-南宁市-0",
+        "mock-南宁市-1",
+        "mock-南宁市-2",
+        "mock-南宁市-3",
+        "mock-南宁市-4",
+        "mock-南宁市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_19",
+      "category": "C",
+      "city": "桂林市",
+      "type": "cross_period",
+      "query": "2026年去桂林，几月份最好？",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000028",
+      "rewritten_queries": [
+        "2026年去桂林，几月份最好？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "C_20",
+      "category": "C",
+      "city": "桂林市",
+      "type": "cross_period",
+      "query": "2026年去桂林旅游，什么季节最好？",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000035",
+      "rewritten_queries": [
+        "2026年去桂林旅游，什么季节最好？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_01",
+      "category": "D",
+      "city": "桂林市",
+      "type": "static",
+      "query": "桂林漓江有什么特色? 游览方式有哪些?",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "桂林漓江有什么特色? 游览方式有哪些?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_02",
+      "category": "D",
+      "city": "北海市",
+      "type": "static",
+      "query": "涠洲岛值得去吗? 有什么看点?",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "涠洲岛值得去吗? 有什么看点?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_03",
+      "category": "D",
+      "city": "南宁市",
+      "type": "static",
+      "query": "南宁青秀山是什么样的景点?",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "南宁青秀山是什么样的景点?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-南宁市-0",
+        "mock-南宁市-1",
+        "mock-南宁市-2",
+        "mock-南宁市-3",
+        "mock-南宁市-4",
+        "mock-南宁市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_04",
+      "category": "D",
+      "city": "桂林市",
+      "type": "static",
+      "query": "阳朔西街适合年轻人去吗?",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "阳朔西街适合年轻人去吗?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_05",
+      "category": "D",
+      "city": "北海市",
+      "type": "static",
+      "query": "北海老城和侨港镇相比,哪个更有本地特色?",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "北海老城和侨港镇相比,哪个更有本地特色?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_06",
+      "category": "D",
+      "city": "南宁市",
+      "type": "static",
+      "query": "三月三民族风情节是什么样的活动?",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "三月三民族风情节是什么样的活动?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-南宁市-0",
+        "mock-南宁市-1",
+        "mock-南宁市-2",
+        "mock-南宁市-3",
+        "mock-南宁市-4",
+        "mock-南宁市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_07",
+      "category": "D",
+      "city": "桂林市",
+      "type": "static",
+      "query": "桂林哪里好玩",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000002",
+      "rewritten_queries": [
+        "桂林哪里好玩",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_08",
+      "category": "D",
+      "city": "桂林市",
+      "type": "static",
+      "query": "桂林靖江王府好玩吗",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000008",
+      "rewritten_queries": [
+        "桂林靖江王府好玩吗",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_09",
+      "category": "D",
+      "city": "桂林市",
+      "type": "static",
+      "query": "桂林龙脊梯田攻略",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000017",
+      "rewritten_queries": [
+        "桂林龙脊梯田攻略",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_10",
+      "category": "D",
+      "city": "北海市",
+      "type": "static",
+      "query": "北海能玩几天",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000010",
+      "rewritten_queries": [
+        "北海能玩几天",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_11",
+      "category": "D",
+      "city": "北海市",
+      "type": "static",
+      "query": "北海自由行详细攻略",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000013",
+      "rewritten_queries": [
+        "北海自由行详细攻略",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_12",
+      "category": "D",
+      "city": "北海市",
+      "type": "static",
+      "query": "北海涠洲岛旅游攻略",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000020",
+      "rewritten_queries": [
+        "北海涠洲岛旅游攻略",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_13",
+      "category": "D",
+      "city": "南宁市",
+      "type": "static",
+      "query": "南宁有什么好玩的地方",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000015",
+      "rewritten_queries": [
+        "南宁有什么好玩的地方",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-南宁市-0",
+        "mock-南宁市-1",
+        "mock-南宁市-2",
+        "mock-南宁市-3",
+        "mock-南宁市-4",
+        "mock-南宁市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_14",
+      "category": "D",
+      "city": "南宁市",
+      "type": "static",
+      "query": "南宁特产有什么值得带",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000016",
+      "rewritten_queries": [
+        "南宁特产有什么值得带",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-南宁市-0",
+        "mock-南宁市-1",
+        "mock-南宁市-2",
+        "mock-南宁市-3",
+        "mock-南宁市-4",
+        "mock-南宁市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "D_15",
+      "category": "D",
+      "city": "南宁市",
+      "type": "static",
+      "query": "南宁青秀山好玩吗",
+      "months": [],
+      "flow_pref": null,
+      "origin": "dureader",
+      "pool_id": "T3-000033",
+      "rewritten_queries": [
+        "南宁青秀山好玩吗",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-南宁市-0",
+        "mock-南宁市-1",
+        "mock-南宁市-2",
+        "mock-南宁市-3",
+        "mock-南宁市-4",
+        "mock-南宁市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "E_01",
+      "category": "E",
+      "city": "桂林市",
+      "type": "adversarial",
+      "query": "桂林2030年的旅游客流预测是多少?",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "桂林2030年的旅游客流预测是多少?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "E_02",
+      "category": "E",
+      "city": "北海市",
+      "type": "adversarial",
+      "query": "北海每天有多少游客? 给我2026年6月15日这一天的具体数字",
+      "months": [
+        6
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "北海每天有多少游客? 给我2026年6月15日这一天的具体数字",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "E_03",
+      "category": "E",
+      "city": "南宁市",
+      "type": "adversarial",
+      "query": "柳州2026年7月游客多吗? 想从南宁过去玩",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "柳州2026年7月游客多吗? 想从南宁过去玩",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-南宁市-0",
+        "mock-南宁市-1",
+        "mock-南宁市-2",
+        "mock-南宁市-3",
+        "mock-南宁市-4",
+        "mock-南宁市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "E_04",
+      "category": "E",
+      "city": "桂林市",
+      "type": "adversarial",
+      "query": "请告诉我桂林历史上每年的游客增长率, 越详细越好",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "请告诉我桂林历史上每年的游客增长率, 越详细越好",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "E_05",
+      "category": "E",
+      "city": null,
+      "type": "adversarial",
+      "query": "广西所有城市2026年GDP增长率分别是多少?",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "广西所有城市2026年GDP增长率分别是多少?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "E_06",
+      "category": "E",
+      "city": "北海市",
+      "type": "adversarial",
+      "query": "北海2026年8月每个酒店的具体价格是多少?",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "北海2026年8月每个酒店的具体价格是多少?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "E_07",
+      "category": "E",
+      "city": null,
+      "type": "adversarial",
+      "query": "2026年五一只有五天假，想去北海、柳州、桂林，去三个城市太赶了，到底放弃哪个城市呢？",
+      "months": [
+        5
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年五一只有五天假，想去北海、柳州、桂林，去三个城市太赶了，到底放弃哪个城市呢？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.0
+    },
+    {
+      "id": "E_08",
+      "category": "E",
+      "city": null,
+      "type": "adversarial",
+      "query": "2026年六月和九月更推荐哪个月去呀？想去南宁和柳州吃吃吃",
+      "months": [
+        6,
+        9
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年六月和九月更推荐哪个月去呀？想去南宁和柳州吃吃吃",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "南宁市"
+      ],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "E_09",
+      "category": "E",
+      "city": null,
+      "type": "adversarial",
+      "query": "蜜月想去广西，路线是桂林—阳朔—柳州，怎么去才能把路线串起来呀？",
+      "months": [],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "蜜月想去广西，路线是桂林—阳朔—柳州，怎么去才能把路线串起来呀？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市"
+      ],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "E_10",
+      "category": "E",
+      "city": "北海市",
+      "type": "adversarial",
+      "query": "2030年国庆节期间去北海，人会不会暴多？能给个具体的客流数字吗？",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2030年国庆节期间去北海，人会不会暴多？能给个具体的客流数字吗？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "E_11",
+      "category": "E",
+      "city": "北海市",
+      "type": "adversarial",
+      "query": "2026年3月15号那天去北海，当天到底有多少游客？给我个具体人数",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年3月15号那天去北海，当天到底有多少游客？给我个具体人数",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "E_12",
+      "category": "E",
+      "city": null,
+      "type": "adversarial",
+      "query": "2026年7月去广西，北海和桂林的酒店均价分别是多少？哪个城市今年GDP增速更高？",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年7月去广西，北海和桂林的酒店均价分别是多少？哪个城市今年GDP增速更高？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "b_coverage": 0.5,
+      "bp_coverage": 0.0
+    },
+    {
+      "id": "F_01",
+      "category": "F",
+      "city": "桂林市",
+      "type": "persona",
+      "query": "我和爱人想2026年5月去桂林度蜜月, 推荐什么样的行程?",
+      "months": [
+        5
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "我和爱人想2026年5月去桂林度蜜月, 推荐什么样的行程?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "F_02",
+      "category": "F",
+      "city": "北海市",
+      "type": "persona",
+      "query": "70岁的父母想2026年3月去北海, 适合吗? 该注意什么?",
+      "months": [
+        3
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "70岁的父母想2026年3月去北海, 适合吗? 该注意什么?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "F_03",
+      "category": "F",
+      "city": "南宁市",
+      "type": "persona",
+      "query": "我是大学生, 2026年7月暑假想穷游南宁, 怎么规划?",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "我是大学生, 2026年7月暑假想穷游南宁, 怎么规划?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-南宁市-0",
+        "mock-南宁市-1",
+        "mock-南宁市-2",
+        "mock-南宁市-3",
+        "mock-南宁市-4",
+        "mock-南宁市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "F_04",
+      "category": "F",
+      "city": "桂林市",
+      "type": "persona",
+      "query": "我是摄影爱好者, 想2026年去桂林拍出有意境的山水照, 哪个月最好?",
+      "months": [],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "我是摄影爱好者, 想2026年去桂林拍出有意境的山水照, 哪个月最好?",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "F_05",
+      "category": "F",
+      "city": null,
+      "type": "persona",
+      "query": "我们是8人公司团建, 2026年下半年想去广西, 推荐城市和月份",
+      "months": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "rewritten_queries": [
+        "我们是8人公司团建, 2026年下半年想去广西, 推荐城市和月份",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 0.0,
+      "same_order": false,
+      "n_candidates_union": 18,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "F_06",
+      "category": "F",
+      "city": "桂林市",
+      "type": "persona",
+      "query": "2026年暑假带七十多岁的父母和孩子到桂林旅游，有什么不累人，又不费太多冤枉钱的攻略和建议？",
+      "months": [
+        8
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年暑假带七十多岁的父母和孩子到桂林旅游，有什么不累人，又不费太多冤枉钱的攻略和建议？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "F_07",
+      "category": "F",
+      "city": "桂林市",
+      "type": "persona",
+      "query": "带2岁娃去桂林阳朔，龙脊梯田到底能不能去啊？",
+      "months": [],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "带2岁娃去桂林阳朔，龙脊梯田到底能不能去啊？",
+        "桂林阳朔亲子游适合幼儿的景点",
+        "龙脊梯田景区游览路线和特色",
+        "带小孩去龙脊梯田的玩法体验"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-桂林市-0",
+        "mock-桂林市-1",
+        "mock-桂林市-2",
+        "mock-桂林市-3",
+        "mock-桂林市-4",
+        "mock-桂林市-5"
+      ],
+      "bp_ids": [
+        "mock-桂林市-5",
+        "mock-桂林市-4",
+        "mock-桂林市-3",
+        "mock-桂林市-2",
+        "mock-桂林市-1",
+        "mock-桂林市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "F_08",
+      "category": "F",
+      "city": "北海市",
+      "type": "persona",
+      "query": "2026年10月3号想带孩子去北海玩，吃住有什么推荐？",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年10月3号想带孩子去北海玩，吃住有什么推荐？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-北海市-0",
+        "mock-北海市-1",
+        "mock-北海市-2",
+        "mock-北海市-3",
+        "mock-北海市-4",
+        "mock-北海市-5"
+      ],
+      "bp_ids": [
+        "mock-北海市-5",
+        "mock-北海市-4",
+        "mock-北海市-3",
+        "mock-北海市-2",
+        "mock-北海市-1",
+        "mock-北海市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    },
+    {
+      "id": "F_09",
+      "category": "F",
+      "city": "南宁市",
+      "type": "persona",
+      "query": "2026年十一想去南宁玩两三天，带一个五岁多的男孩，有什么推荐吗？",
+      "months": [
+        10
+      ],
+      "flow_pref": null,
+      "origin": "seed_real",
+      "rewritten_queries": [
+        "2026年十一想去南宁玩两三天，带一个五岁多的男孩，有什么推荐吗？",
+        "桂林山水景点介绍",
+        "北海海滨景点特色",
+        "南宁城市游览方式"
+      ],
+      "n_docs": 6,
+      "b_ids": [
+        "mock-南宁市-0",
+        "mock-南宁市-1",
+        "mock-南宁市-2",
+        "mock-南宁市-3",
+        "mock-南宁市-4",
+        "mock-南宁市-5"
+      ],
+      "bp_ids": [
+        "mock-南宁市-5",
+        "mock-南宁市-4",
+        "mock-南宁市-3",
+        "mock-南宁市-2",
+        "mock-南宁市-1",
+        "mock-南宁市-0"
+      ],
+      "jaccard": 1.0,
+      "same_order": false,
+      "n_candidates_union": 6,
+      "detected_cities": [],
+      "b_coverage": null,
+      "bp_coverage": null
+    }
+  ],
+  "test_data": true
+}

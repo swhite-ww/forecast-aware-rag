@@ -1,0 +1,85 @@
+forecast 文档 36 条
+
+qid       cities        months      refs  flags
+A_GL_01   桂林            4           1     
+A_GL_02   桂林            7           1     
+A_GL_03   桂林            10          1     
+A_GL_05   桂林            12          1     
+A_GL_06   桂林            9           1     
+A_BH_01   北海            8           1     
+A_BH_02   北海            2           1     
+A_BH_04   北海            3           1     
+A_BH_05   北海            11          1     
+A_BH_06   北海            6           1     
+A_NN_01   南宁            3           1     
+A_NN_03   南宁            11          1     
+A_NN_04   南宁            5           1     
+A_NN_06   南宁            2           1     
+A_GL_07   桂林            9           1     
+A_GL_08   桂林            3           1     
+A_GL_09   桂林            10          1     
+A_GL_10   桂林            5           1     
+A_BH_07   北海            9           1     
+A_BH_08   北海            3           1     
+A_BH_09   北海            10          1     
+A_BH_10   北海            10          1     
+A_NN_07   南宁            7           1     
+A_NN_08   南宁            9           1     
+A_NN_09   南宁            4           1     
+A_GL_11   桂林            1           1     
+A_GL_12   桂林            6           1     
+A_GL_13   桂林            8           1     
+A_GL_14   桂林            11          1     
+A_BH_11   北海            1           1     
+A_BH_12   北海            4           1     
+A_BH_13   北海            5           1     
+A_BH_14   北海            7           1     
+A_NN_10   南宁            2           1     
+A_NN_11   南宁            6           1     
+A_NN_12   南宁            10          1     
+B_01      桂林/北海         7           2     
+B_02      桂林/北海/南宁      2           3     
+B_03      桂林/南宁         4           2     
+B_04      桂林/北海/南宁      10          3     
+B_05      桂林/北海         8           2     
+B_06      桂林/北海/南宁      3           3     
+B_07      桂林/北海/南宁      12          3     
+B_08      桂林/北海         5           2     
+B_09      桂林/北海/南宁      6           3     
+B_10      桂林/南宁         8           2     
+B_11      桂林/北海         7           2     
+B_12      桂林/北海         10          2     
+B_13      桂林/北海/南宁      8           3     
+B_14      桂林/南宁         5           2     
+B_15      桂林/南宁         4           2     
+B_16      桂林/南宁         11          2     
+B_17      桂林/南宁         10          2     
+B_18      桂林/南宁         2           2     
+B_19      桂林/南宁         6           2     
+B_20      桂林/南宁         12          2     
+B_21      桂林/南宁         1           2     
+B_22      桂林/北海         1           2     
+B_23      桂林/北海         4           2     
+B_24      桂林/北海/南宁      12          3     
+B_25      桂林/北海/南宁      3           3     
+B_26      北海/南宁         8           2     
+C_01      桂林            4,10        2     
+C_02      北海            7,8         2     
+C_03      南宁            3,11        2     
+C_04      -             -           0     EXCLUDE(人工): 全年扫描需12条 reference，预算3下仅评 precision，…
+C_07      桂林            4,9         2     
+C_08      北海            8,10        2     
+C_09      -             -           0     EXCLUDE(人工): 全年扫描需12条 reference，预算3下仅评 precision，…
+C_10      -             -           0     EXCLUDE(人工): 全年扫描需12条 reference，预算3下仅评 precision，…
+C_11      南宁            4,9         2     
+C_12      桂林            8,10        2     
+C_13      北海            2,6         2     
+C_14      -             -           0     EXCLUDE(人工): 全年扫描需12条 reference，预算3下仅评 precision，…
+C_15      -             -           0     EXCLUDE(人工): 全年扫描需12条 reference，预算3下仅评 precision，…
+C_16      -             -           0     EXCLUDE(人工): 全年扫描需12条 reference，预算3下仅评 precision，…
+C_17      -             -           0     EXCLUDE(人工): 全年扫描需12条 reference，预算3下仅评 precision，…
+C_18      -             -           0     EXCLUDE(人工): 全年扫描需12条 reference，预算3下仅评 precision，…
+C_19      -             -           0     EXCLUDE(人工): 全年扫描需12条 reference，预算3下仅评 precision，…
+C_20      -             -           0     EXCLUDE(人工): 全年扫描需12条 reference，预算3下仅评 precision，…
+
+✓ 写出 70 题 reference → data/results/R13_queryset_finalize/20261009T092935Z/reference_contexts.json

@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/root/autodl-tmp/rag_prototype/29_significance.py", line 744, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/root/autodl-tmp/rag_prototype/29_significance.py", line 740, in main
+    return self_test() if args.self_test else run(args)
+                                              ^^^^^^^^^
+  File "/root/autodl-tmp/rag_prototype/29_significance.py", line 589, in run
+    datasets["human"] = load_human(args.human_dir, args.key, expected, hashes, warnings)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/rag_prototype/29_significance.py", line 387, in load_human
+    key = read_json(key_path, hashes, frozen=FROZEN_SHA256[KEY_PATH])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/rag_prototype/29_significance.py", line 165, in read_json
+    require(digest == frozen, f"{path}: 输入 SHA-256 身份不符")
+  File "/root/autodl-tmp/rag_prototype/29_significance.py", line 127, in require
+    raise ValueError(message)
+ValueError: /tmp/r22_keytest/key.json: 输入 SHA-256 身份不符

@@ -1,0 +1,7 @@
+准备跑 2 题
+Traceback (most recent call last):
+  File "/root/autodl-tmp/rag_prototype/04_run_comparison.py", line 294, in <module>
+    run_experiments(queries, save_path, resume=args.resume, run_id=args.run_id,
+  File "/root/autodl-tmp/rag_prototype/04_run_comparison.py", line 130, in run_experiments
+    raise ValueError(f"resume 配置指纹不一致: {save_path}")
+ValueError: resume 配置指纹不一致: data/results/R15_sensitivity/smoke/comparison_run1.json

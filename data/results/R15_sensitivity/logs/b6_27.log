@@ -1,0 +1,11 @@
+[PASS] k10_seed1: 116 题 / 80 DA 行 / 输入绑定 / 08 预测数；标签翻转 5/36
+[PASS] k10_seed2: 116 题 / 80 DA 行 / 输入绑定 / 08 预测数；标签翻转 6/36
+[PASS] k10_seed3: 116 题 / 80 DA 行 / 输入绑定 / 08 预测数；标签翻转 5/36
+[PASS] k30_seed1: 116 题 / 80 DA 行 / 输入绑定 / 08 预测数；标签翻转 15/36
+[PASS] k30_seed2: 116 题 / 80 DA 行 / 输入绑定 / 08 预测数；标签翻转 17/36
+[PASS] k30_seed3: 116 题 / 80 DA 行 / 输入绑定 / 08 预测数；标签翻转 21/36
+[PASS] k70_seed1: 116 题 / 80 DA 行 / 输入绑定 / 08 预测数；标签翻转 24/36
+[PASS] k70_seed2: 116 题 / 80 DA 行 / 输入绑定 / 08 预测数；标签翻转 24/36
+[PASS] k70_seed3: 116 题 / 80 DA 行 / 输入绑定 / 08 预测数；标签翻转 27/36
+[OK] /root/autodl-tmp/rag_prototype/data/results/R15_sensitivity/summary.json
+[OK] /root/autodl-tmp/rag_prototype/data/results/R15_sensitivity/summary.md

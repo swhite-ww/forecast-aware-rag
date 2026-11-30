@@ -1,0 +1,247 @@
+{
+  "timestamp": "2026-10-10T14:36:41.886958",
+  "model": "deepseek-chat",
+  "n_queries": 2,
+  "results": [
+    {
+      "id": "A_GL_01",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "桂林市",
+      "query": "我打算2026年4月去桂林看油菜花, 需要做什么准备?",
+      "rationale": "测试指定月份出行准备与预订紧迫度建议",
+      "months": [
+        4
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemC_CA_ForecastRAG": {
+          "response": "2026年4月去桂林看油菜花，正是好时候，但也要做好\"人从众\"的准备。\n\n**客流与预订**\n根据预测数据，2026年4月桂林国内游客量约 **2504.0万人次**，同比增长 **+48.5%**，属于**高峰期**。当月叠加清明假期、阳朔油菜花季和踏青游，热度很高。建议**提前2-4周预订酒店和景区门票**，并尽量避开清明假期等热门时段，选择错峰出行。预测置信度为 medium，可作为参考但非绝对。\n\n**住宿选择**\n- 以市区景点为主、不自驾：选中心广场与正阳步行街一带，离象山、两江四湖近，餐饮密集。\n- 次日一早去龙脊或兴安：选桂林北站周边，换乘方便。\n- 想安静、房源大、去磨盘山码头顺路：选七星公园与漓江东岸一带，但离市中心较远。\n\n**看花与吃喝**\n阳朔是油菜花主战场，建议早出发避开人流。当地风味别错过：阳朔啤酒鱼、恭城油茶、荔浦芋扣肉，还有桂林三宝（辣椒酱、豆腐乳、三花酒）。早餐来碗桂林米粉，记得先干拌吃完再舀骨头汤，酸豆角、酸笋自取。\n\n**小结**：核心是\"早订、错峰、选对住宿片区\"。祝旅途顺利！",
+          "retrieved_doc_ids": [
+            "forecast-桂林市-202604",
+            "forecast-桂林市-202602",
+            "forecast-桂林市-202606",
+            "static-guilin-55",
+            "static-guilin-54",
+            "static-guilin-43"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A_GL_02",
+      "category": "A",
+      "type": "time_sensitive",
+      "city": "桂林市",
+      "query": "2026年7月带家人去桂林玩, 需要提前做什么准备?",
+      "rationale": "测试次高峰期+亲子游场景, 已有数据",
+      "months": [
+        7
+      ],
+      "flow_pref": null,
+      "origin": "author_constructed",
+      "answers": {
+        "SystemC_CA_ForecastRAG": {
+          "response": "根据预测数据，2026年7月桂林将迎来旅游高峰：预计国内游客量约2186.0万人次，同比增长+40.0%，季节性定位为高峰期，主要受暑假亲子游和避暑需求带动。因此建议您**提前2-4周预订酒店和景区门票**，并尽量避开热门时段、选择错峰出行。\n\n具体准备可参考以下几点：\n\n**住宿选择**：若以市区景点为主、不自驾，可选中心广场与正阳步行街一带，离象山、两江四湖近，餐饮密集；若计划次日一早去龙脊或兴安，桂林北站周边换乘更方便；七星公园与漓江东岸一带安静、房源大，去磨盘山码头顺路。\n\n**行程安排**：若停留较久，可考虑龙脊与桂北两日线——第一天上午乘车约两个半小时到龙脊，午后上山看观景台、夜宿寨中木楼，第二天再走步道后下山。走兴安方向则灵渠、乐满地加猫儿山，自驾或包车更顺。\n\n**装备提醒**：若去银子岩，洞内单向路线约一小时、不便折返，地面湿滑，建议穿运动鞋或徒步鞋，并带薄外套应对洞内外温差。\n\n以上客流数字均来自预测数据，供您把握预订节奏。祝旅途顺利！",
+          "retrieved_doc_ids": [
+            "forecast-桂林市-202607",
+            "forecast-桂林市-202608",
+            "forecast-桂林市-202604",
+            "static-guilin-54",
+            "static-guilin-57",
+            "static-guilin-50"
+          ],
+          "retrieved_types": [
+            "forecast",
+            "forecast",
+            "forecast",
+            "attraction",
+            "attraction",
+            "attraction"
+          ]
+        }
+      }
+    }
+  ],
+  "run_meta": {
+    "run_id": 1,
+    "git_commit": "4eeeacebb8e5d95678e1cb7b32e6a03fd575c22b",
+    "systems": [
+      "SystemC_CA_ForecastRAG"
+    ],
+    "temperature": 0.3,
+    "top_k": 6,
+    "prompt_variant": "strict",
+    "rewrite_cache_sha256_start": null,
+    "rewrite_cache_sha256_end": null,
+    "rewrite_cache_misses": null,
+    "bplus_selector_info": null,
+    "chroma_dir": "data/noise/chroma_k30_seed1",
+    "data_inputs": {
+      "forecast_path": "/root/autodl-tmp/rag_prototype/data/noise/forecasts_noise_k30_seed1.json",
+      "docs_path": "/root/autodl-tmp/rag_prototype/data/noise/forecast_docs_k30_seed1.json",
+      "chroma_dir": "/root/autodl-tmp/rag_prototype/data/noise/chroma_k30_seed1",
+      "forecast_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+      "docs_sha256": "b788e95b9c4bebf8a112014e7820bcc8b9e4c9967bbbfb2e6e3ae90911afaf43",
+      "noise": {
+        "level": 0.3,
+        "seed": 1,
+        "w": 0.0,
+        "model": "iid multiplicative uniform on seasonal shape, renormalized to sum 12; parity with 16_decision_truth.inject(w=0); events kept clean; yoy vs clean 2024 baseline",
+        "n_label_flips": 15,
+        "label_flips": [
+          {
+            "city": "桂林市",
+            "month": 2,
+            "clean": "淡季",
+            "noisy": "平季",
+            "coef_clean": 0.7031,
+            "coef_noisy": 0.8857
+          },
+          {
+            "city": "桂林市",
+            "month": 3,
+            "clean": "平季",
+            "noisy": "淡季",
+            "coef_clean": 0.8906,
+            "coef_noisy": 0.6946
+          },
+          {
+            "city": "桂林市",
+            "month": 5,
+            "clean": "高峰期",
+            "noisy": "次高峰",
+            "coef_clean": 1.3125,
+            "coef_noisy": 1.1546
+          },
+          {
+            "city": "桂林市",
+            "month": 7,
+            "clean": "次高峰",
+            "noisy": "高峰期",
+            "coef_clean": 1.1719,
+            "coef_noisy": 1.3906
+          },
+          {
+            "city": "桂林市",
+            "month": 10,
+            "clean": "高峰期",
+            "noisy": "平季",
+            "coef_clean": 1.4062,
+            "coef_noisy": 0.9992
+          },
+          {
+            "city": "桂林市",
+            "month": 11,
+            "clean": "平季",
+            "noisy": "次高峰",
+            "coef_clean": 0.8906,
+            "coef_noisy": 1.0175
+          },
+          {
+            "city": "北海市",
+            "month": 2,
+            "clean": "淡季",
+            "noisy": "次高峰",
+            "coef_clean": 0.8226,
+            "coef_noisy": 1.0189
+          },
+          {
+            "city": "北海市",
+            "month": 5,
+            "clean": "次高峰",
+            "noisy": "平季",
+            "coef_clean": 1.0645,
+            "coef_noisy": 0.8772
+          },
+          {
+            "city": "北海市",
+            "month": 12,
+            "clean": "淡季",
+            "noisy": "平季",
+            "coef_clean": 0.6774,
+            "coef_noisy": 0.9216
+          },
+          {
+            "city": "南宁市",
+            "month": 1,
+            "clean": "淡季",
+            "noisy": "平季",
+            "coef_clean": 0.7287,
+            "coef_noisy": 0.8865
+          },
+          {
+            "city": "南宁市",
+            "month": 4,
+            "clean": "次高峰",
+            "noisy": "淡季",
+            "coef_clean": 1.0202,
+            "coef_noisy": 0.8418
+          },
+          {
+            "city": "南宁市",
+            "month": 5,
+            "clean": "平季",
+            "noisy": "淡季",
+            "coef_clean": 0.9231,
+            "coef_noisy": 0.7003
+          },
+          {
+            "city": "南宁市",
+            "month": 6,
+            "clean": "平季",
+            "noisy": "次高峰",
+            "coef_clean": 0.8745,
+            "coef_noisy": 1.068
+          },
+          {
+            "city": "南宁市",
+            "month": 8,
+            "clean": "次高峰",
+            "noisy": "淡季",
+            "coef_clean": 1.1174,
+            "coef_noisy": 0.8192
+          },
+          {
+            "city": "南宁市",
+            "month": 12,
+            "clean": "平季",
+            "noisy": "次高峰",
+            "coef_clean": 0.9717,
+            "coef_noisy": 1.1575
+          }
+        ]
+      },
+      "chroma_build_meta": {
+        "kb_version": "v2",
+        "kb_source": "./data/static_kb_v2.json",
+        "forecast_path": "/root/autodl-tmp/rag_prototype/data/noise/forecasts_noise_k30_seed1.json",
+        "forecast_sha256": "55c3b8628a2f10a583c4b1f473118dd151a3b712a1ac06293d05c675a688f534",
+        "docs_path": "/root/autodl-tmp/rag_prototype/data/noise/forecast_docs_k30_seed1.json",
+        "chroma_dir": "data/noise/chroma_k30_seed1",
+        "allow_fallback": false,
+        "embedder": "bge-small-zh",
+        "n_forecast": 36,
+        "n_static": 150,
+        "built_at": "2026-10-10T14:35:21"
+      }
+    },
+    "n_queries_planned": 2,
+    "started_at": "2026-10-10T14:36:32.743860",
+    "finished_at": "2026-10-10T14:36:41.886935",
+    "n_gen_failed": 0,
+    "failed": [],
+    "n_retry_rounds": 0,
+    "retry_history": [],
+    "config_fingerprint": "39758b79e5cd6b79faf4fe85204fd32dbfb8f1de6304ca96f03e5aef58b3126a"
+  }
+}

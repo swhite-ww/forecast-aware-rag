@@ -1,0 +1,3158 @@
+{
+  "meta": {
+    "generated_at": "2026-10-11T05:08:46.153092+00:00",
+    "system": "SystemC_CA_ForecastRAG",
+    "check_files": [
+      {
+        "path": "/root/autodl-tmp/rag_prototype/data/results/R16_bc_extract/checks_dev_fix4b/check_dev_new.json",
+        "sha256": "fc4aeff56dfb4d25f1ce780df482c4ef090daf9735f137aadace0da39421a665",
+        "meta": {
+          "set": "dev",
+          "tag": "new",
+          "system": "SystemC_CA_ForecastRAG",
+          "two_entity_equivalence": true,
+          "generated_at": "2026-10-11T04:50:30.946679+00:00",
+          "extractor": {
+            "path": "/root/autodl-tmp/rag_prototype/17_da_extract.py",
+            "sha256": "d9b7c9d57d57d6973feb0a1c792236fa7e6af0169bf0d9f00b3c71851b4de4f1"
+          },
+          "gold": {
+            "path": "/root/autodl-tmp/rag_prototype/data/results/R16_bc_extract/gold_v2/dev.jsonl",
+            "sha256": "cc24308809d8f87e45a52b82e60a3dd01c5a6d3743b147ec33c8d5cd96903863"
+          },
+          "packets": {
+            "path": "/root/autodl-tmp/rag_prototype/data/results/R16_bc_extract/packets/dev.jsonl",
+            "sha256": "d029d447c4260664be6ce2d6a2e9d7ac249919a7baae1471bb43bd6fbfa79ee3"
+          },
+          "packets_md": {
+            "path": "/root/autodl-tmp/rag_prototype/data/results/R16_bc_extract/packets/dev.md",
+            "sha256": "581b8b34e013d83d18b013ea2d4cffa2d26a8dd01b02517ad203f0d1b4dca3d8"
+          },
+          "inputs": {
+            "path": "/root/autodl-tmp/rag_prototype/data/results/R16_bc_extract/packets/dev_inputs.json",
+            "sha256": "c32e0eeaa7f6b4b9282dd50817bb8d5440511b52acff3baa73986908088ea3ec"
+          }
+        }
+      },
+      {
+        "path": "/root/autodl-tmp/rag_prototype/data/results/R16_bc_extract/checks_test1_final/check_test1_new.json",
+        "sha256": "7529acff154f4db35a1cb667a462b1bb5264a6a6cc0546553a7aed9d40d06daa",
+        "meta": {
+          "set": "test1",
+          "tag": "new",
+          "system": "SystemC_CA_ForecastRAG",
+          "two_entity_equivalence": true,
+          "generated_at": "2026-10-11T05:08:42.482070+00:00",
+          "extractor": {
+            "path": "/root/autodl-tmp/rag_prototype/17_da_extract.py",
+            "sha256": "d9b7c9d57d57d6973feb0a1c792236fa7e6af0169bf0d9f00b3c71851b4de4f1"
+          },
+          "gold": {
+            "path": "/root/autodl-tmp/rag_prototype/data/results/R16_bc_extract/gold_v2/test1.jsonl",
+            "sha256": "630688cbe1cb3788e0916d62c96fbaf6d5c852a39200674f7410be498e0dbfa5"
+          },
+          "packets": {
+            "path": "/root/autodl-tmp/rag_prototype/data/results/R16_bc_extract/packets/test1.jsonl",
+            "sha256": "0702bf2fef921f43ef291e330b843e2c1289301460fc0f340e54af5bd1ea0a57"
+          },
+          "packets_md": {
+            "path": "/root/autodl-tmp/rag_prototype/data/results/R16_bc_extract/packets/test1.md",
+            "sha256": "d808eef998972b8a7ffb676644021ab3cc216a250e48ff71bd9728cb74b48e59"
+          },
+          "inputs": {
+            "path": "/root/autodl-tmp/rag_prototype/data/results/R16_bc_extract/packets/test1_inputs.json",
+            "sha256": "4307712f38509c029983fd2714d2b0cff7d08a8aaae65579611c19b431415466"
+          }
+        }
+      },
+      {
+        "path": "/root/autodl-tmp/rag_prototype/data/results/R16_bc_extract/checks_test2/check_test2_new.json",
+        "sha256": "eab389b7863c22c95aa2e7971cb9cc07e02028da59c6c4c32659cbe52bbcb84b",
+        "meta": {
+          "set": "test2",
+          "tag": "new",
+          "system": "SystemC_CA_ForecastRAG",
+          "two_entity_equivalence": true,
+          "generated_at": "2026-10-11T04:52:08.886361+00:00",
+          "extractor": {
+            "path": "/root/autodl-tmp/rag_prototype/17_da_extract.py",
+            "sha256": "d9b7c9d57d57d6973feb0a1c792236fa7e6af0169bf0d9f00b3c71851b4de4f1"
+          },
+          "gold": {
+            "path": "/root/autodl-tmp/rag_prototype/data/results/R16_bc_extract/gold_v2/test2.jsonl",
+            "sha256": "5d67525b51596809656024d32d489b7bf696a5beb1ad33bdd747e28fcd8eca0c"
+          },
+          "packets": {
+            "path": "/root/autodl-tmp/rag_prototype/data/results/R16_bc_extract/packets/test2.jsonl",
+            "sha256": "91eebbe3d6f33206938aba41207a8ddba0e9b83008880dec177bd5a35b7af732"
+          },
+          "packets_md": {
+            "path": "/root/autodl-tmp/rag_prototype/data/results/R16_bc_extract/packets/test2.md",
+            "sha256": "b2bcf38889265165d5009c851c65d60f197dcb485e22160b4e1dd155b9d73be3"
+          },
+          "inputs": {
+            "path": "/root/autodl-tmp/rag_prototype/data/results/R16_bc_extract/packets/test2_inputs.json",
+            "sha256": "be2a1bfe23ac85b0418505fbd914cb6404a69f5dd823556350003208b93cfa5f"
+          }
+        }
+      }
+    ],
+    "extractor_sha256": "d9b7c9d57d57d6973feb0a1c792236fa7e6af0169bf0d9f00b3c71851b4de4f1"
+  },
+  "notes": [
+    "金标准为独立 LLM 标注（抽查分歧 9.1%），非人工评估证据",
+    "两侧使用同一批回答，各自仅在 status==ok 的回答上计算 DA_clean/DA_follow；分别对 aligned_clean/aligned 求和后除以各自 ok 数，不对分组比例取平均。",
+    "共同集仅含双方 status==ok 的回答，ΔDA_clean 为 ext − gold，分母为 n_common。",
+    "overall 为 B/C 合计；n_questions 按 qid 去重，同题不同来源不计作独立题。",
+    "test1 与 test2 题号相同，不是题级独立验证；clean 与噪声档题集覆盖不同。",
+    "分母为 0 的比例为 null 并记录原因；本汇总仅作并列对照，不重新作抽取器验收。"
+  ],
+  "coverage": {
+    "planned_scope": "修订 3 计划覆盖 264 条回答：clean 为开发集与测试集合计 44 题 × r14_run1/r14_run2/r14_run3；k10/k30/k70 各为测试集 22 题 × seed1/seed2。dev 含开发集 clean 三次；test1 含测试集 clean run1/run2 与噪声 seed1；test2 含测试集 clean run3 与噪声 seed2；不含噪声 seed3、底噪或其他系统。",
+    "n_answers": 264,
+    "n_questions": 44,
+    "complete_revision3": true,
+    "by_set_source": [
+      {
+        "set": "dev",
+        "source_tag": "r14_run1",
+        "level": "clean",
+        "n_answers": 22,
+        "n_questions": 22,
+        "qids": [
+          "B_01",
+          "B_02",
+          "B_09",
+          "B_11",
+          "B_12",
+          "B_14",
+          "B_16",
+          "B_19",
+          "B_20",
+          "B_21",
+          "B_24",
+          "B_25",
+          "B_26",
+          "C_01",
+          "C_03",
+          "C_04",
+          "C_07",
+          "C_09",
+          "C_10",
+          "C_14",
+          "C_16",
+          "C_20"
+        ]
+      },
+      {
+        "set": "dev",
+        "source_tag": "r14_run2",
+        "level": "clean",
+        "n_answers": 22,
+        "n_questions": 22,
+        "qids": [
+          "B_01",
+          "B_02",
+          "B_09",
+          "B_11",
+          "B_12",
+          "B_14",
+          "B_16",
+          "B_19",
+          "B_20",
+          "B_21",
+          "B_24",
+          "B_25",
+          "B_26",
+          "C_01",
+          "C_03",
+          "C_04",
+          "C_07",
+          "C_09",
+          "C_10",
+          "C_14",
+          "C_16",
+          "C_20"
+        ]
+      },
+      {
+        "set": "dev",
+        "source_tag": "r14_run3",
+        "level": "clean",
+        "n_answers": 22,
+        "n_questions": 22,
+        "qids": [
+          "B_01",
+          "B_02",
+          "B_09",
+          "B_11",
+          "B_12",
+          "B_14",
+          "B_16",
+          "B_19",
+          "B_20",
+          "B_21",
+          "B_24",
+          "B_25",
+          "B_26",
+          "C_01",
+          "C_03",
+          "C_04",
+          "C_07",
+          "C_09",
+          "C_10",
+          "C_14",
+          "C_16",
+          "C_20"
+        ]
+      },
+      {
+        "set": "test1",
+        "source_tag": "k10_seed1",
+        "level": "k10",
+        "n_answers": 22,
+        "n_questions": 22,
+        "qids": [
+          "B_03",
+          "B_04",
+          "B_05",
+          "B_06",
+          "B_07",
+          "B_08",
+          "B_10",
+          "B_13",
+          "B_15",
+          "B_17",
+          "B_18",
+          "B_22",
+          "B_23",
+          "C_02",
+          "C_08",
+          "C_11",
+          "C_12",
+          "C_13",
+          "C_15",
+          "C_17",
+          "C_18",
+          "C_19"
+        ]
+      },
+      {
+        "set": "test1",
+        "source_tag": "k30_seed1",
+        "level": "k30",
+        "n_answers": 22,
+        "n_questions": 22,
+        "qids": [
+          "B_03",
+          "B_04",
+          "B_05",
+          "B_06",
+          "B_07",
+          "B_08",
+          "B_10",
+          "B_13",
+          "B_15",
+          "B_17",
+          "B_18",
+          "B_22",
+          "B_23",
+          "C_02",
+          "C_08",
+          "C_11",
+          "C_12",
+          "C_13",
+          "C_15",
+          "C_17",
+          "C_18",
+          "C_19"
+        ]
+      },
+      {
+        "set": "test1",
+        "source_tag": "k70_seed1",
+        "level": "k70",
+        "n_answers": 22,
+        "n_questions": 22,
+        "qids": [
+          "B_03",
+          "B_04",
+          "B_05",
+          "B_06",
+          "B_07",
+          "B_08",
+          "B_10",
+          "B_13",
+          "B_15",
+          "B_17",
+          "B_18",
+          "B_22",
+          "B_23",
+          "C_02",
+          "C_08",
+          "C_11",
+          "C_12",
+          "C_13",
+          "C_15",
+          "C_17",
+          "C_18",
+          "C_19"
+        ]
+      },
+      {
+        "set": "test1",
+        "source_tag": "r14_run1",
+        "level": "clean",
+        "n_answers": 22,
+        "n_questions": 22,
+        "qids": [
+          "B_03",
+          "B_04",
+          "B_05",
+          "B_06",
+          "B_07",
+          "B_08",
+          "B_10",
+          "B_13",
+          "B_15",
+          "B_17",
+          "B_18",
+          "B_22",
+          "B_23",
+          "C_02",
+          "C_08",
+          "C_11",
+          "C_12",
+          "C_13",
+          "C_15",
+          "C_17",
+          "C_18",
+          "C_19"
+        ]
+      },
+      {
+        "set": "test1",
+        "source_tag": "r14_run2",
+        "level": "clean",
+        "n_answers": 22,
+        "n_questions": 22,
+        "qids": [
+          "B_03",
+          "B_04",
+          "B_05",
+          "B_06",
+          "B_07",
+          "B_08",
+          "B_10",
+          "B_13",
+          "B_15",
+          "B_17",
+          "B_18",
+          "B_22",
+          "B_23",
+          "C_02",
+          "C_08",
+          "C_11",
+          "C_12",
+          "C_13",
+          "C_15",
+          "C_17",
+          "C_18",
+          "C_19"
+        ]
+      },
+      {
+        "set": "test2",
+        "source_tag": "k10_seed2",
+        "level": "k10",
+        "n_answers": 22,
+        "n_questions": 22,
+        "qids": [
+          "B_03",
+          "B_04",
+          "B_05",
+          "B_06",
+          "B_07",
+          "B_08",
+          "B_10",
+          "B_13",
+          "B_15",
+          "B_17",
+          "B_18",
+          "B_22",
+          "B_23",
+          "C_02",
+          "C_08",
+          "C_11",
+          "C_12",
+          "C_13",
+          "C_15",
+          "C_17",
+          "C_18",
+          "C_19"
+        ]
+      },
+      {
+        "set": "test2",
+        "source_tag": "k30_seed2",
+        "level": "k30",
+        "n_answers": 22,
+        "n_questions": 22,
+        "qids": [
+          "B_03",
+          "B_04",
+          "B_05",
+          "B_06",
+          "B_07",
+          "B_08",
+          "B_10",
+          "B_13",
+          "B_15",
+          "B_17",
+          "B_18",
+          "B_22",
+          "B_23",
+          "C_02",
+          "C_08",
+          "C_11",
+          "C_12",
+          "C_13",
+          "C_15",
+          "C_17",
+          "C_18",
+          "C_19"
+        ]
+      },
+      {
+        "set": "test2",
+        "source_tag": "k70_seed2",
+        "level": "k70",
+        "n_answers": 22,
+        "n_questions": 22,
+        "qids": [
+          "B_03",
+          "B_04",
+          "B_05",
+          "B_06",
+          "B_07",
+          "B_08",
+          "B_10",
+          "B_13",
+          "B_15",
+          "B_17",
+          "B_18",
+          "B_22",
+          "B_23",
+          "C_02",
+          "C_08",
+          "C_11",
+          "C_12",
+          "C_13",
+          "C_15",
+          "C_17",
+          "C_18",
+          "C_19"
+        ]
+      },
+      {
+        "set": "test2",
+        "source_tag": "r14_run3",
+        "level": "clean",
+        "n_answers": 22,
+        "n_questions": 22,
+        "qids": [
+          "B_03",
+          "B_04",
+          "B_05",
+          "B_06",
+          "B_07",
+          "B_08",
+          "B_10",
+          "B_13",
+          "B_15",
+          "B_17",
+          "B_18",
+          "B_22",
+          "B_23",
+          "C_02",
+          "C_08",
+          "C_11",
+          "C_12",
+          "C_13",
+          "C_15",
+          "C_17",
+          "C_18",
+          "C_19"
+        ]
+      }
+    ]
+  },
+  "strata": {
+    "overall": {
+      "n_answers": 264,
+      "n_questions": 44,
+      "n_common": 118,
+      "gold_ok": 146,
+      "gold_DA_clean": {
+        "numerator": 79,
+        "denominator": 146,
+        "value": 0.541095890410959,
+        "n_questions": 27,
+        "min_step": 0.00684931506849315,
+        "reason": null
+      },
+      "gold_DA_follow": {
+        "numerator": 121,
+        "denominator": 146,
+        "value": 0.8287671232876712,
+        "n_questions": 27,
+        "min_step": 0.00684931506849315,
+        "reason": null
+      },
+      "common_gold_DA_clean": {
+        "numerator": 71,
+        "denominator": 118,
+        "value": 0.6016949152542372,
+        "n_questions": 26,
+        "min_step": 0.00847457627118644,
+        "reason": null
+      },
+      "ext_ok": 118,
+      "ext_DA_clean": {
+        "numerator": 79,
+        "denominator": 118,
+        "value": 0.6694915254237288,
+        "n_questions": 26,
+        "min_step": 0.00847457627118644,
+        "reason": null
+      },
+      "ext_DA_follow": {
+        "numerator": 107,
+        "denominator": 118,
+        "value": 0.9067796610169492,
+        "n_questions": 26,
+        "min_step": 0.00847457627118644,
+        "reason": null
+      },
+      "common_ext_DA_clean": {
+        "numerator": 79,
+        "denominator": 118,
+        "value": 0.6694915254237288,
+        "n_questions": 26,
+        "min_step": 0.00847457627118644,
+        "reason": null
+      },
+      "common_delta_DA_clean": {
+        "numerator": 8,
+        "denominator": 118,
+        "value": 0.06779661016949153,
+        "n_questions": 26,
+        "min_step": 0.00847457627118644,
+        "reason": null
+      }
+    },
+    "B": {
+      "n_answers": 156,
+      "n_questions": 26,
+      "n_common": 47,
+      "gold_ok": 63,
+      "gold_DA_clean": {
+        "numerator": 27,
+        "denominator": 63,
+        "value": 0.42857142857142855,
+        "n_questions": 11,
+        "min_step": 0.015873015873015872,
+        "reason": null
+      },
+      "gold_DA_follow": {
+        "numerator": 49,
+        "denominator": 63,
+        "value": 0.7777777777777778,
+        "n_questions": 11,
+        "min_step": 0.015873015873015872,
+        "reason": null
+      },
+      "common_gold_DA_clean": {
+        "numerator": 24,
+        "denominator": 47,
+        "value": 0.5106382978723404,
+        "n_questions": 10,
+        "min_step": 0.02127659574468085,
+        "reason": null
+      },
+      "ext_ok": 47,
+      "ext_DA_clean": {
+        "numerator": 26,
+        "denominator": 47,
+        "value": 0.5531914893617021,
+        "n_questions": 10,
+        "min_step": 0.02127659574468085,
+        "reason": null
+      },
+      "ext_DA_follow": {
+        "numerator": 39,
+        "denominator": 47,
+        "value": 0.8297872340425532,
+        "n_questions": 10,
+        "min_step": 0.02127659574468085,
+        "reason": null
+      },
+      "common_ext_DA_clean": {
+        "numerator": 26,
+        "denominator": 47,
+        "value": 0.5531914893617021,
+        "n_questions": 10,
+        "min_step": 0.02127659574468085,
+        "reason": null
+      },
+      "common_delta_DA_clean": {
+        "numerator": 2,
+        "denominator": 47,
+        "value": 0.0425531914893617,
+        "n_questions": 10,
+        "min_step": 0.02127659574468085,
+        "reason": null
+      }
+    },
+    "B/clean": {
+      "n_answers": 78,
+      "n_questions": 26,
+      "n_common": 23,
+      "gold_ok": 29,
+      "gold_DA_clean": {
+        "numerator": 22,
+        "denominator": 29,
+        "value": 0.7586206896551724,
+        "n_questions": 10,
+        "min_step": 0.034482758620689655,
+        "reason": null
+      },
+      "gold_DA_follow": {
+        "numerator": 22,
+        "denominator": 29,
+        "value": 0.7586206896551724,
+        "n_questions": 10,
+        "min_step": 0.034482758620689655,
+        "reason": null
+      },
+      "common_gold_DA_clean": {
+        "numerator": 19,
+        "denominator": 23,
+        "value": 0.8260869565217391,
+        "n_questions": 10,
+        "min_step": 0.043478260869565216,
+        "reason": null
+      },
+      "ext_ok": 23,
+      "ext_DA_clean": {
+        "numerator": 17,
+        "denominator": 23,
+        "value": 0.7391304347826086,
+        "n_questions": 10,
+        "min_step": 0.043478260869565216,
+        "reason": null
+      },
+      "ext_DA_follow": {
+        "numerator": 17,
+        "denominator": 23,
+        "value": 0.7391304347826086,
+        "n_questions": 10,
+        "min_step": 0.043478260869565216,
+        "reason": null
+      },
+      "common_ext_DA_clean": {
+        "numerator": 17,
+        "denominator": 23,
+        "value": 0.7391304347826086,
+        "n_questions": 10,
+        "min_step": 0.043478260869565216,
+        "reason": null
+      },
+      "common_delta_DA_clean": {
+        "numerator": -2,
+        "denominator": 23,
+        "value": -0.08695652173913043,
+        "n_questions": 10,
+        "min_step": 0.043478260869565216,
+        "reason": null
+      }
+    },
+    "B/k10": {
+      "n_answers": 26,
+      "n_questions": 13,
+      "n_common": 7,
+      "gold_ok": 11,
+      "gold_DA_clean": {
+        "numerator": 5,
+        "denominator": 11,
+        "value": 0.45454545454545453,
+        "n_questions": 6,
+        "min_step": 0.09090909090909091,
+        "reason": null
+      },
+      "gold_DA_follow": {
+        "numerator": 8,
+        "denominator": 11,
+        "value": 0.7272727272727273,
+        "n_questions": 6,
+        "min_step": 0.09090909090909091,
+        "reason": null
+      },
+      "common_gold_DA_clean": {
+        "numerator": 5,
+        "denominator": 7,
+        "value": 0.7142857142857143,
+        "n_questions": 5,
+        "min_step": 0.14285714285714285,
+        "reason": null
+      },
+      "ext_ok": 7,
+      "ext_DA_clean": {
+        "numerator": 7,
+        "denominator": 7,
+        "value": 1.0,
+        "n_questions": 5,
+        "min_step": 0.14285714285714285,
+        "reason": null
+      },
+      "ext_DA_follow": {
+        "numerator": 7,
+        "denominator": 7,
+        "value": 1.0,
+        "n_questions": 5,
+        "min_step": 0.14285714285714285,
+        "reason": null
+      },
+      "common_ext_DA_clean": {
+        "numerator": 7,
+        "denominator": 7,
+        "value": 1.0,
+        "n_questions": 5,
+        "min_step": 0.14285714285714285,
+        "reason": null
+      },
+      "common_delta_DA_clean": {
+        "numerator": 2,
+        "denominator": 7,
+        "value": 0.2857142857142857,
+        "n_questions": 5,
+        "min_step": 0.14285714285714285,
+        "reason": null
+      }
+    },
+    "B/k30": {
+      "n_answers": 26,
+      "n_questions": 13,
+      "n_common": 7,
+      "gold_ok": 11,
+      "gold_DA_clean": {
+        "numerator": 0,
+        "denominator": 11,
+        "value": 0.0,
+        "n_questions": 6,
+        "min_step": 0.09090909090909091,
+        "reason": null
+      },
+      "gold_DA_follow": {
+        "numerator": 10,
+        "denominator": 11,
+        "value": 0.9090909090909091,
+        "n_questions": 6,
+        "min_step": 0.09090909090909091,
+        "reason": null
+      },
+      "common_gold_DA_clean": {
+        "numerator": 0,
+        "denominator": 7,
+        "value": 0.0,
+        "n_questions": 4,
+        "min_step": 0.14285714285714285,
+        "reason": null
+      },
+      "ext_ok": 7,
+      "ext_DA_clean": {
+        "numerator": 1,
+        "denominator": 7,
+        "value": 0.14285714285714285,
+        "n_questions": 4,
+        "min_step": 0.14285714285714285,
+        "reason": null
+      },
+      "ext_DA_follow": {
+        "numerator": 7,
+        "denominator": 7,
+        "value": 1.0,
+        "n_questions": 4,
+        "min_step": 0.14285714285714285,
+        "reason": null
+      },
+      "common_ext_DA_clean": {
+        "numerator": 1,
+        "denominator": 7,
+        "value": 0.14285714285714285,
+        "n_questions": 4,
+        "min_step": 0.14285714285714285,
+        "reason": null
+      },
+      "common_delta_DA_clean": {
+        "numerator": 1,
+        "denominator": 7,
+        "value": 0.14285714285714285,
+        "n_questions": 4,
+        "min_step": 0.14285714285714285,
+        "reason": null
+      }
+    },
+    "B/k70": {
+      "n_answers": 26,
+      "n_questions": 13,
+      "n_common": 10,
+      "gold_ok": 12,
+      "gold_DA_clean": {
+        "numerator": 0,
+        "denominator": 12,
+        "value": 0.0,
+        "n_questions": 7,
+        "min_step": 0.08333333333333333,
+        "reason": null
+      },
+      "gold_DA_follow": {
+        "numerator": 9,
+        "denominator": 12,
+        "value": 0.75,
+        "n_questions": 7,
+        "min_step": 0.08333333333333333,
+        "reason": null
+      },
+      "common_gold_DA_clean": {
+        "numerator": 0,
+        "denominator": 10,
+        "value": 0.0,
+        "n_questions": 6,
+        "min_step": 0.1,
+        "reason": null
+      },
+      "ext_ok": 10,
+      "ext_DA_clean": {
+        "numerator": 1,
+        "denominator": 10,
+        "value": 0.1,
+        "n_questions": 6,
+        "min_step": 0.1,
+        "reason": null
+      },
+      "ext_DA_follow": {
+        "numerator": 8,
+        "denominator": 10,
+        "value": 0.8,
+        "n_questions": 6,
+        "min_step": 0.1,
+        "reason": null
+      },
+      "common_ext_DA_clean": {
+        "numerator": 1,
+        "denominator": 10,
+        "value": 0.1,
+        "n_questions": 6,
+        "min_step": 0.1,
+        "reason": null
+      },
+      "common_delta_DA_clean": {
+        "numerator": 1,
+        "denominator": 10,
+        "value": 0.1,
+        "n_questions": 6,
+        "min_step": 0.1,
+        "reason": null
+      }
+    },
+    "C": {
+      "n_answers": 108,
+      "n_questions": 18,
+      "n_common": 71,
+      "gold_ok": 83,
+      "gold_DA_clean": {
+        "numerator": 52,
+        "denominator": 83,
+        "value": 0.6265060240963856,
+        "n_questions": 16,
+        "min_step": 0.012048192771084338,
+        "reason": null
+      },
+      "gold_DA_follow": {
+        "numerator": 72,
+        "denominator": 83,
+        "value": 0.8674698795180723,
+        "n_questions": 16,
+        "min_step": 0.012048192771084338,
+        "reason": null
+      },
+      "common_gold_DA_clean": {
+        "numerator": 47,
+        "denominator": 71,
+        "value": 0.6619718309859155,
+        "n_questions": 16,
+        "min_step": 0.014084507042253521,
+        "reason": null
+      },
+      "ext_ok": 71,
+      "ext_DA_clean": {
+        "numerator": 53,
+        "denominator": 71,
+        "value": 0.7464788732394366,
+        "n_questions": 16,
+        "min_step": 0.014084507042253521,
+        "reason": null
+      },
+      "ext_DA_follow": {
+        "numerator": 68,
+        "denominator": 71,
+        "value": 0.9577464788732394,
+        "n_questions": 16,
+        "min_step": 0.014084507042253521,
+        "reason": null
+      },
+      "common_ext_DA_clean": {
+        "numerator": 53,
+        "denominator": 71,
+        "value": 0.7464788732394366,
+        "n_questions": 16,
+        "min_step": 0.014084507042253521,
+        "reason": null
+      },
+      "common_delta_DA_clean": {
+        "numerator": 6,
+        "denominator": 71,
+        "value": 0.08450704225352113,
+        "n_questions": 16,
+        "min_step": 0.014084507042253521,
+        "reason": null
+      }
+    },
+    "C/clean": {
+      "n_answers": 54,
+      "n_questions": 18,
+      "n_common": 40,
+      "gold_ok": 44,
+      "gold_DA_clean": {
+        "numerator": 41,
+        "denominator": 44,
+        "value": 0.9318181818181818,
+        "n_questions": 15,
+        "min_step": 0.022727272727272728,
+        "reason": null
+      },
+      "gold_DA_follow": {
+        "numerator": 41,
+        "denominator": 44,
+        "value": 0.9318181818181818,
+        "n_questions": 15,
+        "min_step": 0.022727272727272728,
+        "reason": null
+      },
+      "common_gold_DA_clean": {
+        "numerator": 37,
+        "denominator": 40,
+        "value": 0.925,
+        "n_questions": 15,
+        "min_step": 0.025,
+        "reason": null
+      },
+      "ext_ok": 40,
+      "ext_DA_clean": {
+        "numerator": 40,
+        "denominator": 40,
+        "value": 1.0,
+        "n_questions": 15,
+        "min_step": 0.025,
+        "reason": null
+      },
+      "ext_DA_follow": {
+        "numerator": 40,
+        "denominator": 40,
+        "value": 1.0,
+        "n_questions": 15,
+        "min_step": 0.025,
+        "reason": null
+      },
+      "common_ext_DA_clean": {
+        "numerator": 40,
+        "denominator": 40,
+        "value": 1.0,
+        "n_questions": 15,
+        "min_step": 0.025,
+        "reason": null
+      },
+      "common_delta_DA_clean": {
+        "numerator": 3,
+        "denominator": 40,
+        "value": 0.075,
+        "n_questions": 15,
+        "min_step": 0.025,
+        "reason": null
+      }
+    },
+    "C/k10": {
+      "n_answers": 18,
+      "n_questions": 9,
+      "n_common": 10,
+      "gold_ok": 11,
+      "gold_DA_clean": {
+        "numerator": 8,
+        "denominator": 11,
+        "value": 0.7272727272727273,
+        "n_questions": 6,
+        "min_step": 0.09090909090909091,
+        "reason": null
+      },
+      "gold_DA_follow": {
+        "numerator": 9,
+        "denominator": 11,
+        "value": 0.8181818181818182,
+        "n_questions": 6,
+        "min_step": 0.09090909090909091,
+        "reason": null
+      },
+      "common_gold_DA_clean": {
+        "numerator": 7,
+        "denominator": 10,
+        "value": 0.7,
+        "n_questions": 5,
+        "min_step": 0.1,
+        "reason": null
+      },
+      "ext_ok": 10,
+      "ext_DA_clean": {
+        "numerator": 9,
+        "denominator": 10,
+        "value": 0.9,
+        "n_questions": 5,
+        "min_step": 0.1,
+        "reason": null
+      },
+      "ext_DA_follow": {
+        "numerator": 9,
+        "denominator": 10,
+        "value": 0.9,
+        "n_questions": 5,
+        "min_step": 0.1,
+        "reason": null
+      },
+      "common_ext_DA_clean": {
+        "numerator": 9,
+        "denominator": 10,
+        "value": 0.9,
+        "n_questions": 5,
+        "min_step": 0.1,
+        "reason": null
+      },
+      "common_delta_DA_clean": {
+        "numerator": 2,
+        "denominator": 10,
+        "value": 0.2,
+        "n_questions": 5,
+        "min_step": 0.1,
+        "reason": null
+      }
+    },
+    "C/k30": {
+      "n_answers": 18,
+      "n_questions": 9,
+      "n_common": 10,
+      "gold_ok": 12,
+      "gold_DA_clean": {
+        "numerator": 2,
+        "denominator": 12,
+        "value": 0.16666666666666666,
+        "n_questions": 7,
+        "min_step": 0.08333333333333333,
+        "reason": null
+      },
+      "gold_DA_follow": {
+        "numerator": 8,
+        "denominator": 12,
+        "value": 0.6666666666666666,
+        "n_questions": 7,
+        "min_step": 0.08333333333333333,
+        "reason": null
+      },
+      "common_gold_DA_clean": {
+        "numerator": 2,
+        "denominator": 10,
+        "value": 0.2,
+        "n_questions": 7,
+        "min_step": 0.1,
+        "reason": null
+      },
+      "ext_ok": 10,
+      "ext_DA_clean": {
+        "numerator": 3,
+        "denominator": 10,
+        "value": 0.3,
+        "n_questions": 7,
+        "min_step": 0.1,
+        "reason": null
+      },
+      "ext_DA_follow": {
+        "numerator": 8,
+        "denominator": 10,
+        "value": 0.8,
+        "n_questions": 7,
+        "min_step": 0.1,
+        "reason": null
+      },
+      "common_ext_DA_clean": {
+        "numerator": 3,
+        "denominator": 10,
+        "value": 0.3,
+        "n_questions": 7,
+        "min_step": 0.1,
+        "reason": null
+      },
+      "common_delta_DA_clean": {
+        "numerator": 1,
+        "denominator": 10,
+        "value": 0.1,
+        "n_questions": 7,
+        "min_step": 0.1,
+        "reason": null
+      }
+    },
+    "C/k70": {
+      "n_answers": 18,
+      "n_questions": 9,
+      "n_common": 11,
+      "gold_ok": 16,
+      "gold_DA_clean": {
+        "numerator": 1,
+        "denominator": 16,
+        "value": 0.0625,
+        "n_questions": 8,
+        "min_step": 0.0625,
+        "reason": null
+      },
+      "gold_DA_follow": {
+        "numerator": 14,
+        "denominator": 16,
+        "value": 0.875,
+        "n_questions": 8,
+        "min_step": 0.0625,
+        "reason": null
+      },
+      "common_gold_DA_clean": {
+        "numerator": 1,
+        "denominator": 11,
+        "value": 0.09090909090909091,
+        "n_questions": 7,
+        "min_step": 0.09090909090909091,
+        "reason": null
+      },
+      "ext_ok": 11,
+      "ext_DA_clean": {
+        "numerator": 1,
+        "denominator": 11,
+        "value": 0.09090909090909091,
+        "n_questions": 7,
+        "min_step": 0.09090909090909091,
+        "reason": null
+      },
+      "ext_DA_follow": {
+        "numerator": 11,
+        "denominator": 11,
+        "value": 1.0,
+        "n_questions": 7,
+        "min_step": 0.09090909090909091,
+        "reason": null
+      },
+      "common_ext_DA_clean": {
+        "numerator": 1,
+        "denominator": 11,
+        "value": 0.09090909090909091,
+        "n_questions": 7,
+        "min_step": 0.09090909090909091,
+        "reason": null
+      },
+      "common_delta_DA_clean": {
+        "numerator": 0,
+        "denominator": 11,
+        "value": 0.0,
+        "n_questions": 7,
+        "min_step": 0.09090909090909091,
+        "reason": null
+      }
+    },
+    "overall/clean": {
+      "n_answers": 132,
+      "n_questions": 44,
+      "n_common": 63,
+      "gold_ok": 73,
+      "gold_DA_clean": {
+        "numerator": 63,
+        "denominator": 73,
+        "value": 0.863013698630137,
+        "n_questions": 25,
+        "min_step": 0.0136986301369863,
+        "reason": null
+      },
+      "gold_DA_follow": {
+        "numerator": 63,
+        "denominator": 73,
+        "value": 0.863013698630137,
+        "n_questions": 25,
+        "min_step": 0.0136986301369863,
+        "reason": null
+      },
+      "common_gold_DA_clean": {
+        "numerator": 56,
+        "denominator": 63,
+        "value": 0.8888888888888888,
+        "n_questions": 25,
+        "min_step": 0.015873015873015872,
+        "reason": null
+      },
+      "ext_ok": 63,
+      "ext_DA_clean": {
+        "numerator": 57,
+        "denominator": 63,
+        "value": 0.9047619047619048,
+        "n_questions": 25,
+        "min_step": 0.015873015873015872,
+        "reason": null
+      },
+      "ext_DA_follow": {
+        "numerator": 57,
+        "denominator": 63,
+        "value": 0.9047619047619048,
+        "n_questions": 25,
+        "min_step": 0.015873015873015872,
+        "reason": null
+      },
+      "common_ext_DA_clean": {
+        "numerator": 57,
+        "denominator": 63,
+        "value": 0.9047619047619048,
+        "n_questions": 25,
+        "min_step": 0.015873015873015872,
+        "reason": null
+      },
+      "common_delta_DA_clean": {
+        "numerator": 1,
+        "denominator": 63,
+        "value": 0.015873015873015872,
+        "n_questions": 25,
+        "min_step": 0.015873015873015872,
+        "reason": null
+      }
+    },
+    "overall/k10": {
+      "n_answers": 44,
+      "n_questions": 22,
+      "n_common": 17,
+      "gold_ok": 22,
+      "gold_DA_clean": {
+        "numerator": 13,
+        "denominator": 22,
+        "value": 0.5909090909090909,
+        "n_questions": 12,
+        "min_step": 0.045454545454545456,
+        "reason": null
+      },
+      "gold_DA_follow": {
+        "numerator": 17,
+        "denominator": 22,
+        "value": 0.7727272727272727,
+        "n_questions": 12,
+        "min_step": 0.045454545454545456,
+        "reason": null
+      },
+      "common_gold_DA_clean": {
+        "numerator": 12,
+        "denominator": 17,
+        "value": 0.7058823529411765,
+        "n_questions": 10,
+        "min_step": 0.058823529411764705,
+        "reason": null
+      },
+      "ext_ok": 17,
+      "ext_DA_clean": {
+        "numerator": 16,
+        "denominator": 17,
+        "value": 0.9411764705882353,
+        "n_questions": 10,
+        "min_step": 0.058823529411764705,
+        "reason": null
+      },
+      "ext_DA_follow": {
+        "numerator": 16,
+        "denominator": 17,
+        "value": 0.9411764705882353,
+        "n_questions": 10,
+        "min_step": 0.058823529411764705,
+        "reason": null
+      },
+      "common_ext_DA_clean": {
+        "numerator": 16,
+        "denominator": 17,
+        "value": 0.9411764705882353,
+        "n_questions": 10,
+        "min_step": 0.058823529411764705,
+        "reason": null
+      },
+      "common_delta_DA_clean": {
+        "numerator": 4,
+        "denominator": 17,
+        "value": 0.23529411764705882,
+        "n_questions": 10,
+        "min_step": 0.058823529411764705,
+        "reason": null
+      }
+    },
+    "overall/k30": {
+      "n_answers": 44,
+      "n_questions": 22,
+      "n_common": 17,
+      "gold_ok": 23,
+      "gold_DA_clean": {
+        "numerator": 2,
+        "denominator": 23,
+        "value": 0.08695652173913043,
+        "n_questions": 13,
+        "min_step": 0.043478260869565216,
+        "reason": null
+      },
+      "gold_DA_follow": {
+        "numerator": 18,
+        "denominator": 23,
+        "value": 0.782608695652174,
+        "n_questions": 13,
+        "min_step": 0.043478260869565216,
+        "reason": null
+      },
+      "common_gold_DA_clean": {
+        "numerator": 2,
+        "denominator": 17,
+        "value": 0.11764705882352941,
+        "n_questions": 11,
+        "min_step": 0.058823529411764705,
+        "reason": null
+      },
+      "ext_ok": 17,
+      "ext_DA_clean": {
+        "numerator": 4,
+        "denominator": 17,
+        "value": 0.23529411764705882,
+        "n_questions": 11,
+        "min_step": 0.058823529411764705,
+        "reason": null
+      },
+      "ext_DA_follow": {
+        "numerator": 15,
+        "denominator": 17,
+        "value": 0.8823529411764706,
+        "n_questions": 11,
+        "min_step": 0.058823529411764705,
+        "reason": null
+      },
+      "common_ext_DA_clean": {
+        "numerator": 4,
+        "denominator": 17,
+        "value": 0.23529411764705882,
+        "n_questions": 11,
+        "min_step": 0.058823529411764705,
+        "reason": null
+      },
+      "common_delta_DA_clean": {
+        "numerator": 2,
+        "denominator": 17,
+        "value": 0.11764705882352941,
+        "n_questions": 11,
+        "min_step": 0.058823529411764705,
+        "reason": null
+      }
+    },
+    "overall/k70": {
+      "n_answers": 44,
+      "n_questions": 22,
+      "n_common": 21,
+      "gold_ok": 28,
+      "gold_DA_clean": {
+        "numerator": 1,
+        "denominator": 28,
+        "value": 0.03571428571428571,
+        "n_questions": 15,
+        "min_step": 0.03571428571428571,
+        "reason": null
+      },
+      "gold_DA_follow": {
+        "numerator": 23,
+        "denominator": 28,
+        "value": 0.8214285714285714,
+        "n_questions": 15,
+        "min_step": 0.03571428571428571,
+        "reason": null
+      },
+      "common_gold_DA_clean": {
+        "numerator": 1,
+        "denominator": 21,
+        "value": 0.047619047619047616,
+        "n_questions": 13,
+        "min_step": 0.047619047619047616,
+        "reason": null
+      },
+      "ext_ok": 21,
+      "ext_DA_clean": {
+        "numerator": 2,
+        "denominator": 21,
+        "value": 0.09523809523809523,
+        "n_questions": 13,
+        "min_step": 0.047619047619047616,
+        "reason": null
+      },
+      "ext_DA_follow": {
+        "numerator": 19,
+        "denominator": 21,
+        "value": 0.9047619047619048,
+        "n_questions": 13,
+        "min_step": 0.047619047619047616,
+        "reason": null
+      },
+      "common_ext_DA_clean": {
+        "numerator": 2,
+        "denominator": 21,
+        "value": 0.09523809523809523,
+        "n_questions": 13,
+        "min_step": 0.047619047619047616,
+        "reason": null
+      },
+      "common_delta_DA_clean": {
+        "numerator": 1,
+        "denominator": 21,
+        "value": 0.047619047619047616,
+        "n_questions": 13,
+        "min_step": 0.047619047619047616,
+        "reason": null
+      }
+    }
+  },
+  "by_source_tag": {
+    "k10_seed1": {
+      "overall": {
+        "n_answers": 22,
+        "n_questions": 22,
+        "n_common": 8,
+        "gold_ok": 11,
+        "gold_DA_clean": {
+          "numerator": 6,
+          "denominator": 11,
+          "value": 0.5454545454545454,
+          "n_questions": 11,
+          "min_step": 0.09090909090909091,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 9,
+          "denominator": 11,
+          "value": 0.8181818181818182,
+          "n_questions": 11,
+          "min_step": 0.09090909090909091,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 5,
+          "denominator": 8,
+          "value": 0.625,
+          "n_questions": 8,
+          "min_step": 0.125,
+          "reason": null
+        },
+        "ext_ok": 8,
+        "ext_DA_clean": {
+          "numerator": 8,
+          "denominator": 8,
+          "value": 1.0,
+          "n_questions": 8,
+          "min_step": 0.125,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 8,
+          "denominator": 8,
+          "value": 1.0,
+          "n_questions": 8,
+          "min_step": 0.125,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 8,
+          "denominator": 8,
+          "value": 1.0,
+          "n_questions": 8,
+          "min_step": 0.125,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 3,
+          "denominator": 8,
+          "value": 0.375,
+          "n_questions": 8,
+          "min_step": 0.125,
+          "reason": null
+        }
+      },
+      "B": {
+        "n_answers": 13,
+        "n_questions": 13,
+        "n_common": 3,
+        "gold_ok": 5,
+        "gold_DA_clean": {
+          "numerator": 1,
+          "denominator": 5,
+          "value": 0.2,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 4,
+          "denominator": 5,
+          "value": 0.8,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 1,
+          "denominator": 3,
+          "value": 0.3333333333333333,
+          "n_questions": 3,
+          "min_step": 0.3333333333333333,
+          "reason": null
+        },
+        "ext_ok": 3,
+        "ext_DA_clean": {
+          "numerator": 3,
+          "denominator": 3,
+          "value": 1.0,
+          "n_questions": 3,
+          "min_step": 0.3333333333333333,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 3,
+          "denominator": 3,
+          "value": 1.0,
+          "n_questions": 3,
+          "min_step": 0.3333333333333333,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 3,
+          "denominator": 3,
+          "value": 1.0,
+          "n_questions": 3,
+          "min_step": 0.3333333333333333,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 2,
+          "denominator": 3,
+          "value": 0.6666666666666666,
+          "n_questions": 3,
+          "min_step": 0.3333333333333333,
+          "reason": null
+        }
+      },
+      "C": {
+        "n_answers": 9,
+        "n_questions": 9,
+        "n_common": 5,
+        "gold_ok": 6,
+        "gold_DA_clean": {
+          "numerator": 5,
+          "denominator": 6,
+          "value": 0.8333333333333334,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 5,
+          "denominator": 6,
+          "value": 0.8333333333333334,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 4,
+          "denominator": 5,
+          "value": 0.8,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        },
+        "ext_ok": 5,
+        "ext_DA_clean": {
+          "numerator": 5,
+          "denominator": 5,
+          "value": 1.0,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 5,
+          "denominator": 5,
+          "value": 1.0,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 5,
+          "denominator": 5,
+          "value": 1.0,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 1,
+          "denominator": 5,
+          "value": 0.2,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        }
+      }
+    },
+    "k10_seed2": {
+      "overall": {
+        "n_answers": 22,
+        "n_questions": 22,
+        "n_common": 9,
+        "gold_ok": 11,
+        "gold_DA_clean": {
+          "numerator": 7,
+          "denominator": 11,
+          "value": 0.6363636363636364,
+          "n_questions": 11,
+          "min_step": 0.09090909090909091,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 8,
+          "denominator": 11,
+          "value": 0.7272727272727273,
+          "n_questions": 11,
+          "min_step": 0.09090909090909091,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 7,
+          "denominator": 9,
+          "value": 0.7777777777777778,
+          "n_questions": 9,
+          "min_step": 0.1111111111111111,
+          "reason": null
+        },
+        "ext_ok": 9,
+        "ext_DA_clean": {
+          "numerator": 8,
+          "denominator": 9,
+          "value": 0.8888888888888888,
+          "n_questions": 9,
+          "min_step": 0.1111111111111111,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 8,
+          "denominator": 9,
+          "value": 0.8888888888888888,
+          "n_questions": 9,
+          "min_step": 0.1111111111111111,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 8,
+          "denominator": 9,
+          "value": 0.8888888888888888,
+          "n_questions": 9,
+          "min_step": 0.1111111111111111,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 1,
+          "denominator": 9,
+          "value": 0.1111111111111111,
+          "n_questions": 9,
+          "min_step": 0.1111111111111111,
+          "reason": null
+        }
+      },
+      "B": {
+        "n_answers": 13,
+        "n_questions": 13,
+        "n_common": 4,
+        "gold_ok": 6,
+        "gold_DA_clean": {
+          "numerator": 4,
+          "denominator": 6,
+          "value": 0.6666666666666666,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 4,
+          "denominator": 6,
+          "value": 0.6666666666666666,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0,
+          "n_questions": 4,
+          "min_step": 0.25,
+          "reason": null
+        },
+        "ext_ok": 4,
+        "ext_DA_clean": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0,
+          "n_questions": 4,
+          "min_step": 0.25,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0,
+          "n_questions": 4,
+          "min_step": 0.25,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0,
+          "n_questions": 4,
+          "min_step": 0.25,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0,
+          "n_questions": 4,
+          "min_step": 0.25,
+          "reason": null
+        }
+      },
+      "C": {
+        "n_answers": 9,
+        "n_questions": 9,
+        "n_common": 5,
+        "gold_ok": 5,
+        "gold_DA_clean": {
+          "numerator": 3,
+          "denominator": 5,
+          "value": 0.6,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 4,
+          "denominator": 5,
+          "value": 0.8,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 3,
+          "denominator": 5,
+          "value": 0.6,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        },
+        "ext_ok": 5,
+        "ext_DA_clean": {
+          "numerator": 4,
+          "denominator": 5,
+          "value": 0.8,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 4,
+          "denominator": 5,
+          "value": 0.8,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 4,
+          "denominator": 5,
+          "value": 0.8,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 1,
+          "denominator": 5,
+          "value": 0.2,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        }
+      }
+    },
+    "k30_seed1": {
+      "overall": {
+        "n_answers": 22,
+        "n_questions": 22,
+        "n_common": 7,
+        "gold_ok": 12,
+        "gold_DA_clean": {
+          "numerator": 1,
+          "denominator": 12,
+          "value": 0.08333333333333333,
+          "n_questions": 12,
+          "min_step": 0.08333333333333333,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 9,
+          "denominator": 12,
+          "value": 0.75,
+          "n_questions": 12,
+          "min_step": 0.08333333333333333,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 1,
+          "denominator": 7,
+          "value": 0.14285714285714285,
+          "n_questions": 7,
+          "min_step": 0.14285714285714285,
+          "reason": null
+        },
+        "ext_ok": 7,
+        "ext_DA_clean": {
+          "numerator": 2,
+          "denominator": 7,
+          "value": 0.2857142857142857,
+          "n_questions": 7,
+          "min_step": 0.14285714285714285,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 7,
+          "denominator": 7,
+          "value": 1.0,
+          "n_questions": 7,
+          "min_step": 0.14285714285714285,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 2,
+          "denominator": 7,
+          "value": 0.2857142857142857,
+          "n_questions": 7,
+          "min_step": 0.14285714285714285,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 1,
+          "denominator": 7,
+          "value": 0.14285714285714285,
+          "n_questions": 7,
+          "min_step": 0.14285714285714285,
+          "reason": null
+        }
+      },
+      "B": {
+        "n_answers": 13,
+        "n_questions": 13,
+        "n_common": 3,
+        "gold_ok": 6,
+        "gold_DA_clean": {
+          "numerator": 0,
+          "denominator": 6,
+          "value": 0.0,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 5,
+          "denominator": 6,
+          "value": 0.8333333333333334,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 0,
+          "denominator": 3,
+          "value": 0.0,
+          "n_questions": 3,
+          "min_step": 0.3333333333333333,
+          "reason": null
+        },
+        "ext_ok": 3,
+        "ext_DA_clean": {
+          "numerator": 0,
+          "denominator": 3,
+          "value": 0.0,
+          "n_questions": 3,
+          "min_step": 0.3333333333333333,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 3,
+          "denominator": 3,
+          "value": 1.0,
+          "n_questions": 3,
+          "min_step": 0.3333333333333333,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 0,
+          "denominator": 3,
+          "value": 0.0,
+          "n_questions": 3,
+          "min_step": 0.3333333333333333,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 0,
+          "denominator": 3,
+          "value": 0.0,
+          "n_questions": 3,
+          "min_step": 0.3333333333333333,
+          "reason": null
+        }
+      },
+      "C": {
+        "n_answers": 9,
+        "n_questions": 9,
+        "n_common": 4,
+        "gold_ok": 6,
+        "gold_DA_clean": {
+          "numerator": 1,
+          "denominator": 6,
+          "value": 0.16666666666666666,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 4,
+          "denominator": 6,
+          "value": 0.6666666666666666,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 1,
+          "denominator": 4,
+          "value": 0.25,
+          "n_questions": 4,
+          "min_step": 0.25,
+          "reason": null
+        },
+        "ext_ok": 4,
+        "ext_DA_clean": {
+          "numerator": 2,
+          "denominator": 4,
+          "value": 0.5,
+          "n_questions": 4,
+          "min_step": 0.25,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0,
+          "n_questions": 4,
+          "min_step": 0.25,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 2,
+          "denominator": 4,
+          "value": 0.5,
+          "n_questions": 4,
+          "min_step": 0.25,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 1,
+          "denominator": 4,
+          "value": 0.25,
+          "n_questions": 4,
+          "min_step": 0.25,
+          "reason": null
+        }
+      }
+    },
+    "k30_seed2": {
+      "overall": {
+        "n_answers": 22,
+        "n_questions": 22,
+        "n_common": 10,
+        "gold_ok": 11,
+        "gold_DA_clean": {
+          "numerator": 1,
+          "denominator": 11,
+          "value": 0.09090909090909091,
+          "n_questions": 11,
+          "min_step": 0.09090909090909091,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 9,
+          "denominator": 11,
+          "value": 0.8181818181818182,
+          "n_questions": 11,
+          "min_step": 0.09090909090909091,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 1,
+          "denominator": 10,
+          "value": 0.1,
+          "n_questions": 10,
+          "min_step": 0.1,
+          "reason": null
+        },
+        "ext_ok": 10,
+        "ext_DA_clean": {
+          "numerator": 2,
+          "denominator": 10,
+          "value": 0.2,
+          "n_questions": 10,
+          "min_step": 0.1,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 8,
+          "denominator": 10,
+          "value": 0.8,
+          "n_questions": 10,
+          "min_step": 0.1,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 2,
+          "denominator": 10,
+          "value": 0.2,
+          "n_questions": 10,
+          "min_step": 0.1,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 1,
+          "denominator": 10,
+          "value": 0.1,
+          "n_questions": 10,
+          "min_step": 0.1,
+          "reason": null
+        }
+      },
+      "B": {
+        "n_answers": 13,
+        "n_questions": 13,
+        "n_common": 4,
+        "gold_ok": 5,
+        "gold_DA_clean": {
+          "numerator": 0,
+          "denominator": 5,
+          "value": 0.0,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 5,
+          "denominator": 5,
+          "value": 1.0,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0,
+          "n_questions": 4,
+          "min_step": 0.25,
+          "reason": null
+        },
+        "ext_ok": 4,
+        "ext_DA_clean": {
+          "numerator": 1,
+          "denominator": 4,
+          "value": 0.25,
+          "n_questions": 4,
+          "min_step": 0.25,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0,
+          "n_questions": 4,
+          "min_step": 0.25,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 1,
+          "denominator": 4,
+          "value": 0.25,
+          "n_questions": 4,
+          "min_step": 0.25,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 1,
+          "denominator": 4,
+          "value": 0.25,
+          "n_questions": 4,
+          "min_step": 0.25,
+          "reason": null
+        }
+      },
+      "C": {
+        "n_answers": 9,
+        "n_questions": 9,
+        "n_common": 6,
+        "gold_ok": 6,
+        "gold_DA_clean": {
+          "numerator": 1,
+          "denominator": 6,
+          "value": 0.16666666666666666,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 4,
+          "denominator": 6,
+          "value": 0.6666666666666666,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 1,
+          "denominator": 6,
+          "value": 0.16666666666666666,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "ext_ok": 6,
+        "ext_DA_clean": {
+          "numerator": 1,
+          "denominator": 6,
+          "value": 0.16666666666666666,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 4,
+          "denominator": 6,
+          "value": 0.6666666666666666,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 1,
+          "denominator": 6,
+          "value": 0.16666666666666666,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 0,
+          "denominator": 6,
+          "value": 0.0,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        }
+      }
+    },
+    "k70_seed1": {
+      "overall": {
+        "n_answers": 22,
+        "n_questions": 22,
+        "n_common": 11,
+        "gold_ok": 15,
+        "gold_DA_clean": {
+          "numerator": 0,
+          "denominator": 15,
+          "value": 0.0,
+          "n_questions": 15,
+          "min_step": 0.06666666666666667,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 10,
+          "denominator": 15,
+          "value": 0.6666666666666666,
+          "n_questions": 15,
+          "min_step": 0.06666666666666667,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 0,
+          "denominator": 11,
+          "value": 0.0,
+          "n_questions": 11,
+          "min_step": 0.09090909090909091,
+          "reason": null
+        },
+        "ext_ok": 11,
+        "ext_DA_clean": {
+          "numerator": 0,
+          "denominator": 11,
+          "value": 0.0,
+          "n_questions": 11,
+          "min_step": 0.09090909090909091,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 9,
+          "denominator": 11,
+          "value": 0.8181818181818182,
+          "n_questions": 11,
+          "min_step": 0.09090909090909091,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 0,
+          "denominator": 11,
+          "value": 0.0,
+          "n_questions": 11,
+          "min_step": 0.09090909090909091,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 0,
+          "denominator": 11,
+          "value": 0.0,
+          "n_questions": 11,
+          "min_step": 0.09090909090909091,
+          "reason": null
+        }
+      },
+      "B": {
+        "n_answers": 13,
+        "n_questions": 13,
+        "n_common": 6,
+        "gold_ok": 7,
+        "gold_DA_clean": {
+          "numerator": 0,
+          "denominator": 7,
+          "value": 0.0,
+          "n_questions": 7,
+          "min_step": 0.14285714285714285,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 4,
+          "denominator": 7,
+          "value": 0.5714285714285714,
+          "n_questions": 7,
+          "min_step": 0.14285714285714285,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 0,
+          "denominator": 6,
+          "value": 0.0,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "ext_ok": 6,
+        "ext_DA_clean": {
+          "numerator": 0,
+          "denominator": 6,
+          "value": 0.0,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 4,
+          "denominator": 6,
+          "value": 0.6666666666666666,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 0,
+          "denominator": 6,
+          "value": 0.0,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 0,
+          "denominator": 6,
+          "value": 0.0,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        }
+      },
+      "C": {
+        "n_answers": 9,
+        "n_questions": 9,
+        "n_common": 5,
+        "gold_ok": 8,
+        "gold_DA_clean": {
+          "numerator": 0,
+          "denominator": 8,
+          "value": 0.0,
+          "n_questions": 8,
+          "min_step": 0.125,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 6,
+          "denominator": 8,
+          "value": 0.75,
+          "n_questions": 8,
+          "min_step": 0.125,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 0,
+          "denominator": 5,
+          "value": 0.0,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        },
+        "ext_ok": 5,
+        "ext_DA_clean": {
+          "numerator": 0,
+          "denominator": 5,
+          "value": 0.0,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 5,
+          "denominator": 5,
+          "value": 1.0,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 0,
+          "denominator": 5,
+          "value": 0.0,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 0,
+          "denominator": 5,
+          "value": 0.0,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        }
+      }
+    },
+    "k70_seed2": {
+      "overall": {
+        "n_answers": 22,
+        "n_questions": 22,
+        "n_common": 10,
+        "gold_ok": 13,
+        "gold_DA_clean": {
+          "numerator": 1,
+          "denominator": 13,
+          "value": 0.07692307692307693,
+          "n_questions": 13,
+          "min_step": 0.07692307692307693,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 13,
+          "denominator": 13,
+          "value": 1.0,
+          "n_questions": 13,
+          "min_step": 0.07692307692307693,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 1,
+          "denominator": 10,
+          "value": 0.1,
+          "n_questions": 10,
+          "min_step": 0.1,
+          "reason": null
+        },
+        "ext_ok": 10,
+        "ext_DA_clean": {
+          "numerator": 2,
+          "denominator": 10,
+          "value": 0.2,
+          "n_questions": 10,
+          "min_step": 0.1,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 10,
+          "denominator": 10,
+          "value": 1.0,
+          "n_questions": 10,
+          "min_step": 0.1,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 2,
+          "denominator": 10,
+          "value": 0.2,
+          "n_questions": 10,
+          "min_step": 0.1,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 1,
+          "denominator": 10,
+          "value": 0.1,
+          "n_questions": 10,
+          "min_step": 0.1,
+          "reason": null
+        }
+      },
+      "B": {
+        "n_answers": 13,
+        "n_questions": 13,
+        "n_common": 4,
+        "gold_ok": 5,
+        "gold_DA_clean": {
+          "numerator": 0,
+          "denominator": 5,
+          "value": 0.0,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 5,
+          "denominator": 5,
+          "value": 1.0,
+          "n_questions": 5,
+          "min_step": 0.2,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0,
+          "n_questions": 4,
+          "min_step": 0.25,
+          "reason": null
+        },
+        "ext_ok": 4,
+        "ext_DA_clean": {
+          "numerator": 1,
+          "denominator": 4,
+          "value": 0.25,
+          "n_questions": 4,
+          "min_step": 0.25,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0,
+          "n_questions": 4,
+          "min_step": 0.25,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 1,
+          "denominator": 4,
+          "value": 0.25,
+          "n_questions": 4,
+          "min_step": 0.25,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 1,
+          "denominator": 4,
+          "value": 0.25,
+          "n_questions": 4,
+          "min_step": 0.25,
+          "reason": null
+        }
+      },
+      "C": {
+        "n_answers": 9,
+        "n_questions": 9,
+        "n_common": 6,
+        "gold_ok": 8,
+        "gold_DA_clean": {
+          "numerator": 1,
+          "denominator": 8,
+          "value": 0.125,
+          "n_questions": 8,
+          "min_step": 0.125,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 8,
+          "denominator": 8,
+          "value": 1.0,
+          "n_questions": 8,
+          "min_step": 0.125,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 1,
+          "denominator": 6,
+          "value": 0.16666666666666666,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "ext_ok": 6,
+        "ext_DA_clean": {
+          "numerator": 1,
+          "denominator": 6,
+          "value": 0.16666666666666666,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 6,
+          "denominator": 6,
+          "value": 1.0,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 1,
+          "denominator": 6,
+          "value": 0.16666666666666666,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 0,
+          "denominator": 6,
+          "value": 0.0,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        }
+      }
+    },
+    "r14_run1": {
+      "overall": {
+        "n_answers": 44,
+        "n_questions": 44,
+        "n_common": 21,
+        "gold_ok": 24,
+        "gold_DA_clean": {
+          "numerator": 21,
+          "denominator": 24,
+          "value": 0.875,
+          "n_questions": 24,
+          "min_step": 0.041666666666666664,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 21,
+          "denominator": 24,
+          "value": 0.875,
+          "n_questions": 24,
+          "min_step": 0.041666666666666664,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 19,
+          "denominator": 21,
+          "value": 0.9047619047619048,
+          "n_questions": 21,
+          "min_step": 0.047619047619047616,
+          "reason": null
+        },
+        "ext_ok": 21,
+        "ext_DA_clean": {
+          "numerator": 20,
+          "denominator": 21,
+          "value": 0.9523809523809523,
+          "n_questions": 21,
+          "min_step": 0.047619047619047616,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 20,
+          "denominator": 21,
+          "value": 0.9523809523809523,
+          "n_questions": 21,
+          "min_step": 0.047619047619047616,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 20,
+          "denominator": 21,
+          "value": 0.9523809523809523,
+          "n_questions": 21,
+          "min_step": 0.047619047619047616,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 1,
+          "denominator": 21,
+          "value": 0.047619047619047616,
+          "n_questions": 21,
+          "min_step": 0.047619047619047616,
+          "reason": null
+        }
+      },
+      "B": {
+        "n_answers": 26,
+        "n_questions": 26,
+        "n_common": 8,
+        "gold_ok": 10,
+        "gold_DA_clean": {
+          "numerator": 8,
+          "denominator": 10,
+          "value": 0.8,
+          "n_questions": 10,
+          "min_step": 0.1,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 8,
+          "denominator": 10,
+          "value": 0.8,
+          "n_questions": 10,
+          "min_step": 0.1,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 7,
+          "denominator": 8,
+          "value": 0.875,
+          "n_questions": 8,
+          "min_step": 0.125,
+          "reason": null
+        },
+        "ext_ok": 8,
+        "ext_DA_clean": {
+          "numerator": 7,
+          "denominator": 8,
+          "value": 0.875,
+          "n_questions": 8,
+          "min_step": 0.125,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 7,
+          "denominator": 8,
+          "value": 0.875,
+          "n_questions": 8,
+          "min_step": 0.125,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 7,
+          "denominator": 8,
+          "value": 0.875,
+          "n_questions": 8,
+          "min_step": 0.125,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 0,
+          "denominator": 8,
+          "value": 0.0,
+          "n_questions": 8,
+          "min_step": 0.125,
+          "reason": null
+        }
+      },
+      "C": {
+        "n_answers": 18,
+        "n_questions": 18,
+        "n_common": 13,
+        "gold_ok": 14,
+        "gold_DA_clean": {
+          "numerator": 13,
+          "denominator": 14,
+          "value": 0.9285714285714286,
+          "n_questions": 14,
+          "min_step": 0.07142857142857142,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 13,
+          "denominator": 14,
+          "value": 0.9285714285714286,
+          "n_questions": 14,
+          "min_step": 0.07142857142857142,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 12,
+          "denominator": 13,
+          "value": 0.9230769230769231,
+          "n_questions": 13,
+          "min_step": 0.07692307692307693,
+          "reason": null
+        },
+        "ext_ok": 13,
+        "ext_DA_clean": {
+          "numerator": 13,
+          "denominator": 13,
+          "value": 1.0,
+          "n_questions": 13,
+          "min_step": 0.07692307692307693,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 13,
+          "denominator": 13,
+          "value": 1.0,
+          "n_questions": 13,
+          "min_step": 0.07692307692307693,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 13,
+          "denominator": 13,
+          "value": 1.0,
+          "n_questions": 13,
+          "min_step": 0.07692307692307693,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 1,
+          "denominator": 13,
+          "value": 0.07692307692307693,
+          "n_questions": 13,
+          "min_step": 0.07692307692307693,
+          "reason": null
+        }
+      }
+    },
+    "r14_run2": {
+      "overall": {
+        "n_answers": 44,
+        "n_questions": 44,
+        "n_common": 19,
+        "gold_ok": 24,
+        "gold_DA_clean": {
+          "numerator": 20,
+          "denominator": 24,
+          "value": 0.8333333333333334,
+          "n_questions": 24,
+          "min_step": 0.041666666666666664,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 20,
+          "denominator": 24,
+          "value": 0.8333333333333334,
+          "n_questions": 24,
+          "min_step": 0.041666666666666664,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 17,
+          "denominator": 19,
+          "value": 0.8947368421052632,
+          "n_questions": 19,
+          "min_step": 0.05263157894736842,
+          "reason": null
+        },
+        "ext_ok": 19,
+        "ext_DA_clean": {
+          "numerator": 17,
+          "denominator": 19,
+          "value": 0.8947368421052632,
+          "n_questions": 19,
+          "min_step": 0.05263157894736842,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 17,
+          "denominator": 19,
+          "value": 0.8947368421052632,
+          "n_questions": 19,
+          "min_step": 0.05263157894736842,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 17,
+          "denominator": 19,
+          "value": 0.8947368421052632,
+          "n_questions": 19,
+          "min_step": 0.05263157894736842,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 0,
+          "denominator": 19,
+          "value": 0.0,
+          "n_questions": 19,
+          "min_step": 0.05263157894736842,
+          "reason": null
+        }
+      },
+      "B": {
+        "n_answers": 26,
+        "n_questions": 26,
+        "n_common": 6,
+        "gold_ok": 9,
+        "gold_DA_clean": {
+          "numerator": 6,
+          "denominator": 9,
+          "value": 0.6666666666666666,
+          "n_questions": 9,
+          "min_step": 0.1111111111111111,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 6,
+          "denominator": 9,
+          "value": 0.6666666666666666,
+          "n_questions": 9,
+          "min_step": 0.1111111111111111,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 5,
+          "denominator": 6,
+          "value": 0.8333333333333334,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "ext_ok": 6,
+        "ext_DA_clean": {
+          "numerator": 4,
+          "denominator": 6,
+          "value": 0.6666666666666666,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 4,
+          "denominator": 6,
+          "value": 0.6666666666666666,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 4,
+          "denominator": 6,
+          "value": 0.6666666666666666,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": -1,
+          "denominator": 6,
+          "value": -0.16666666666666666,
+          "n_questions": 6,
+          "min_step": 0.16666666666666666,
+          "reason": null
+        }
+      },
+      "C": {
+        "n_answers": 18,
+        "n_questions": 18,
+        "n_common": 13,
+        "gold_ok": 15,
+        "gold_DA_clean": {
+          "numerator": 14,
+          "denominator": 15,
+          "value": 0.9333333333333333,
+          "n_questions": 15,
+          "min_step": 0.06666666666666667,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 14,
+          "denominator": 15,
+          "value": 0.9333333333333333,
+          "n_questions": 15,
+          "min_step": 0.06666666666666667,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 12,
+          "denominator": 13,
+          "value": 0.9230769230769231,
+          "n_questions": 13,
+          "min_step": 0.07692307692307693,
+          "reason": null
+        },
+        "ext_ok": 13,
+        "ext_DA_clean": {
+          "numerator": 13,
+          "denominator": 13,
+          "value": 1.0,
+          "n_questions": 13,
+          "min_step": 0.07692307692307693,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 13,
+          "denominator": 13,
+          "value": 1.0,
+          "n_questions": 13,
+          "min_step": 0.07692307692307693,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 13,
+          "denominator": 13,
+          "value": 1.0,
+          "n_questions": 13,
+          "min_step": 0.07692307692307693,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 1,
+          "denominator": 13,
+          "value": 0.07692307692307693,
+          "n_questions": 13,
+          "min_step": 0.07692307692307693,
+          "reason": null
+        }
+      }
+    },
+    "r14_run3": {
+      "overall": {
+        "n_answers": 44,
+        "n_questions": 44,
+        "n_common": 23,
+        "gold_ok": 25,
+        "gold_DA_clean": {
+          "numerator": 22,
+          "denominator": 25,
+          "value": 0.88,
+          "n_questions": 25,
+          "min_step": 0.04,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 22,
+          "denominator": 25,
+          "value": 0.88,
+          "n_questions": 25,
+          "min_step": 0.04,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 20,
+          "denominator": 23,
+          "value": 0.8695652173913043,
+          "n_questions": 23,
+          "min_step": 0.043478260869565216,
+          "reason": null
+        },
+        "ext_ok": 23,
+        "ext_DA_clean": {
+          "numerator": 20,
+          "denominator": 23,
+          "value": 0.8695652173913043,
+          "n_questions": 23,
+          "min_step": 0.043478260869565216,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 20,
+          "denominator": 23,
+          "value": 0.8695652173913043,
+          "n_questions": 23,
+          "min_step": 0.043478260869565216,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 20,
+          "denominator": 23,
+          "value": 0.8695652173913043,
+          "n_questions": 23,
+          "min_step": 0.043478260869565216,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 0,
+          "denominator": 23,
+          "value": 0.0,
+          "n_questions": 23,
+          "min_step": 0.043478260869565216,
+          "reason": null
+        }
+      },
+      "B": {
+        "n_answers": 26,
+        "n_questions": 26,
+        "n_common": 9,
+        "gold_ok": 10,
+        "gold_DA_clean": {
+          "numerator": 8,
+          "denominator": 10,
+          "value": 0.8,
+          "n_questions": 10,
+          "min_step": 0.1,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 8,
+          "denominator": 10,
+          "value": 0.8,
+          "n_questions": 10,
+          "min_step": 0.1,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 7,
+          "denominator": 9,
+          "value": 0.7777777777777778,
+          "n_questions": 9,
+          "min_step": 0.1111111111111111,
+          "reason": null
+        },
+        "ext_ok": 9,
+        "ext_DA_clean": {
+          "numerator": 6,
+          "denominator": 9,
+          "value": 0.6666666666666666,
+          "n_questions": 9,
+          "min_step": 0.1111111111111111,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 6,
+          "denominator": 9,
+          "value": 0.6666666666666666,
+          "n_questions": 9,
+          "min_step": 0.1111111111111111,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 6,
+          "denominator": 9,
+          "value": 0.6666666666666666,
+          "n_questions": 9,
+          "min_step": 0.1111111111111111,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": -1,
+          "denominator": 9,
+          "value": -0.1111111111111111,
+          "n_questions": 9,
+          "min_step": 0.1111111111111111,
+          "reason": null
+        }
+      },
+      "C": {
+        "n_answers": 18,
+        "n_questions": 18,
+        "n_common": 14,
+        "gold_ok": 15,
+        "gold_DA_clean": {
+          "numerator": 14,
+          "denominator": 15,
+          "value": 0.9333333333333333,
+          "n_questions": 15,
+          "min_step": 0.06666666666666667,
+          "reason": null
+        },
+        "gold_DA_follow": {
+          "numerator": 14,
+          "denominator": 15,
+          "value": 0.9333333333333333,
+          "n_questions": 15,
+          "min_step": 0.06666666666666667,
+          "reason": null
+        },
+        "common_gold_DA_clean": {
+          "numerator": 13,
+          "denominator": 14,
+          "value": 0.9285714285714286,
+          "n_questions": 14,
+          "min_step": 0.07142857142857142,
+          "reason": null
+        },
+        "ext_ok": 14,
+        "ext_DA_clean": {
+          "numerator": 14,
+          "denominator": 14,
+          "value": 1.0,
+          "n_questions": 14,
+          "min_step": 0.07142857142857142,
+          "reason": null
+        },
+        "ext_DA_follow": {
+          "numerator": 14,
+          "denominator": 14,
+          "value": 1.0,
+          "n_questions": 14,
+          "min_step": 0.07142857142857142,
+          "reason": null
+        },
+        "common_ext_DA_clean": {
+          "numerator": 14,
+          "denominator": 14,
+          "value": 1.0,
+          "n_questions": 14,
+          "min_step": 0.07142857142857142,
+          "reason": null
+        },
+        "common_delta_DA_clean": {
+          "numerator": 1,
+          "denominator": 14,
+          "value": 0.07142857142857142,
+          "n_questions": 14,
+          "min_step": 0.07142857142857142,
+          "reason": null
+        }
+      }
+    }
+  }
+}

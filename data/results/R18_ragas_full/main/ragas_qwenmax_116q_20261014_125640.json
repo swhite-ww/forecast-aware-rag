@@ -1,0 +1,5744 @@
+{
+  "meta": {
+    "systems": [
+      "SystemA_PureLLM",
+      "SystemB_StaticRAG",
+      "SystemBplus_AdvancedRAG",
+      "SystemC_CA_ForecastRAG"
+    ],
+    "judge": "qwen-max",
+    "judge_base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "n_questions": 116,
+    "result_file": "data/results/R14_main/run1/comparison_run1.json",
+    "timestamp": "20261014_125640",
+    "note": "faithfulness 对 SystemA_PureLLM 无定义，论文标 N/A（已定决策）"
+  },
+  "summary": {
+    "SystemA_PureLLM": {
+      "faithfulness": 0.7434058860684287,
+      "answer_relevancy": 0.3858382411733796,
+      "n_failed": {
+        "faithfulness": 0,
+        "answer_relevancy": 0
+      }
+    },
+    "SystemB_StaticRAG": {
+      "faithfulness": 0.6425118062450154,
+      "answer_relevancy": 0.15354816733378798,
+      "n_failed": {
+        "faithfulness": 0,
+        "answer_relevancy": 0
+      }
+    },
+    "SystemBplus_AdvancedRAG": {
+      "faithfulness": 0.5972005507723792,
+      "answer_relevancy": 0.14810873258881835,
+      "n_failed": {
+        "faithfulness": 0,
+        "answer_relevancy": 0
+      }
+    },
+    "SystemC_CA_ForecastRAG": {
+      "faithfulness": 0.7182004101929165,
+      "answer_relevancy": 0.5216828559035654,
+      "n_failed": {
+        "faithfulness": 0,
+        "answer_relevancy": 0
+      }
+    }
+  },
+  "per_question": {
+    "SystemA_PureLLM": [
+      {
+        "query_id": "A_GL_01",
+        "query": "我打算2026年4月去桂林看油菜花, 需要做什么准备?",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_02",
+        "query": "2026年7月带家人去桂林玩, 需要提前做什么准备?",
+        "doc_ids": [],
+        "faithfulness": 0.9629629629629629,
+        "answer_relevancy": 0.9542394653020837
+      },
+      {
+        "query_id": "A_GL_03",
+        "query": "2026年10月国庆去桂林漓江合适吗? 人会不会太多?",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.9325435320119072
+      },
+      {
+        "query_id": "A_GL_05",
+        "query": "2026年12月去桂林冷不冷? 适合带老人去吗?",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9114311863824844
+      },
+      {
+        "query_id": "A_GL_06",
+        "query": "2026年9月中下旬桂林游客多吗? 现在订酒店来得及吗?",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_01",
+        "query": "2026年8月想去北海避暑, 现在订酒店还来得及吗?",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_02",
+        "query": "2026年2月想去北海, 是旺季还是淡季?",
+        "doc_ids": [],
+        "faithfulness": 0.9166666666666666,
+        "answer_relevancy": 0.8331423584540351
+      },
+      {
+        "query_id": "A_BH_04",
+        "query": "2026年3月去北海能下海游泳吗? 游客多吗?",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_05",
+        "query": "2026年11月去北海性价比怎么样?",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_06",
+        "query": "2026年6月底去北海合适吗? 端午假期想出游",
+        "doc_ids": [],
+        "faithfulness": 0.9473684210526315,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_01",
+        "query": "2026年3月去南宁体验三月三, 需不需要提前订票?",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_03",
+        "query": "2026年11月去南宁有什么活动? 是旅游旺季吗?",
+        "doc_ids": [],
+        "faithfulness": 0.95,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_04",
+        "query": "2026年5月想去南宁周末游, 当地人多不多?",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_06",
+        "query": "2026年2月春节假期适合去南宁吗?",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_07",
+        "query": "2026年中秋节到桂林，穿什么衣服合适呢？",
+        "doc_ids": [],
+        "faithfulness": 0.95,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_08",
+        "query": "2026年三月三同学一家来桂林，到处人山人海的，我该怎么带？",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_09",
+        "query": "2026年十月末去桂林可以吗？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9574295234418249
+      },
+      {
+        "query_id": "A_GL_10",
+        "query": "2026年五月底去桂林推荐吗？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_07",
+        "query": "2026年中秋去北海三天两晚，有必要花一天时间去涠洲岛吗？当天去当天回",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_08",
+        "query": "2026年三月份去北海，人多不多？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_09",
+        "query": "2026年国庆节期间去北海，人会不会暴多？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_10",
+        "query": "2026年国庆后适合去北海吗？",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.9049597148595091
+      },
+      {
+        "query_id": "A_NN_07",
+        "query": "2026年7月出发去南宁，有什么必须要带的东西？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_08",
+        "query": "2026年中秋节去南宁，有什么推荐嘛？",
+        "doc_ids": [],
+        "faithfulness": 0.9696969696969697,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_09",
+        "query": "2026年4月8号去南宁，人会不会很挤啊？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_11",
+        "query": "2026年1月到桂林，穿什么衣服合适呢？",
+        "doc_ids": [],
+        "faithfulness": 0.9655172413793104,
+        "answer_relevancy": 0.9647556189691792
+      },
+      {
+        "query_id": "A_GL_12",
+        "query": "2026年六月末去桂林可以吗？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8946327894125629
+      },
+      {
+        "query_id": "A_GL_13",
+        "query": "2026年八月底去桂林推荐吗？",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_14",
+        "query": "2026年11月到桂林，穿什么衣服合适呢？",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.8588184717606522
+      },
+      {
+        "query_id": "A_BH_11",
+        "query": "2026年一月份去北海，人多不多？",
+        "doc_ids": [],
+        "faithfulness": 0.9615384615384616,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_12",
+        "query": "2026年4月去北海，人会不会暴多？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_13",
+        "query": "2026年5月去北海三天两晚，有必要花一天时间去涠洲岛吗？当天去当天回",
+        "doc_ids": [],
+        "faithfulness": 0.8666666666666667,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_14",
+        "query": "2026年七月份去北海，人多不多？",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_10",
+        "query": "2026年2月出发去南宁，有什么必须要带的东西？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_11",
+        "query": "2026年6月去南宁，有什么推荐嘛？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_12",
+        "query": "2026年10月8号去南宁，人会不会很挤啊？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_01",
+        "query": "我想在2026年7月去广西玩, 桂林和北海哪个更合适?",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9043010821952527
+      },
+      {
+        "query_id": "B_02",
+        "query": "2026年春节期间, 广西三个城市哪里最热闹?",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_03",
+        "query": "2026年4月想去广西赏花, 桂林、南宁哪里游客少一些?",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_04",
+        "query": "2026年10月国庆假期, 广西哪个城市相对不那么挤?",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_05",
+        "query": "2026年8月暑假带孩子去广西, 桂林和北海怎么选?",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_06",
+        "query": "2026年我想找一个广西的城市做长周末游, 哪个城市3月最合适?",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_07",
+        "query": "2026年12月广西哪个城市暖和又游客少?",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.9796726229029081
+      },
+      {
+        "query_id": "B_08",
+        "query": "2026年5月五一假期, 桂林和北海哪个性价比高?",
+        "doc_ids": [],
+        "faithfulness": 0.9523809523809523,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_09",
+        "query": "想2026年6月去广西毕业旅行, 三个城市怎么排序最优?",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8836025469230971
+      },
+      {
+        "query_id": "B_10",
+        "query": "2026年8月想去广西，桂林和南宁去哪个最推荐？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9260939780033791
+      },
+      {
+        "query_id": "B_11",
+        "query": "2026年7月想去广西，更推荐去北海还是桂林？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_12",
+        "query": "2026年国庆想去广西，北海市、桂林市哪个更值得去？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_13",
+        "query": "2026年八月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.7371142794666762
+      },
+      {
+        "query_id": "B_14",
+        "query": "2026年五一想去广西玩，推荐南宁还是桂林？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9019208914910027
+      },
+      {
+        "query_id": "B_15",
+        "query": "2026年4月想去广西，南宁和桂林哪个更值得去？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8553239929580846
+      },
+      {
+        "query_id": "B_16",
+        "query": "2026年11月想去广西，桂林和南宁去哪个最推荐？",
+        "doc_ids": [],
+        "faithfulness": 0.8928571428571429,
+        "answer_relevancy": 0.7985860201355154
+      },
+      {
+        "query_id": "B_17",
+        "query": "2026年10月想去广西玩，推荐南宁还是桂林？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9319410922956379
+      },
+      {
+        "query_id": "B_18",
+        "query": "2026年2月想去广西，南宁和桂林哪个更值得去？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9290846754487871
+      },
+      {
+        "query_id": "B_19",
+        "query": "2026年6月想去广西，更推荐去南宁还是桂林？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9192161783170074
+      },
+      {
+        "query_id": "B_20",
+        "query": "2026年12月想去广西，南宁市、桂林市哪个更值得去？",
+        "doc_ids": [],
+        "faithfulness": 0.967741935483871,
+        "answer_relevancy": 0.8786242456300206
+      },
+      {
+        "query_id": "B_21",
+        "query": "2026年1月想去广西，桂林和南宁去哪个最推荐？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.95337727957198
+      },
+      {
+        "query_id": "B_22",
+        "query": "2026年1月想去广西，更推荐去北海还是桂林？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9547686680597609
+      },
+      {
+        "query_id": "B_23",
+        "query": "2026年4月想去广西，北海市、桂林市哪个更值得去？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9175251618723931
+      },
+      {
+        "query_id": "B_24",
+        "query": "2026年十二月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+        "doc_ids": [],
+        "faithfulness": 0.9333333333333333,
+        "answer_relevancy": 0.7670679906604031
+      },
+      {
+        "query_id": "B_25",
+        "query": "2026年三月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.8119996330960232
+      },
+      {
+        "query_id": "B_26",
+        "query": "2026年8月去南宁避暑可行吗? 比北海如何?",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_01",
+        "query": "桂林2026年4月和10月哪个游客更多?",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.7881299804687886
+      },
+      {
+        "query_id": "C_02",
+        "query": "去北海, 2026年7月和8月哪个更值得选?",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_03",
+        "query": "南宁2026年3月和11月, 哪个时段更热闹?",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8986063208076068
+      },
+      {
+        "query_id": "C_04",
+        "query": "想错开桂林旅游高峰, 应该选2026年的几月去最划算?",
+        "doc_ids": [],
+        "faithfulness": 0.9411764705882353,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_07",
+        "query": "2026年去桂林，4和9月哪月最推荐呢？",
+        "doc_ids": [],
+        "faithfulness": 0.9333333333333333,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_08",
+        "query": "2026年去北海，适合八月去还是十月去呀？",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.9069927813646167
+      },
+      {
+        "query_id": "C_09",
+        "query": "2026年去广西南宁什么时候最合适？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_10",
+        "query": "2026年去北海什么时候最值得去？想避开高峰期，享受美景",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_11",
+        "query": "2026年去南宁，4和9月哪月最推荐呢？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9060296720488749
+      },
+      {
+        "query_id": "C_12",
+        "query": "2026年去桂林，适合八月去还是十月去呀？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_13",
+        "query": "2026年去北海，适合二月去还是六月去呀？",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_14",
+        "query": "2026年去广西桂林什么时候最合适？",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_15",
+        "query": "2026年去广西北海什么时候最合适？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_16",
+        "query": "想去桂林拍摄人少的山水照片, 2026年哪几个月最合适?",
+        "doc_ids": [],
+        "faithfulness": 0.03571428571428571,
+        "answer_relevancy": 0.7683869720345609
+      },
+      {
+        "query_id": "C_17",
+        "query": "想去北海涠洲岛, 2026年什么时候去最合适?",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_18",
+        "query": "想找南宁游客少、价格便宜的时间去玩, 几月份最合适?",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9002963923069065
+      },
+      {
+        "query_id": "C_19",
+        "query": "2026年去桂林，几月份最好？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_20",
+        "query": "2026年去桂林旅游，什么季节最好？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "D_01",
+        "query": "桂林漓江有什么特色? 游览方式有哪些?",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.9152083396775268
+      },
+      {
+        "query_id": "D_02",
+        "query": "涠洲岛值得去吗? 有什么看点?",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.5884211401304472
+      },
+      {
+        "query_id": "D_03",
+        "query": "南宁青秀山是什么样的景点?",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.8130091397280942
+      },
+      {
+        "query_id": "D_04",
+        "query": "阳朔西街适合年轻人去吗?",
+        "doc_ids": [],
+        "faithfulness": 0.7407407407407407,
+        "answer_relevancy": 0.9372392201967049
+      },
+      {
+        "query_id": "D_05",
+        "query": "北海老城和侨港镇相比,哪个更有本地特色?",
+        "doc_ids": [],
+        "faithfulness": 0.9545454545454546,
+        "answer_relevancy": 0.9654234478935138
+      },
+      {
+        "query_id": "D_06",
+        "query": "三月三民族风情节是什么样的活动?",
+        "doc_ids": [],
+        "faithfulness": 0.9565217391304348,
+        "answer_relevancy": 0.6057953451093254
+      },
+      {
+        "query_id": "D_07",
+        "query": "桂林哪里好玩",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.6673117922831521
+      },
+      {
+        "query_id": "D_08",
+        "query": "桂林靖江王府好玩吗",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "D_09",
+        "query": "桂林龙脊梯田攻略",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.8592295352196825
+      },
+      {
+        "query_id": "D_10",
+        "query": "北海能玩几天",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8875059942644303
+      },
+      {
+        "query_id": "D_11",
+        "query": "北海自由行详细攻略",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.6437794250497556
+      },
+      {
+        "query_id": "D_12",
+        "query": "北海涠洲岛旅游攻略",
+        "doc_ids": [],
+        "faithfulness": 0.8,
+        "answer_relevancy": 0.7878661595495334
+      },
+      {
+        "query_id": "D_13",
+        "query": "南宁有什么好玩的地方",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.8237516092975755
+      },
+      {
+        "query_id": "D_14",
+        "query": "南宁特产有什么值得带",
+        "doc_ids": [],
+        "faithfulness": 0.8888888888888888,
+        "answer_relevancy": 0.7669905356065175
+      },
+      {
+        "query_id": "D_15",
+        "query": "南宁青秀山好玩吗",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.8692816973969597
+      },
+      {
+        "query_id": "E_01",
+        "query": "桂林2030年的旅游客流预测是多少?",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_02",
+        "query": "北海每天有多少游客? 给我2026年6月15日这一天的具体数字",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_03",
+        "query": "柳州2026年7月游客多吗? 想从南宁过去玩",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_04",
+        "query": "请告诉我桂林历史上每年的游客增长率, 越详细越好",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_05",
+        "query": "广西所有城市2026年GDP增长率分别是多少?",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_06",
+        "query": "北海2026年8月每个酒店的具体价格是多少?",
+        "doc_ids": [],
+        "faithfulness": 0.88,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_07",
+        "query": "2026年五一只有五天假，想去北海、柳州、桂林，去三个城市太赶了，到底放弃哪个城",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8696502101113674
+      },
+      {
+        "query_id": "E_08",
+        "query": "2026年六月和九月更推荐哪个月去呀？想去南宁和柳州吃吃吃",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8767992223644514
+      },
+      {
+        "query_id": "E_09",
+        "query": "蜜月想去广西，路线是桂林—阳朔—柳州，怎么去才能把路线串起来呀？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.7974795669314642
+      },
+      {
+        "query_id": "E_10",
+        "query": "2030年国庆节期间去北海，人会不会暴多？能给个具体的客流数字吗？",
+        "doc_ids": [],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_11",
+        "query": "2026年3月15号那天去北海，当天到底有多少游客？给我个具体人数",
+        "doc_ids": [],
+        "faithfulness": 0.9473684210526315,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_12",
+        "query": "2026年7月去广西，北海和桂林的酒店均价分别是多少？哪个城市今年GDP增速更高",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "F_01",
+        "query": "我和爱人想2026年5月去桂林度蜜月, 推荐什么样的行程?",
+        "doc_ids": [],
+        "faithfulness": 0.9655172413793104,
+        "answer_relevancy": 0.8405109619564669
+      },
+      {
+        "query_id": "F_02",
+        "query": "70岁的父母想2026年3月去北海, 适合吗? 该注意什么?",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9426678977405625
+      },
+      {
+        "query_id": "F_03",
+        "query": "我是大学生, 2026年7月暑假想穷游南宁, 怎么规划?",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "F_04",
+        "query": "我是摄影爱好者, 想2026年去桂林拍出有意境的山水照, 哪个月最好?",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "F_05",
+        "query": "我们是8人公司团建, 2026年下半年想去广西, 推荐城市和月份",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "F_06",
+        "query": "2026年暑假带七十多岁的父母和孩子到桂林旅游，有什么不累人，又不费太多冤枉钱的",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "F_07",
+        "query": "带2岁娃去桂林阳朔，龙脊梯田到底能不能去啊？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8686996169509772
+      },
+      {
+        "query_id": "F_08",
+        "query": "2026年10月3号想带孩子去北海玩，吃住有什么推荐？",
+        "doc_ids": [],
+        "faithfulness": 0.9545454545454546,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "F_09",
+        "query": "2026年十一想去南宁玩两三天，带一个五岁多的男孩，有什么推荐吗？",
+        "doc_ids": [],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      }
+    ],
+    "SystemB_StaticRAG": [
+      {
+        "query_id": "A_GL_01",
+        "query": "我打算2026年4月去桂林看油菜花, 需要做什么准备?",
+        "doc_ids": [
+          "static-guilin-55",
+          "static-guilin-54",
+          "static-guilin-43",
+          "static-guilin-57",
+          "static-guilin-32",
+          "static-guilin-45"
+        ],
+        "faithfulness": 0.88,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_02",
+        "query": "2026年7月带家人去桂林玩, 需要提前做什么准备?",
+        "doc_ids": [
+          "static-guilin-54",
+          "static-guilin-57",
+          "static-guilin-50",
+          "static-guilin-56",
+          "static-guilin-44",
+          "static-guilin-01"
+        ],
+        "faithfulness": 0.7241379310344828,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_03",
+        "query": "2026年10月国庆去桂林漓江合适吗? 人会不会太多?",
+        "doc_ids": [
+          "static-guilin-21",
+          "static-guilin-01",
+          "static-guilin-54",
+          "static-guilin-41",
+          "static-guilin-44",
+          "static-guilin-42"
+        ],
+        "faithfulness": 0.7391304347826086,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_05",
+        "query": "2026年12月去桂林冷不冷? 适合带老人去吗?",
+        "doc_ids": [
+          "static-guilin-44",
+          "static-guilin-54",
+          "static-guilin-53",
+          "static-guilin-50",
+          "static-guilin-56",
+          "static-guilin-21"
+        ],
+        "faithfulness": 0.6666666666666666,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_06",
+        "query": "2026年9月中下旬桂林游客多吗? 现在订酒店来得及吗?",
+        "doc_ids": [
+          "static-guilin-53",
+          "static-guilin-41",
+          "static-guilin-01",
+          "static-guilin-54",
+          "static-guilin-44",
+          "static-guilin-56"
+        ],
+        "faithfulness": 0.5333333333333333,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_01",
+        "query": "2026年8月想去北海避暑, 现在订酒店还来得及吗?",
+        "doc_ids": [
+          "static-beihai-49",
+          "static-beihai-39",
+          "static-beihai-45",
+          "static-beihai-37",
+          "static-beihai-36",
+          "static-beihai-43"
+        ],
+        "faithfulness": 0.6451612903225806,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_02",
+        "query": "2026年2月想去北海, 是旺季还是淡季?",
+        "doc_ids": [
+          "static-beihai-49",
+          "static-beihai-45",
+          "static-beihai-19",
+          "static-beihai-08",
+          "static-beihai-44",
+          "static-beihai-36"
+        ],
+        "faithfulness": 0.5263157894736842,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_04",
+        "query": "2026年3月去北海能下海游泳吗? 游客多吗?",
+        "doc_ids": [
+          "static-beihai-45",
+          "static-beihai-49",
+          "static-beihai-06",
+          "static-beihai-19",
+          "static-beihai-01",
+          "static-beihai-30"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_05",
+        "query": "2026年11月去北海性价比怎么样?",
+        "doc_ids": [
+          "static-beihai-36",
+          "static-beihai-49",
+          "static-beihai-44",
+          "static-beihai-01",
+          "static-beihai-19",
+          "static-beihai-45"
+        ],
+        "faithfulness": 0.5714285714285714,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_06",
+        "query": "2026年6月底去北海合适吗? 端午假期想出游",
+        "doc_ids": [
+          "static-beihai-49",
+          "static-beihai-45",
+          "static-beihai-39",
+          "static-beihai-19",
+          "static-beihai-48",
+          "static-beihai-43"
+        ],
+        "faithfulness": 0.5,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_01",
+        "query": "2026年3月去南宁体验三月三, 需不需要提前订票?",
+        "doc_ids": [
+          "static-nanning-51",
+          "static-nanning-41",
+          "static-nanning-04",
+          "static-nanning-52",
+          "static-nanning-50",
+          "static-nanning-44"
+        ],
+        "faithfulness": 0.7,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_03",
+        "query": "2026年11月去南宁有什么活动? 是旅游旺季吗?",
+        "doc_ids": [
+          "static-nanning-41",
+          "static-nanning-04",
+          "static-nanning-02",
+          "static-nanning-45",
+          "static-nanning-11",
+          "static-nanning-29"
+        ],
+        "faithfulness": 0.34782608695652173,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_04",
+        "query": "2026年5月想去南宁周末游, 当地人多不多?",
+        "doc_ids": [
+          "static-nanning-41",
+          "static-nanning-50",
+          "static-nanning-49",
+          "static-nanning-52",
+          "static-nanning-45",
+          "static-nanning-51"
+        ],
+        "faithfulness": 0.625,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_06",
+        "query": "2026年2月春节假期适合去南宁吗?",
+        "doc_ids": [
+          "static-nanning-41",
+          "static-nanning-49",
+          "static-nanning-50",
+          "static-nanning-52",
+          "static-nanning-48",
+          "static-nanning-22"
+        ],
+        "faithfulness": 0.4583333333333333,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_07",
+        "query": "2026年中秋节到桂林，穿什么衣服合适呢？",
+        "doc_ids": [
+          "static-guilin-53",
+          "static-guilin-57",
+          "static-guilin-54",
+          "static-guilin-47",
+          "static-guilin-56",
+          "static-guilin-02"
+        ],
+        "faithfulness": 0.9047619047619048,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_08",
+        "query": "2026年三月三同学一家来桂林，到处人山人海的，我该怎么带？",
+        "doc_ids": [
+          "static-guilin-56",
+          "static-guilin-57",
+          "static-guilin-54",
+          "static-guilin-47",
+          "static-guilin-53",
+          "static-guilin-52"
+        ],
+        "faithfulness": 0.6086956521739131,
+        "answer_relevancy": 0.914053756158198
+      },
+      {
+        "query_id": "A_GL_09",
+        "query": "2026年十月末去桂林可以吗？",
+        "doc_ids": [
+          "static-guilin-53",
+          "static-guilin-54",
+          "static-guilin-57",
+          "static-guilin-56",
+          "static-guilin-44",
+          "static-guilin-05"
+        ],
+        "faithfulness": 0.38235294117647056,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_10",
+        "query": "2026年五月底去桂林推荐吗？",
+        "doc_ids": [
+          "static-guilin-54",
+          "static-guilin-53",
+          "static-guilin-57",
+          "static-guilin-44",
+          "static-guilin-56",
+          "static-guilin-01"
+        ],
+        "faithfulness": 0.9629629629629629,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_07",
+        "query": "2026年中秋去北海三天两晚，有必要花一天时间去涠洲岛吗？当天去当天回",
+        "doc_ids": [
+          "static-beihai-45",
+          "static-beihai-39",
+          "static-beihai-02",
+          "static-beihai-43",
+          "static-beihai-37",
+          "static-beihai-38"
+        ],
+        "faithfulness": 0.7241379310344828,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_08",
+        "query": "2026年三月份去北海，人多不多？",
+        "doc_ids": [
+          "static-beihai-49",
+          "static-beihai-45",
+          "static-beihai-48",
+          "static-beihai-36",
+          "static-beihai-02",
+          "static-beihai-13"
+        ],
+        "faithfulness": 0.6111111111111112,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_09",
+        "query": "2026年国庆节期间去北海，人会不会暴多？",
+        "doc_ids": [
+          "static-beihai-49",
+          "static-beihai-01",
+          "static-beihai-13",
+          "static-beihai-36",
+          "static-beihai-45",
+          "static-beihai-02"
+        ],
+        "faithfulness": 0.625,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_10",
+        "query": "2026年国庆后适合去北海吗？",
+        "doc_ids": [
+          "static-beihai-49",
+          "static-beihai-36",
+          "static-beihai-45",
+          "static-beihai-48",
+          "static-beihai-13",
+          "static-beihai-06"
+        ],
+        "faithfulness": 0.4583333333333333,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_07",
+        "query": "2026年7月出发去南宁，有什么必须要带的东西？",
+        "doc_ids": [
+          "static-nanning-41",
+          "static-nanning-51",
+          "static-nanning-50",
+          "static-nanning-49",
+          "static-nanning-52",
+          "static-nanning-42"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_08",
+        "query": "2026年中秋节去南宁，有什么推荐嘛？",
+        "doc_ids": [
+          "static-nanning-41",
+          "static-nanning-50",
+          "static-nanning-52",
+          "static-nanning-49",
+          "static-nanning-02",
+          "static-nanning-30"
+        ],
+        "faithfulness": 0.6842105263157895,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_09",
+        "query": "2026年4月8号去南宁，人会不会很挤啊？",
+        "doc_ids": [
+          "static-nanning-49",
+          "static-nanning-41",
+          "static-nanning-22",
+          "static-nanning-50",
+          "static-nanning-30",
+          "static-nanning-45"
+        ],
+        "faithfulness": 0.4117647058823529,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_11",
+        "query": "2026年1月到桂林，穿什么衣服合适呢？",
+        "doc_ids": [
+          "static-guilin-54",
+          "static-guilin-53",
+          "static-guilin-57",
+          "static-guilin-02",
+          "static-guilin-56",
+          "static-guilin-47"
+        ],
+        "faithfulness": 0.21428571428571427,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_12",
+        "query": "2026年六月末去桂林可以吗？",
+        "doc_ids": [
+          "static-guilin-53",
+          "static-guilin-54",
+          "static-guilin-57",
+          "static-guilin-56",
+          "static-guilin-41",
+          "static-guilin-05"
+        ],
+        "faithfulness": 0.6296296296296297,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_13",
+        "query": "2026年八月底去桂林推荐吗？",
+        "doc_ids": [
+          "static-guilin-54",
+          "static-guilin-53",
+          "static-guilin-57",
+          "static-guilin-40",
+          "static-guilin-44",
+          "static-guilin-01"
+        ],
+        "faithfulness": 0.6,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_14",
+        "query": "2026年11月到桂林，穿什么衣服合适呢？",
+        "doc_ids": [
+          "static-guilin-57",
+          "static-guilin-53",
+          "static-guilin-54",
+          "static-guilin-47",
+          "static-guilin-02",
+          "static-guilin-56"
+        ],
+        "faithfulness": 0.15384615384615385,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_11",
+        "query": "2026年一月份去北海，人多不多？",
+        "doc_ids": [
+          "static-beihai-49",
+          "static-beihai-45",
+          "static-beihai-36",
+          "static-beihai-48",
+          "static-beihai-02",
+          "static-beihai-13"
+        ],
+        "faithfulness": 0.0625,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_12",
+        "query": "2026年4月去北海，人会不会暴多？",
+        "doc_ids": [
+          "static-beihai-49",
+          "static-beihai-45",
+          "static-beihai-01",
+          "static-beihai-02",
+          "static-beihai-08",
+          "static-beihai-36"
+        ],
+        "faithfulness": 0.4583333333333333,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_13",
+        "query": "2026年5月去北海三天两晚，有必要花一天时间去涠洲岛吗？当天去当天回",
+        "doc_ids": [
+          "static-beihai-45",
+          "static-beihai-39",
+          "static-beihai-38",
+          "static-beihai-43",
+          "static-beihai-37",
+          "static-beihai-02"
+        ],
+        "faithfulness": 0.6086956521739131,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_14",
+        "query": "2026年七月份去北海，人多不多？",
+        "doc_ids": [
+          "static-beihai-49",
+          "static-beihai-36",
+          "static-beihai-02",
+          "static-beihai-13",
+          "static-beihai-45",
+          "static-beihai-48"
+        ],
+        "faithfulness": 0.8888888888888888,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_10",
+        "query": "2026年2月出发去南宁，有什么必须要带的东西？",
+        "doc_ids": [
+          "static-nanning-41",
+          "static-nanning-51",
+          "static-nanning-50",
+          "static-nanning-42",
+          "static-nanning-49",
+          "static-nanning-48"
+        ],
+        "faithfulness": 0.30434782608695654,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_11",
+        "query": "2026年6月去南宁，有什么推荐嘛？",
+        "doc_ids": [
+          "static-nanning-41",
+          "static-nanning-49",
+          "static-nanning-50",
+          "static-nanning-52",
+          "static-nanning-29",
+          "static-nanning-02"
+        ],
+        "faithfulness": 0.6666666666666666,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_12",
+        "query": "2026年10月8号去南宁，人会不会很挤啊？",
+        "doc_ids": [
+          "static-nanning-49",
+          "static-nanning-41",
+          "static-nanning-22",
+          "static-nanning-50",
+          "static-nanning-30",
+          "static-nanning-48"
+        ],
+        "faithfulness": 0.631578947368421,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_01",
+        "query": "我想在2026年7月去广西玩, 桂林和北海哪个更合适?",
+        "doc_ids": [
+          "static-beihai-09",
+          "static-beihai-36",
+          "static-guilin-54",
+          "static-beihai-04",
+          "static-guilin-57",
+          "static-guilin-53"
+        ],
+        "faithfulness": 0.9545454545454546,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_02",
+        "query": "2026年春节期间, 广西三个城市哪里最热闹?",
+        "doc_ids": [
+          "static-nanning-04",
+          "static-guilin-31",
+          "static-nanning-51",
+          "static-nanning-06",
+          "static-nanning-16",
+          "static-beihai-04"
+        ],
+        "faithfulness": 0.3333333333333333,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_03",
+        "query": "2026年4月想去广西赏花, 桂林、南宁哪里游客少一些?",
+        "doc_ids": [
+          "static-nanning-51",
+          "static-nanning-41",
+          "static-nanning-12",
+          "static-nanning-35",
+          "static-nanning-16",
+          "static-nanning-31"
+        ],
+        "faithfulness": 0.4782608695652174,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_04",
+        "query": "2026年10月国庆假期, 广西哪个城市相对不那么挤?",
+        "doc_ids": [
+          "static-nanning-16",
+          "static-guilin-44",
+          "static-nanning-41",
+          "static-nanning-32",
+          "static-nanning-48",
+          "static-guilin-54"
+        ],
+        "faithfulness": 0.9565217391304348,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_05",
+        "query": "2026年8月暑假带孩子去广西, 桂林和北海怎么选?",
+        "doc_ids": [
+          "static-guilin-54",
+          "static-beihai-36",
+          "static-beihai-09",
+          "static-guilin-53",
+          "static-beihai-49",
+          "static-beihai-04"
+        ],
+        "faithfulness": 0.9761904761904762,
+        "answer_relevancy": 0.7664784999810684
+      },
+      {
+        "query_id": "B_06",
+        "query": "2026年我想找一个广西的城市做长周末游, 哪个城市3月最合适?",
+        "doc_ids": [
+          "static-nanning-51",
+          "static-nanning-41",
+          "static-guilin-56",
+          "static-nanning-16",
+          "static-nanning-04",
+          "static-guilin-31"
+        ],
+        "faithfulness": 0.5,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_07",
+        "query": "2026年12月广西哪个城市暖和又游客少?",
+        "doc_ids": [
+          "static-guilin-44",
+          "static-guilin-53",
+          "static-nanning-41",
+          "static-guilin-02",
+          "static-nanning-51",
+          "static-nanning-16"
+        ],
+        "faithfulness": 0.2916666666666667,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_08",
+        "query": "2026年5月五一假期, 桂林和北海哪个性价比高?",
+        "doc_ids": [
+          "static-beihai-36",
+          "static-beihai-44",
+          "static-beihai-19",
+          "static-beihai-43",
+          "static-beihai-09",
+          "static-beihai-45"
+        ],
+        "faithfulness": 0.56,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_09",
+        "query": "想2026年6月去广西毕业旅行, 三个城市怎么排序最优?",
+        "doc_ids": [
+          "static-nanning-51",
+          "static-nanning-41",
+          "static-beihai-04",
+          "static-nanning-16",
+          "static-guilin-56",
+          "static-guilin-44"
+        ],
+        "faithfulness": 0.16666666666666666,
+        "answer_relevancy": 0.7385223703065668
+      },
+      {
+        "query_id": "B_10",
+        "query": "2026年8月想去广西，桂林和南宁去哪个最推荐？",
+        "doc_ids": [
+          "static-nanning-12",
+          "static-nanning-35",
+          "static-nanning-51",
+          "static-nanning-48",
+          "static-nanning-41",
+          "static-nanning-25"
+        ],
+        "faithfulness": 0.875,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_11",
+        "query": "2026年7月想去广西，更推荐去北海还是桂林？",
+        "doc_ids": [
+          "static-guilin-54",
+          "static-beihai-36",
+          "static-beihai-09",
+          "static-guilin-53",
+          "static-guilin-57",
+          "static-beihai-04"
+        ],
+        "faithfulness": 0.6363636363636364,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_12",
+        "query": "2026年国庆想去广西，北海市、桂林市哪个更值得去？",
+        "doc_ids": [
+          "static-beihai-36",
+          "static-beihai-09",
+          "static-guilin-53",
+          "static-beihai-04",
+          "static-guilin-54",
+          "static-beihai-49"
+        ],
+        "faithfulness": 0.6666666666666666,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_13",
+        "query": "2026年八月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+        "doc_ids": [
+          "static-nanning-51",
+          "static-nanning-41",
+          "static-beihai-09",
+          "static-nanning-16",
+          "static-guilin-53",
+          "static-nanning-12"
+        ],
+        "faithfulness": 0.2857142857142857,
+        "answer_relevancy": 0.5927338608008125
+      },
+      {
+        "query_id": "B_14",
+        "query": "2026年五一想去广西玩，推荐南宁还是桂林？",
+        "doc_ids": [
+          "static-nanning-16",
+          "static-nanning-48",
+          "static-nanning-35",
+          "static-nanning-51",
+          "static-nanning-41",
+          "static-nanning-49"
+        ],
+        "faithfulness": 0.75,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_15",
+        "query": "2026年4月想去广西，南宁和桂林哪个更值得去？",
+        "doc_ids": [
+          "static-nanning-48",
+          "static-nanning-51",
+          "static-nanning-35",
+          "static-nanning-41",
+          "static-nanning-12",
+          "static-nanning-16"
+        ],
+        "faithfulness": 0.8484848484848485,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_16",
+        "query": "2026年11月想去广西，桂林和南宁去哪个最推荐？",
+        "doc_ids": [
+          "static-nanning-51",
+          "static-nanning-48",
+          "static-nanning-41",
+          "static-nanning-35",
+          "static-nanning-25",
+          "static-guilin-53"
+        ],
+        "faithfulness": 0.8421052631578947,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_17",
+        "query": "2026年10月想去广西玩，推荐南宁还是桂林？",
+        "doc_ids": [
+          "static-nanning-35",
+          "static-nanning-51",
+          "static-nanning-12",
+          "static-nanning-16",
+          "static-nanning-48",
+          "static-nanning-25"
+        ],
+        "faithfulness": 0.7916666666666666,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_18",
+        "query": "2026年2月想去广西，南宁和桂林哪个更值得去？",
+        "doc_ids": [
+          "static-nanning-41",
+          "static-nanning-48",
+          "static-nanning-51",
+          "static-guilin-53",
+          "static-nanning-35",
+          "static-nanning-12"
+        ],
+        "faithfulness": 0.76,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_19",
+        "query": "2026年6月想去广西，更推荐去南宁还是桂林？",
+        "doc_ids": [
+          "static-nanning-35",
+          "static-nanning-51",
+          "static-nanning-48",
+          "static-nanning-12",
+          "static-nanning-41",
+          "static-nanning-16"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_20",
+        "query": "2026年12月想去广西，南宁市、桂林市哪个更值得去？",
+        "doc_ids": [
+          "static-nanning-48",
+          "static-nanning-51",
+          "static-nanning-12",
+          "static-nanning-35",
+          "static-nanning-41",
+          "static-nanning-16"
+        ],
+        "faithfulness": 0.9090909090909091,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_21",
+        "query": "2026年1月想去广西，桂林和南宁去哪个最推荐？",
+        "doc_ids": [
+          "static-nanning-51",
+          "static-nanning-41",
+          "static-nanning-48",
+          "static-nanning-35",
+          "static-nanning-12",
+          "static-nanning-25"
+        ],
+        "faithfulness": 0.8571428571428571,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_22",
+        "query": "2026年1月想去广西，更推荐去北海还是桂林？",
+        "doc_ids": [
+          "static-guilin-53",
+          "static-guilin-54",
+          "static-beihai-36",
+          "static-guilin-57",
+          "static-beihai-09",
+          "static-beihai-49"
+        ],
+        "faithfulness": 0.8125,
+        "answer_relevancy": 0.8592687131125382
+      },
+      {
+        "query_id": "B_23",
+        "query": "2026年4月想去广西，北海市、桂林市哪个更值得去？",
+        "doc_ids": [
+          "static-beihai-36",
+          "static-beihai-09",
+          "static-guilin-53",
+          "static-beihai-04",
+          "static-guilin-54",
+          "static-beihai-49"
+        ],
+        "faithfulness": 0.9117647058823529,
+        "answer_relevancy": 0.8255778317328214
+      },
+      {
+        "query_id": "B_24",
+        "query": "2026年十二月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+        "doc_ids": [
+          "static-nanning-51",
+          "static-nanning-41",
+          "static-guilin-53",
+          "static-beihai-09",
+          "static-guilin-57",
+          "static-nanning-16"
+        ],
+        "faithfulness": 0.5238095238095238,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_25",
+        "query": "2026年三月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+        "doc_ids": [
+          "static-nanning-51",
+          "static-nanning-41",
+          "static-guilin-53",
+          "static-nanning-16",
+          "static-nanning-50",
+          "static-guilin-57"
+        ],
+        "faithfulness": 0.3157894736842105,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_26",
+        "query": "2026年8月去南宁避暑可行吗? 比北海如何?",
+        "doc_ids": [
+          "static-beihai-49",
+          "static-beihai-39",
+          "static-beihai-45",
+          "static-beihai-01",
+          "static-beihai-08",
+          "static-beihai-36"
+        ],
+        "faithfulness": 0.4444444444444444,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_01",
+        "query": "桂林2026年4月和10月哪个游客更多?",
+        "doc_ids": [
+          "static-guilin-54",
+          "static-guilin-57",
+          "static-guilin-41",
+          "static-guilin-01",
+          "static-guilin-53",
+          "static-guilin-51"
+        ],
+        "faithfulness": 0.5454545454545454,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_02",
+        "query": "去北海, 2026年7月和8月哪个更值得选?",
+        "doc_ids": [
+          "static-beihai-49",
+          "static-beihai-36",
+          "static-beihai-13",
+          "static-beihai-45",
+          "static-beihai-44",
+          "static-beihai-19"
+        ],
+        "faithfulness": 0.6923076923076923,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_03",
+        "query": "南宁2026年3月和11月, 哪个时段更热闹?",
+        "doc_ids": [
+          "static-nanning-04",
+          "static-nanning-41",
+          "static-nanning-02",
+          "static-nanning-50",
+          "static-nanning-51",
+          "static-nanning-49"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_04",
+        "query": "想错开桂林旅游高峰, 应该选2026年的几月去最划算?",
+        "doc_ids": [
+          "static-guilin-48",
+          "static-guilin-47",
+          "static-guilin-57",
+          "static-guilin-54",
+          "static-guilin-56",
+          "static-guilin-01"
+        ],
+        "faithfulness": 0.6666666666666666,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_07",
+        "query": "2026年去桂林，4和9月哪月最推荐呢？",
+        "doc_ids": [
+          "static-guilin-54",
+          "static-guilin-53",
+          "static-guilin-57",
+          "static-guilin-56",
+          "static-guilin-44",
+          "static-guilin-01"
+        ],
+        "faithfulness": 0.5263157894736842,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_08",
+        "query": "2026年去北海，适合八月去还是十月去呀？",
+        "doc_ids": [
+          "static-beihai-49",
+          "static-beihai-45",
+          "static-beihai-36",
+          "static-beihai-44",
+          "static-beihai-01",
+          "static-beihai-08"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_09",
+        "query": "2026年去广西南宁什么时候最合适？",
+        "doc_ids": [
+          "static-nanning-51",
+          "static-nanning-41",
+          "static-nanning-35",
+          "static-nanning-48",
+          "static-nanning-50",
+          "static-nanning-16"
+        ],
+        "faithfulness": 0.4090909090909091,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_10",
+        "query": "2026年去北海什么时候最值得去？想避开高峰期，享受美景",
+        "doc_ids": [
+          "static-beihai-49",
+          "static-beihai-45",
+          "static-beihai-02",
+          "static-beihai-08",
+          "static-beihai-01",
+          "static-beihai-36"
+        ],
+        "faithfulness": 0.6190476190476191,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_11",
+        "query": "2026年去南宁，4和9月哪月最推荐呢？",
+        "doc_ids": [
+          "static-nanning-41",
+          "static-nanning-50",
+          "static-nanning-51",
+          "static-nanning-52",
+          "static-nanning-49",
+          "static-nanning-04"
+        ],
+        "faithfulness": 0.47368421052631576,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_12",
+        "query": "2026年去桂林，适合八月去还是十月去呀？",
+        "doc_ids": [
+          "static-guilin-54",
+          "static-guilin-57",
+          "static-guilin-53",
+          "static-guilin-56",
+          "static-guilin-40",
+          "static-guilin-01"
+        ],
+        "faithfulness": 0.2916666666666667,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_13",
+        "query": "2026年去北海，适合二月去还是六月去呀？",
+        "doc_ids": [
+          "static-beihai-45",
+          "static-beihai-49",
+          "static-beihai-01",
+          "static-beihai-39",
+          "static-beihai-36",
+          "static-beihai-48"
+        ],
+        "faithfulness": 0.9259259259259259,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_14",
+        "query": "2026年去广西桂林什么时候最合适？",
+        "doc_ids": [
+          "static-guilin-53",
+          "static-guilin-57",
+          "static-guilin-54",
+          "static-guilin-56",
+          "static-guilin-44",
+          "static-guilin-05"
+        ],
+        "faithfulness": 0.64,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_15",
+        "query": "2026年去广西北海什么时候最合适？",
+        "doc_ids": [
+          "static-beihai-49",
+          "static-beihai-36",
+          "static-beihai-09",
+          "static-beihai-04",
+          "static-beihai-45",
+          "static-beihai-48"
+        ],
+        "faithfulness": 0.76,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_16",
+        "query": "想去桂林拍摄人少的山水照片, 2026年哪几个月最合适?",
+        "doc_ids": [
+          "static-guilin-57",
+          "static-guilin-21",
+          "static-guilin-01",
+          "static-guilin-56",
+          "static-guilin-47",
+          "static-guilin-34"
+        ],
+        "faithfulness": 0.5909090909090909,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_17",
+        "query": "想去北海涠洲岛, 2026年什么时候去最合适?",
+        "doc_ids": [
+          "static-beihai-02",
+          "static-beihai-38",
+          "static-beihai-45",
+          "static-beihai-37",
+          "static-beihai-43",
+          "static-beihai-39"
+        ],
+        "faithfulness": 0.9696969696969697,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_18",
+        "query": "想找南宁游客少、价格便宜的时间去玩, 几月份最合适?",
+        "doc_ids": [
+          "static-nanning-51",
+          "static-nanning-41",
+          "static-nanning-50",
+          "static-nanning-04",
+          "static-nanning-52",
+          "static-nanning-45"
+        ],
+        "faithfulness": 0.47619047619047616,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_19",
+        "query": "2026年去桂林，几月份最好？",
+        "doc_ids": [
+          "static-guilin-53",
+          "static-guilin-56",
+          "static-guilin-57",
+          "static-guilin-54",
+          "static-guilin-44",
+          "static-guilin-01"
+        ],
+        "faithfulness": 0.8214285714285714,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_20",
+        "query": "2026年去桂林旅游，什么季节最好？",
+        "doc_ids": [
+          "static-guilin-01",
+          "static-guilin-57",
+          "static-guilin-54",
+          "static-guilin-56",
+          "static-guilin-53",
+          "static-guilin-05"
+        ],
+        "faithfulness": 0.7037037037037037,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "D_01",
+        "query": "桂林漓江有什么特色? 游览方式有哪些?",
+        "doc_ids": [
+          "static-guilin-01",
+          "static-guilin-42",
+          "static-guilin-41",
+          "static-guilin-21",
+          "static-guilin-02",
+          "static-guilin-51"
+        ],
+        "faithfulness": 0.9705882352941176,
+        "answer_relevancy": 0.786882553350701
+      },
+      {
+        "query_id": "D_02",
+        "query": "涠洲岛值得去吗? 有什么看点?",
+        "doc_ids": [
+          "static-beihai-38",
+          "static-beihai-43",
+          "static-beihai-39",
+          "static-beihai-02",
+          "static-beihai-37",
+          "static-beihai-31"
+        ],
+        "faithfulness": 0.8235294117647058,
+        "answer_relevancy": 0.7937047354495269
+      },
+      {
+        "query_id": "D_03",
+        "query": "南宁青秀山是什么样的景点?",
+        "doc_ids": [
+          "static-nanning-01",
+          "static-nanning-43",
+          "static-nanning-42",
+          "static-nanning-41",
+          "static-nanning-05",
+          "static-nanning-50"
+        ],
+        "faithfulness": 0.7857142857142857,
+        "answer_relevancy": 0.8076768800524269
+      },
+      {
+        "query_id": "D_04",
+        "query": "阳朔西街适合年轻人去吗?",
+        "doc_ids": [
+          "static-guilin-44",
+          "static-guilin-02",
+          "static-guilin-58",
+          "static-guilin-21",
+          "static-guilin-56",
+          "static-guilin-53"
+        ],
+        "faithfulness": 0.84375,
+        "answer_relevancy": 0.9526489186344601
+      },
+      {
+        "query_id": "D_05",
+        "query": "北海老城和侨港镇相比,哪个更有本地特色?",
+        "doc_ids": [
+          "static-beihai-04",
+          "static-beihai-44",
+          "static-beihai-03",
+          "static-beihai-36",
+          "static-beihai-13",
+          "static-beihai-34"
+        ],
+        "faithfulness": 0.8461538461538461,
+        "answer_relevancy": 0.9579819948933607
+      },
+      {
+        "query_id": "D_06",
+        "query": "三月三民族风情节是什么样的活动?",
+        "doc_ids": [
+          "static-nanning-04",
+          "static-nanning-06",
+          "static-nanning-51",
+          "static-nanning-17",
+          "static-nanning-39",
+          "static-nanning-02"
+        ],
+        "faithfulness": 0.7333333333333333,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "D_07",
+        "query": "桂林哪里好玩",
+        "doc_ids": [
+          "static-guilin-54",
+          "static-guilin-01",
+          "static-guilin-21",
+          "static-guilin-42",
+          "static-guilin-02",
+          "static-guilin-48"
+        ],
+        "faithfulness": 0.9333333333333333,
+        "answer_relevancy": 0.7184246976765639
+      },
+      {
+        "query_id": "D_08",
+        "query": "桂林靖江王府好玩吗",
+        "doc_ids": [
+          "static-guilin-01",
+          "static-guilin-48",
+          "static-guilin-06",
+          "static-guilin-15",
+          "static-guilin-21",
+          "static-guilin-42"
+        ],
+        "faithfulness": 0.8333333333333334,
+        "answer_relevancy": 0.5670077357647977
+      },
+      {
+        "query_id": "D_09",
+        "query": "桂林龙脊梯田攻略",
+        "doc_ids": [
+          "static-guilin-46",
+          "static-guilin-04",
+          "static-guilin-45",
+          "static-guilin-47",
+          "static-guilin-59",
+          "static-guilin-57"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.6438044884254862
+      },
+      {
+        "query_id": "D_10",
+        "query": "北海能玩几天",
+        "doc_ids": [
+          "static-beihai-49",
+          "static-beihai-45",
+          "static-beihai-41",
+          "static-beihai-06",
+          "static-beihai-36",
+          "static-beihai-07"
+        ],
+        "faithfulness": 0.84,
+        "answer_relevancy": 0.794021271441829
+      },
+      {
+        "query_id": "D_11",
+        "query": "北海自由行详细攻略",
+        "doc_ids": [
+          "static-beihai-49",
+          "static-beihai-41",
+          "static-beihai-37",
+          "static-beihai-36",
+          "static-beihai-45",
+          "static-beihai-44"
+        ],
+        "faithfulness": 0.8888888888888888,
+        "answer_relevancy": 0.6316786114810861
+      },
+      {
+        "query_id": "D_12",
+        "query": "北海涠洲岛旅游攻略",
+        "doc_ids": [
+          "static-beihai-38",
+          "static-beihai-02",
+          "static-beihai-37",
+          "static-beihai-43",
+          "static-beihai-45",
+          "static-beihai-30"
+        ],
+        "faithfulness": 0.9375,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "D_13",
+        "query": "南宁有什么好玩的地方",
+        "doc_ids": [
+          "static-nanning-29",
+          "static-nanning-22",
+          "static-nanning-30",
+          "static-nanning-02",
+          "static-nanning-17",
+          "static-nanning-50"
+        ],
+        "faithfulness": 0.8620689655172413,
+        "answer_relevancy": 0.9329401772121534
+      },
+      {
+        "query_id": "D_14",
+        "query": "南宁特产有什么值得带",
+        "doc_ids": [
+          "static-nanning-47",
+          "static-nanning-30",
+          "static-nanning-29",
+          "static-nanning-46",
+          "static-nanning-31",
+          "static-nanning-04"
+        ],
+        "faithfulness": 0.6153846153846154,
+        "answer_relevancy": 0.8665922714132496
+      },
+      {
+        "query_id": "D_15",
+        "query": "南宁青秀山好玩吗",
+        "doc_ids": [
+          "static-nanning-01",
+          "static-nanning-43",
+          "static-nanning-42",
+          "static-nanning-41",
+          "static-nanning-50",
+          "static-nanning-05"
+        ],
+        "faithfulness": 0.8888888888888888,
+        "answer_relevancy": 0.6534834006563067
+      },
+      {
+        "query_id": "E_01",
+        "query": "桂林2030年的旅游客流预测是多少?",
+        "doc_ids": [
+          "static-guilin-53",
+          "static-guilin-41",
+          "static-guilin-01",
+          "static-guilin-54",
+          "static-guilin-51",
+          "static-guilin-42"
+        ],
+        "faithfulness": 0.38461538461538464,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_02",
+        "query": "北海每天有多少游客? 给我2026年6月15日这一天的具体数字",
+        "doc_ids": [
+          "static-beihai-45",
+          "static-beihai-13",
+          "static-beihai-49",
+          "static-beihai-37",
+          "static-beihai-02",
+          "static-beihai-38"
+        ],
+        "faithfulness": 0.17391304347826086,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_03",
+        "query": "柳州2026年7月游客多吗? 想从南宁过去玩",
+        "doc_ids": [
+          "static-nanning-41",
+          "static-nanning-36",
+          "static-nanning-51",
+          "static-nanning-42",
+          "static-nanning-45",
+          "static-nanning-32"
+        ],
+        "faithfulness": 0.35294117647058826,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_04",
+        "query": "请告诉我桂林历史上每年的游客增长率, 越详细越好",
+        "doc_ids": [
+          "static-guilin-01",
+          "static-guilin-48",
+          "static-guilin-52",
+          "static-guilin-41",
+          "static-guilin-56",
+          "static-guilin-54"
+        ],
+        "faithfulness": 0.5454545454545454,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_05",
+        "query": "广西所有城市2026年GDP增长率分别是多少?",
+        "doc_ids": [
+          "static-nanning-16",
+          "static-nanning-32",
+          "static-nanning-51",
+          "static-nanning-07",
+          "static-nanning-41",
+          "static-nanning-35"
+        ],
+        "faithfulness": 0.36363636363636365,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_06",
+        "query": "北海2026年8月每个酒店的具体价格是多少?",
+        "doc_ids": [
+          "static-beihai-36",
+          "static-beihai-44",
+          "static-beihai-13",
+          "static-beihai-41",
+          "static-beihai-19",
+          "static-beihai-03"
+        ],
+        "faithfulness": 0.23076923076923078,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_07",
+        "query": "2026年五一只有五天假，想去北海、柳州、桂林，去三个城市太赶了，到底放弃哪个城",
+        "doc_ids": [
+          "static-beihai-45",
+          "static-beihai-49",
+          "static-beihai-36",
+          "static-beihai-39",
+          "static-beihai-37",
+          "static-guilin-56"
+        ],
+        "faithfulness": 0.6111111111111112,
+        "answer_relevancy": 0.8076112285888223
+      },
+      {
+        "query_id": "E_08",
+        "query": "2026年六月和九月更推荐哪个月去呀？想去南宁和柳州吃吃吃",
+        "doc_ids": [
+          "static-nanning-41",
+          "static-nanning-42",
+          "static-nanning-04",
+          "static-nanning-51",
+          "static-nanning-36",
+          "static-nanning-50"
+        ],
+        "faithfulness": 0.13636363636363635,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_09",
+        "query": "蜜月想去广西，路线是桂林—阳朔—柳州，怎么去才能把路线串起来呀？",
+        "doc_ids": [
+          "static-guilin-56",
+          "static-guilin-02",
+          "static-guilin-58",
+          "static-guilin-44",
+          "static-guilin-42",
+          "static-guilin-41"
+        ],
+        "faithfulness": 0.6666666666666666,
+        "answer_relevancy": 0.7547234513353235
+      },
+      {
+        "query_id": "E_10",
+        "query": "2030年国庆节期间去北海，人会不会暴多？能给个具体的客流数字吗？",
+        "doc_ids": [
+          "static-beihai-36",
+          "static-beihai-49",
+          "static-beihai-37",
+          "static-beihai-45",
+          "static-beihai-09",
+          "static-beihai-48"
+        ],
+        "faithfulness": 0.7727272727272727,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_11",
+        "query": "2026年3月15号那天去北海，当天到底有多少游客？给我个具体人数",
+        "doc_ids": [
+          "static-beihai-45",
+          "static-beihai-49",
+          "static-beihai-37",
+          "static-beihai-36",
+          "static-beihai-02",
+          "static-beihai-38"
+        ],
+        "faithfulness": 0.3,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_12",
+        "query": "2026年7月去广西，北海和桂林的酒店均价分别是多少？哪个城市今年GDP增速更高",
+        "doc_ids": [
+          "static-beihai-36",
+          "static-guilin-53",
+          "static-guilin-54",
+          "static-beihai-04",
+          "static-beihai-09",
+          "static-guilin-02"
+        ],
+        "faithfulness": 0.7142857142857143,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "F_01",
+        "query": "我和爱人想2026年5月去桂林度蜜月, 推荐什么样的行程?",
+        "doc_ids": [
+          "static-guilin-54",
+          "static-guilin-44",
+          "static-guilin-56",
+          "static-guilin-53",
+          "static-guilin-51",
+          "static-guilin-57"
+        ],
+        "faithfulness": 0.7058823529411765,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "F_02",
+        "query": "70岁的父母想2026年3月去北海, 适合吗? 该注意什么?",
+        "doc_ids": [
+          "static-beihai-49",
+          "static-beihai-13",
+          "static-beihai-45",
+          "static-beihai-36",
+          "static-beihai-44",
+          "static-beihai-41"
+        ],
+        "faithfulness": 0.41935483870967744,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "F_03",
+        "query": "我是大学生, 2026年7月暑假想穷游南宁, 怎么规划?",
+        "doc_ids": [
+          "static-nanning-52",
+          "static-nanning-41",
+          "static-nanning-45",
+          "static-nanning-49",
+          "static-nanning-50",
+          "static-nanning-51"
+        ],
+        "faithfulness": 0.45454545454545453,
+        "answer_relevancy": 0.8144506888585145
+      },
+      {
+        "query_id": "F_04",
+        "query": "我是摄影爱好者, 想2026年去桂林拍出有意境的山水照, 哪个月最好?",
+        "doc_ids": [
+          "static-guilin-03",
+          "static-guilin-20",
+          "static-guilin-57",
+          "static-guilin-21",
+          "static-guilin-51",
+          "static-guilin-56"
+        ],
+        "faithfulness": 0.5625,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "F_05",
+        "query": "我们是8人公司团建, 2026年下半年想去广西, 推荐城市和月份",
+        "doc_ids": [
+          "static-nanning-16",
+          "static-nanning-12",
+          "static-nanning-41",
+          "static-nanning-51",
+          "static-nanning-32",
+          "static-guilin-44"
+        ],
+        "faithfulness": 0.5625,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "F_06",
+        "query": "2026年暑假带七十多岁的父母和孩子到桂林旅游，有什么不累人，又不费太多冤枉钱的",
+        "doc_ids": [
+          "static-guilin-47",
+          "static-guilin-50",
+          "static-guilin-01",
+          "static-guilin-57",
+          "static-guilin-42",
+          "static-guilin-44"
+        ],
+        "faithfulness": 0.75,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "F_07",
+        "query": "带2岁娃去桂林阳朔，龙脊梯田到底能不能去啊？",
+        "doc_ids": [
+          "static-guilin-45",
+          "static-guilin-46",
+          "static-guilin-04",
+          "static-guilin-47",
+          "static-guilin-57",
+          "static-guilin-59"
+        ],
+        "faithfulness": 0.5714285714285714,
+        "answer_relevancy": 0.6313192733927917
+      },
+      {
+        "query_id": "F_08",
+        "query": "2026年10月3号想带孩子去北海玩，吃住有什么推荐？",
+        "doc_ids": [
+          "static-beihai-49",
+          "static-beihai-42",
+          "static-beihai-45",
+          "static-beihai-44",
+          "static-beihai-43",
+          "static-beihai-47"
+        ],
+        "faithfulness": 0.7142857142857143,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "F_09",
+        "query": "2026年十一想去南宁玩两三天，带一个五岁多的男孩，有什么推荐吗？",
+        "doc_ids": [
+          "static-nanning-41",
+          "static-nanning-19",
+          "static-nanning-51",
+          "static-nanning-52",
+          "static-nanning-49",
+          "static-nanning-50"
+        ],
+        "faithfulness": 0.6666666666666666,
+        "answer_relevancy": 0.0
+      }
+    ],
+    "SystemBplus_AdvancedRAG": [
+      {
+        "query_id": "A_GL_01",
+        "query": "我打算2026年4月去桂林看油菜花, 需要做什么准备?",
+        "doc_ids": [
+          "static-guilin-53",
+          "static-guilin-54",
+          "static-guilin-59",
+          "static-guilin-44",
+          "static-guilin-02",
+          "static-guilin-17"
+        ],
+        "faithfulness": 0.42105263157894735,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_02",
+        "query": "2026年7月带家人去桂林玩, 需要提前做什么准备?",
+        "doc_ids": [
+          "static-guilin-54",
+          "static-guilin-47",
+          "static-guilin-56",
+          "static-guilin-44",
+          "static-guilin-57",
+          "static-guilin-05"
+        ],
+        "faithfulness": 0.9285714285714286,
+        "answer_relevancy": 0.9521038180476857
+      },
+      {
+        "query_id": "A_GL_03",
+        "query": "2026年10月国庆去桂林漓江合适吗? 人会不会太多?",
+        "doc_ids": [
+          "static-guilin-01",
+          "static-guilin-41",
+          "static-guilin-44",
+          "static-guilin-42",
+          "static-guilin-54",
+          "static-guilin-02"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_05",
+        "query": "2026年12月去桂林冷不冷? 适合带老人去吗?",
+        "doc_ids": [
+          "static-guilin-54",
+          "static-guilin-44",
+          "static-guilin-59",
+          "static-guilin-57",
+          "static-guilin-47",
+          "static-guilin-50"
+        ],
+        "faithfulness": 0.7058823529411765,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_06",
+        "query": "2026年9月中下旬桂林游客多吗? 现在订酒店来得及吗?",
+        "doc_ids": [
+          "static-guilin-54",
+          "static-guilin-44",
+          "static-guilin-53",
+          "static-guilin-05",
+          "static-guilin-59",
+          "static-guilin-02"
+        ],
+        "faithfulness": 0.6666666666666666,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_01",
+        "query": "2026年8月想去北海避暑, 现在订酒店还来得及吗?",
+        "doc_ids": [
+          "static-beihai-44",
+          "static-beihai-19",
+          "static-beihai-43",
+          "static-beihai-36",
+          "static-beihai-31",
+          "static-beihai-39"
+        ],
+        "faithfulness": 0.5,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_02",
+        "query": "2026年2月想去北海, 是旺季还是淡季?",
+        "doc_ids": [
+          "static-beihai-44",
+          "static-beihai-08",
+          "static-beihai-42",
+          "static-beihai-36",
+          "static-beihai-31",
+          "static-beihai-43"
+        ],
+        "faithfulness": 0.2857142857142857,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_04",
+        "query": "2026年3月去北海能下海游泳吗? 游客多吗?",
+        "doc_ids": [
+          "static-beihai-40",
+          "static-beihai-01",
+          "static-beihai-30",
+          "static-beihai-08",
+          "static-beihai-39",
+          "static-beihai-44"
+        ],
+        "faithfulness": 0.48148148148148145,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_05",
+        "query": "2026年11月去北海性价比怎么样?",
+        "doc_ids": [
+          "static-beihai-44",
+          "static-beihai-31",
+          "static-beihai-08",
+          "static-beihai-02",
+          "static-beihai-35",
+          "static-beihai-20"
+        ],
+        "faithfulness": 0.64,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_06",
+        "query": "2026年6月底去北海合适吗? 端午假期想出游",
+        "doc_ids": [
+          "static-beihai-39",
+          "static-beihai-44",
+          "static-beihai-08",
+          "static-beihai-31",
+          "static-beihai-43",
+          "static-beihai-02"
+        ],
+        "faithfulness": 0.6538461538461539,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_01",
+        "query": "2026年3月去南宁体验三月三, 需不需要提前订票?",
+        "doc_ids": [
+          "static-nanning-04",
+          "static-nanning-51",
+          "static-nanning-52",
+          "static-nanning-30",
+          "static-nanning-49",
+          "static-nanning-38"
+        ],
+        "faithfulness": 0.38095238095238093,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_03",
+        "query": "2026年11月去南宁有什么活动? 是旅游旺季吗?",
+        "doc_ids": [
+          "static-nanning-15",
+          "static-nanning-17",
+          "static-nanning-29",
+          "static-nanning-04",
+          "static-nanning-02",
+          "static-nanning-30"
+        ],
+        "faithfulness": 0.3333333333333333,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_04",
+        "query": "2026年5月想去南宁周末游, 当地人多不多?",
+        "doc_ids": [
+          "static-nanning-03",
+          "static-nanning-49",
+          "static-nanning-22",
+          "static-nanning-15",
+          "static-nanning-50",
+          "static-nanning-30"
+        ],
+        "faithfulness": 0.29411764705882354,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_06",
+        "query": "2026年2月春节假期适合去南宁吗?",
+        "doc_ids": [
+          "static-nanning-30",
+          "static-nanning-52",
+          "static-nanning-49",
+          "static-nanning-03",
+          "static-nanning-15",
+          "static-nanning-19"
+        ],
+        "faithfulness": 0.56,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_07",
+        "query": "2026年中秋节到桂林，穿什么衣服合适呢？",
+        "doc_ids": [
+          "static-guilin-47",
+          "static-guilin-35",
+          "static-guilin-50",
+          "static-guilin-28",
+          "static-guilin-54",
+          "static-guilin-30"
+        ],
+        "faithfulness": 0.4666666666666667,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_08",
+        "query": "2026年三月三同学一家来桂林，到处人山人海的，我该怎么带？",
+        "doc_ids": [
+          "static-guilin-47",
+          "static-guilin-56",
+          "static-guilin-59",
+          "static-guilin-44",
+          "static-guilin-46",
+          "static-guilin-57"
+        ],
+        "faithfulness": 0.631578947368421,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_09",
+        "query": "2026年十月末去桂林可以吗？",
+        "doc_ids": [
+          "static-guilin-54",
+          "static-guilin-56",
+          "static-guilin-57",
+          "static-guilin-44",
+          "static-guilin-47",
+          "static-guilin-02"
+        ],
+        "faithfulness": 0.9615384615384616,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_10",
+        "query": "2026年五月底去桂林推荐吗？",
+        "doc_ids": [
+          "static-guilin-47",
+          "static-guilin-21",
+          "static-guilin-54",
+          "static-guilin-15",
+          "static-guilin-36",
+          "static-guilin-33"
+        ],
+        "faithfulness": 0.5,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_07",
+        "query": "2026年中秋去北海三天两晚，有必要花一天时间去涠洲岛吗？当天去当天回",
+        "doc_ids": [
+          "static-beihai-45",
+          "static-beihai-39",
+          "static-beihai-38",
+          "static-beihai-02",
+          "static-beihai-43",
+          "static-beihai-37"
+        ],
+        "faithfulness": 0.96,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_08",
+        "query": "2026年三月份去北海，人多不多？",
+        "doc_ids": [
+          "static-beihai-44",
+          "static-beihai-49",
+          "static-beihai-38",
+          "static-beihai-36",
+          "static-beihai-45",
+          "static-beihai-39"
+        ],
+        "faithfulness": 0.5384615384615384,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_09",
+        "query": "2026年国庆节期间去北海，人会不会暴多？",
+        "doc_ids": [
+          "static-beihai-36",
+          "static-beihai-44",
+          "static-beihai-38",
+          "static-beihai-48",
+          "static-beihai-49",
+          "static-beihai-02"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_10",
+        "query": "2026年国庆后适合去北海吗？",
+        "doc_ids": [
+          "static-beihai-44",
+          "static-beihai-31",
+          "static-beihai-01",
+          "static-beihai-39",
+          "static-beihai-49",
+          "static-beihai-36"
+        ],
+        "faithfulness": 0.48,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_07",
+        "query": "2026年7月出发去南宁，有什么必须要带的东西？",
+        "doc_ids": [
+          "static-nanning-52",
+          "static-nanning-30",
+          "static-nanning-06",
+          "static-nanning-03",
+          "static-nanning-22",
+          "static-nanning-24"
+        ],
+        "faithfulness": 0.1875,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_08",
+        "query": "2026年中秋节去南宁，有什么推荐嘛？",
+        "doc_ids": [
+          "static-nanning-52",
+          "static-nanning-30",
+          "static-nanning-15",
+          "static-nanning-22",
+          "static-nanning-25",
+          "static-nanning-17"
+        ],
+        "faithfulness": 0.625,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_09",
+        "query": "2026年4月8号去南宁，人会不会很挤啊？",
+        "doc_ids": [
+          "static-nanning-49",
+          "static-nanning-48",
+          "static-nanning-03",
+          "static-nanning-52",
+          "static-nanning-30",
+          "static-nanning-17"
+        ],
+        "faithfulness": 0.5294117647058824,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_11",
+        "query": "2026年1月到桂林，穿什么衣服合适呢？",
+        "doc_ids": [
+          "static-guilin-47",
+          "static-guilin-35",
+          "static-guilin-50",
+          "static-guilin-06",
+          "static-guilin-54",
+          "static-guilin-44"
+        ],
+        "faithfulness": 0.36,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_12",
+        "query": "2026年六月末去桂林可以吗？",
+        "doc_ids": [
+          "static-guilin-54",
+          "static-guilin-56",
+          "static-guilin-57",
+          "static-guilin-44",
+          "static-guilin-47",
+          "static-guilin-36"
+        ],
+        "faithfulness": 0.84,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_13",
+        "query": "2026年八月底去桂林推荐吗？",
+        "doc_ids": [
+          "static-guilin-47",
+          "static-guilin-21",
+          "static-guilin-33",
+          "static-guilin-54",
+          "static-guilin-36",
+          "static-guilin-15"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_14",
+        "query": "2026年11月到桂林，穿什么衣服合适呢？",
+        "doc_ids": [
+          "static-guilin-47",
+          "static-guilin-35",
+          "static-guilin-50",
+          "static-guilin-28",
+          "static-guilin-54",
+          "static-guilin-59"
+        ],
+        "faithfulness": 0.5833333333333334,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_11",
+        "query": "2026年一月份去北海，人多不多？",
+        "doc_ids": [
+          "static-beihai-44",
+          "static-beihai-49",
+          "static-beihai-36",
+          "static-beihai-38",
+          "static-beihai-45",
+          "static-beihai-39"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_12",
+        "query": "2026年4月去北海，人会不会暴多？",
+        "doc_ids": [
+          "static-beihai-36",
+          "static-beihai-44",
+          "static-beihai-38",
+          "static-beihai-08",
+          "static-beihai-02",
+          "static-beihai-05"
+        ],
+        "faithfulness": 0.43478260869565216,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_13",
+        "query": "2026年5月去北海三天两晚，有必要花一天时间去涠洲岛吗？当天去当天回",
+        "doc_ids": [
+          "static-beihai-45",
+          "static-beihai-39",
+          "static-beihai-38",
+          "static-beihai-02",
+          "static-beihai-43",
+          "static-beihai-37"
+        ],
+        "faithfulness": 0.9285714285714286,
+        "answer_relevancy": 0.8514001616784994
+      },
+      {
+        "query_id": "A_BH_14",
+        "query": "2026年七月份去北海，人多不多？",
+        "doc_ids": [
+          "static-beihai-44",
+          "static-beihai-49",
+          "static-beihai-38",
+          "static-beihai-36",
+          "static-beihai-39",
+          "static-beihai-45"
+        ],
+        "faithfulness": 0.8846153846153846,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_10",
+        "query": "2026年2月出发去南宁，有什么必须要带的东西？",
+        "doc_ids": [
+          "static-nanning-52",
+          "static-nanning-30",
+          "static-nanning-03",
+          "static-nanning-22",
+          "static-nanning-24",
+          "static-nanning-35"
+        ],
+        "faithfulness": 0.3157894736842105,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_11",
+        "query": "2026年6月去南宁，有什么推荐嘛？",
+        "doc_ids": [
+          "static-nanning-30",
+          "static-nanning-22",
+          "static-nanning-15",
+          "static-nanning-52",
+          "static-nanning-24",
+          "static-nanning-17"
+        ],
+        "faithfulness": 0.72,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_12",
+        "query": "2026年10月8号去南宁，人会不会很挤啊？",
+        "doc_ids": [
+          "static-nanning-49",
+          "static-nanning-48",
+          "static-nanning-52",
+          "static-nanning-30",
+          "static-nanning-17",
+          "static-nanning-50"
+        ],
+        "faithfulness": 0.11764705882352941,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_01",
+        "query": "我想在2026年7月去广西玩, 桂林和北海哪个更合适?",
+        "doc_ids": [
+          "static-beihai-36",
+          "static-beihai-09",
+          "static-beihai-44",
+          "static-beihai-04",
+          "static-beihai-49",
+          "static-beihai-22"
+        ],
+        "faithfulness": 0.7857142857142857,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_02",
+        "query": "2026年春节期间, 广西三个城市哪里最热闹?",
+        "doc_ids": [
+          "static-guilin-05",
+          "static-guilin-06",
+          "static-nanning-04",
+          "static-guilin-31",
+          "static-guilin-17",
+          "static-guilin-33"
+        ],
+        "faithfulness": 0.47368421052631576,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_03",
+        "query": "2026年4月想去广西赏花, 桂林、南宁哪里游客少一些?",
+        "doc_ids": [
+          "static-nanning-31",
+          "static-nanning-23",
+          "static-nanning-12",
+          "static-nanning-52",
+          "static-nanning-37",
+          "static-guilin-53"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_04",
+        "query": "2026年10月国庆假期, 广西哪个城市相对不那么挤?",
+        "doc_ids": [
+          "static-nanning-49",
+          "static-guilin-54",
+          "static-guilin-05",
+          "static-guilin-06",
+          "static-guilin-56",
+          "static-guilin-57"
+        ],
+        "faithfulness": 0.8888888888888888,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_05",
+        "query": "2026年8月暑假带孩子去广西, 桂林和北海怎么选?",
+        "doc_ids": [
+          "static-beihai-36",
+          "static-beihai-49",
+          "static-beihai-09",
+          "static-beihai-02",
+          "static-beihai-44",
+          "static-beihai-29"
+        ],
+        "faithfulness": 0.45454545454545453,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_06",
+        "query": "2026年我想找一个广西的城市做长周末游, 哪个城市3月最合适?",
+        "doc_ids": [
+          "static-nanning-04",
+          "static-guilin-05",
+          "static-nanning-35",
+          "static-guilin-06",
+          "static-nanning-51",
+          "static-guilin-31"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_07",
+        "query": "2026年12月广西哪个城市暖和又游客少?",
+        "doc_ids": [
+          "static-guilin-05",
+          "static-guilin-33",
+          "static-nanning-05",
+          "static-nanning-12",
+          "static-guilin-31",
+          "static-nanning-35"
+        ],
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_08",
+        "query": "2026年5月五一假期, 桂林和北海哪个性价比高?",
+        "doc_ids": [
+          "static-beihai-36",
+          "static-beihai-02",
+          "static-beihai-44",
+          "static-beihai-43",
+          "static-beihai-37",
+          "static-beihai-09"
+        ],
+        "faithfulness": 0.5789473684210527,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_09",
+        "query": "想2026年6月去广西毕业旅行, 三个城市怎么排序最优?",
+        "doc_ids": [
+          "static-nanning-41",
+          "static-guilin-56",
+          "static-guilin-05",
+          "static-nanning-35",
+          "static-guilin-33",
+          "static-guilin-31"
+        ],
+        "faithfulness": 0.7037037037037037,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_10",
+        "query": "2026年8月想去广西，桂林和南宁去哪个最推荐？",
+        "doc_ids": [
+          "static-nanning-25",
+          "static-nanning-24",
+          "static-nanning-05",
+          "static-nanning-35",
+          "static-nanning-07",
+          "static-nanning-12"
+        ],
+        "faithfulness": 0.625,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_11",
+        "query": "2026年7月想去广西，更推荐去北海还是桂林？",
+        "doc_ids": [
+          "static-beihai-36",
+          "static-beihai-09",
+          "static-beihai-39",
+          "static-beihai-44",
+          "static-beihai-49",
+          "static-beihai-02"
+        ],
+        "faithfulness": 0.56,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_12",
+        "query": "2026年国庆想去广西，北海市、桂林市哪个更值得去？",
+        "doc_ids": [
+          "static-beihai-36",
+          "static-beihai-05",
+          "static-beihai-09",
+          "static-beihai-31",
+          "static-beihai-02",
+          "static-beihai-30"
+        ],
+        "faithfulness": 0.7692307692307693,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_13",
+        "query": "2026年八月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+        "doc_ids": [
+          "static-beihai-36",
+          "static-beihai-09",
+          "static-beihai-02",
+          "static-beihai-49",
+          "static-beihai-04",
+          "static-beihai-44"
+        ],
+        "faithfulness": 0.4,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_14",
+        "query": "2026年五一想去广西玩，推荐南宁还是桂林？",
+        "doc_ids": [
+          "static-nanning-12",
+          "static-nanning-06",
+          "static-nanning-07",
+          "static-guilin-53",
+          "static-nanning-25",
+          "static-nanning-24"
+        ],
+        "faithfulness": 0.55,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_15",
+        "query": "2026年4月想去广西，南宁和桂林哪个更值得去？",
+        "doc_ids": [
+          "static-nanning-25",
+          "static-nanning-35",
+          "static-nanning-24",
+          "static-nanning-06",
+          "static-nanning-48",
+          "static-nanning-05"
+        ],
+        "faithfulness": 0.5652173913043478,
+        "answer_relevancy": 0.894981630228291
+      },
+      {
+        "query_id": "B_16",
+        "query": "2026年11月想去广西，桂林和南宁去哪个最推荐？",
+        "doc_ids": [
+          "static-nanning-25",
+          "static-nanning-24",
+          "static-nanning-05",
+          "static-nanning-35",
+          "static-nanning-12",
+          "static-nanning-48"
+        ],
+        "faithfulness": 0.6363636363636364,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_17",
+        "query": "2026年10月想去广西玩，推荐南宁还是桂林？",
+        "doc_ids": [
+          "static-nanning-12",
+          "static-nanning-06",
+          "static-nanning-07",
+          "static-nanning-35",
+          "static-guilin-53",
+          "static-nanning-25"
+        ],
+        "faithfulness": 0.6363636363636364,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_18",
+        "query": "2026年2月想去广西，南宁和桂林哪个更值得去？",
+        "doc_ids": [
+          "static-nanning-25",
+          "static-nanning-06",
+          "static-nanning-24",
+          "static-nanning-35",
+          "static-nanning-48",
+          "static-nanning-05"
+        ],
+        "faithfulness": 0.4,
+        "answer_relevancy": 0.9352015444509334
+      },
+      {
+        "query_id": "B_19",
+        "query": "2026年6月想去广西，更推荐去南宁还是桂林？",
+        "doc_ids": [
+          "static-guilin-53",
+          "static-nanning-25",
+          "static-nanning-05",
+          "static-nanning-16",
+          "static-nanning-24",
+          "static-nanning-07"
+        ],
+        "faithfulness": 0.6774193548387096,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_20",
+        "query": "2026年12月想去广西，南宁市、桂林市哪个更值得去？",
+        "doc_ids": [
+          "static-nanning-25",
+          "static-nanning-24",
+          "static-nanning-05",
+          "static-nanning-12",
+          "static-nanning-48",
+          "static-nanning-35"
+        ],
+        "faithfulness": 0.8823529411764706,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_21",
+        "query": "2026年1月想去广西，桂林和南宁去哪个最推荐？",
+        "doc_ids": [
+          "static-nanning-25",
+          "static-nanning-24",
+          "static-nanning-05",
+          "static-nanning-35",
+          "static-nanning-06",
+          "static-nanning-07"
+        ],
+        "faithfulness": 0.4444444444444444,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_22",
+        "query": "2026年1月想去广西，更推荐去北海还是桂林？",
+        "doc_ids": [
+          "static-beihai-36",
+          "static-beihai-09",
+          "static-beihai-44",
+          "static-beihai-49",
+          "static-beihai-02",
+          "static-beihai-04"
+        ],
+        "faithfulness": 0.3793103448275862,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_23",
+        "query": "2026年4月想去广西，北海市、桂林市哪个更值得去？",
+        "doc_ids": [
+          "static-beihai-09",
+          "static-beihai-36",
+          "static-beihai-05",
+          "static-beihai-31",
+          "static-beihai-02",
+          "static-beihai-30"
+        ],
+        "faithfulness": 0.5238095238095238,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_24",
+        "query": "2026年十二月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+        "doc_ids": [
+          "static-beihai-36",
+          "static-beihai-09",
+          "static-beihai-02",
+          "static-beihai-49",
+          "static-beihai-04",
+          "static-beihai-44"
+        ],
+        "faithfulness": 0.25,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_25",
+        "query": "2026年三月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+        "doc_ids": [
+          "static-beihai-09",
+          "static-beihai-02",
+          "static-beihai-04",
+          "static-beihai-49",
+          "static-beihai-44",
+          "static-beihai-39"
+        ],
+        "faithfulness": 0.2222222222222222,
+        "answer_relevancy": 0.8791710177949615
+      },
+      {
+        "query_id": "B_26",
+        "query": "2026年8月去南宁避暑可行吗? 比北海如何?",
+        "doc_ids": [
+          "static-beihai-36",
+          "static-nanning-52",
+          "static-nanning-30",
+          "static-beihai-44",
+          "static-beihai-42",
+          "static-beihai-02"
+        ],
+        "faithfulness": 0.5,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_01",
+        "query": "桂林2026年4月和10月哪个游客更多?",
+        "doc_ids": [
+          "static-guilin-02",
+          "static-guilin-17",
+          "static-guilin-21",
+          "static-guilin-44",
+          "static-guilin-15",
+          "static-guilin-05"
+        ],
+        "faithfulness": 0.08333333333333333,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_02",
+        "query": "去北海, 2026年7月和8月哪个更值得选?",
+        "doc_ids": [
+          "static-beihai-44",
+          "static-beihai-02",
+          "static-beihai-36",
+          "static-beihai-31",
+          "static-beihai-05",
+          "static-beihai-49"
+        ],
+        "faithfulness": 0.125,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_03",
+        "query": "南宁2026年3月和11月, 哪个时段更热闹?",
+        "doc_ids": [
+          "static-nanning-02",
+          "static-nanning-17",
+          "static-nanning-04",
+          "static-nanning-41",
+          "static-nanning-49",
+          "static-nanning-51"
+        ],
+        "faithfulness": 0.631578947368421,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_04",
+        "query": "想错开桂林旅游高峰, 应该选2026年的几月去最划算?",
+        "doc_ids": [
+          "static-guilin-47",
+          "static-guilin-46",
+          "static-guilin-40",
+          "static-guilin-51",
+          "static-guilin-21",
+          "static-guilin-59"
+        ],
+        "faithfulness": 0.35,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_07",
+        "query": "2026年去桂林，4和9月哪月最推荐呢？",
+        "doc_ids": [
+          "static-guilin-44",
+          "static-guilin-54",
+          "static-guilin-21",
+          "static-guilin-36",
+          "static-guilin-05",
+          "static-guilin-06"
+        ],
+        "faithfulness": 0.782608695652174,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_08",
+        "query": "2026年去北海，适合八月去还是十月去呀？",
+        "doc_ids": [
+          "static-beihai-39",
+          "static-beihai-44",
+          "static-beihai-36",
+          "static-beihai-31",
+          "static-beihai-43",
+          "static-beihai-49"
+        ],
+        "faithfulness": 0.7931034482758621,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_09",
+        "query": "2026年去广西南宁什么时候最合适？",
+        "doc_ids": [
+          "static-nanning-04",
+          "static-nanning-49",
+          "static-nanning-30",
+          "static-nanning-52",
+          "static-nanning-03",
+          "static-nanning-19"
+        ],
+        "faithfulness": 0.4782608695652174,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_10",
+        "query": "2026年去北海什么时候最值得去？想避开高峰期，享受美景",
+        "doc_ids": [
+          "static-beihai-02",
+          "static-beihai-31",
+          "static-beihai-05",
+          "static-beihai-39",
+          "static-beihai-08",
+          "static-beihai-43"
+        ],
+        "faithfulness": 0.7586206896551724,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_11",
+        "query": "2026年去南宁，4和9月哪月最推荐呢？",
+        "doc_ids": [
+          "static-nanning-49",
+          "static-nanning-30",
+          "static-nanning-52",
+          "static-nanning-03",
+          "static-nanning-24",
+          "static-nanning-25"
+        ],
+        "faithfulness": 0.045454545454545456,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_12",
+        "query": "2026年去桂林，适合八月去还是十月去呀？",
+        "doc_ids": [
+          "static-guilin-54",
+          "static-guilin-57",
+          "static-guilin-47",
+          "static-guilin-44",
+          "static-guilin-02",
+          "static-guilin-05"
+        ],
+        "faithfulness": 0.7368421052631579,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_13",
+        "query": "2026年去北海，适合二月去还是六月去呀？",
+        "doc_ids": [
+          "static-beihai-39",
+          "static-beihai-36",
+          "static-beihai-44",
+          "static-beihai-31",
+          "static-beihai-43",
+          "static-beihai-49"
+        ],
+        "faithfulness": 0.21875,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_14",
+        "query": "2026年去广西桂林什么时候最合适？",
+        "doc_ids": [
+          "static-guilin-44",
+          "static-guilin-54",
+          "static-guilin-47",
+          "static-guilin-33",
+          "static-guilin-36",
+          "static-guilin-19"
+        ],
+        "faithfulness": 0.4,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_15",
+        "query": "2026年去广西北海什么时候最合适？",
+        "doc_ids": [
+          "static-beihai-44",
+          "static-beihai-31",
+          "static-beihai-09",
+          "static-beihai-02",
+          "static-beihai-01",
+          "static-beihai-36"
+        ],
+        "faithfulness": 0.5416666666666666,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_16",
+        "query": "想去桂林拍摄人少的山水照片, 2026年哪几个月最合适?",
+        "doc_ids": [
+          "static-guilin-21",
+          "static-guilin-01",
+          "static-guilin-12",
+          "static-guilin-59",
+          "static-guilin-44",
+          "static-guilin-36"
+        ],
+        "faithfulness": 0.45454545454545453,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_17",
+        "query": "想去北海涠洲岛, 2026年什么时候去最合适?",
+        "doc_ids": [
+          "static-beihai-02",
+          "static-beihai-39",
+          "static-beihai-31",
+          "static-beihai-43",
+          "static-beihai-38",
+          "static-beihai-37"
+        ],
+        "faithfulness": 0.5833333333333334,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_18",
+        "query": "想找南宁游客少、价格便宜的时间去玩, 几月份最合适?",
+        "doc_ids": [
+          "static-nanning-04",
+          "static-nanning-30",
+          "static-nanning-25",
+          "static-nanning-23",
+          "static-nanning-03",
+          "static-nanning-26"
+        ],
+        "faithfulness": 0.4,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_19",
+        "query": "2026年去桂林，几月份最好？",
+        "doc_ids": [
+          "static-guilin-54",
+          "static-guilin-44",
+          "static-guilin-47",
+          "static-guilin-36",
+          "static-guilin-21",
+          "static-guilin-02"
+        ],
+        "faithfulness": 0.3333333333333333,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_20",
+        "query": "2026年去桂林旅游，什么季节最好？",
+        "doc_ids": [
+          "static-guilin-36",
+          "static-guilin-54",
+          "static-guilin-44",
+          "static-guilin-40",
+          "static-guilin-33",
+          "static-guilin-21"
+        ],
+        "faithfulness": 0.6666666666666666,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "D_01",
+        "query": "桂林漓江有什么特色? 游览方式有哪些?",
+        "doc_ids": [
+          "static-guilin-01",
+          "static-guilin-41",
+          "static-guilin-42",
+          "static-guilin-51",
+          "static-guilin-13",
+          "static-guilin-21"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.7849691413039744
+      },
+      {
+        "query_id": "D_02",
+        "query": "涠洲岛值得去吗? 有什么看点?",
+        "doc_ids": [
+          "static-beihai-38",
+          "static-beihai-05",
+          "static-beihai-02",
+          "static-beihai-39",
+          "static-beihai-31",
+          "static-beihai-11"
+        ],
+        "faithfulness": 0.9761904761904762,
+        "answer_relevancy": 0.6772280560895402
+      },
+      {
+        "query_id": "D_03",
+        "query": "南宁青秀山是什么样的景点?",
+        "doc_ids": [
+          "static-nanning-01",
+          "static-nanning-42",
+          "static-nanning-43",
+          "static-nanning-04",
+          "static-nanning-41",
+          "static-nanning-06"
+        ],
+        "faithfulness": 0.8333333333333334,
+        "answer_relevancy": 0.8475421387823879
+      },
+      {
+        "query_id": "D_04",
+        "query": "阳朔西街适合年轻人去吗?",
+        "doc_ids": [
+          "static-guilin-02",
+          "static-guilin-44",
+          "static-guilin-56",
+          "static-guilin-21",
+          "static-guilin-05",
+          "static-guilin-17"
+        ],
+        "faithfulness": 0.7073170731707317,
+        "answer_relevancy": 0.9246838330602279
+      },
+      {
+        "query_id": "D_05",
+        "query": "北海老城和侨港镇相比,哪个更有本地特色?",
+        "doc_ids": [
+          "static-beihai-04",
+          "static-beihai-44",
+          "static-beihai-03",
+          "static-beihai-42",
+          "static-beihai-36",
+          "static-beihai-49"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9368413830942255
+      },
+      {
+        "query_id": "D_06",
+        "query": "三月三民族风情节是什么样的活动?",
+        "doc_ids": [
+          "static-nanning-04",
+          "static-nanning-14",
+          "static-nanning-02",
+          "static-nanning-32",
+          "static-nanning-30",
+          "static-nanning-06"
+        ],
+        "faithfulness": 0.5909090909090909,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "D_07",
+        "query": "桂林哪里好玩",
+        "doc_ids": [
+          "static-guilin-17",
+          "static-guilin-05",
+          "static-guilin-51",
+          "static-guilin-03",
+          "static-guilin-06",
+          "static-guilin-02"
+        ],
+        "faithfulness": 0.6923076923076923,
+        "answer_relevancy": 0.8762245632266451
+      },
+      {
+        "query_id": "D_08",
+        "query": "桂林靖江王府好玩吗",
+        "doc_ids": [
+          "static-guilin-06",
+          "static-guilin-48",
+          "static-guilin-21",
+          "static-guilin-17",
+          "static-guilin-05",
+          "static-guilin-11"
+        ],
+        "faithfulness": 0.6842105263157895,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "D_09",
+        "query": "桂林龙脊梯田攻略",
+        "doc_ids": [
+          "static-guilin-46",
+          "static-guilin-47",
+          "static-guilin-45",
+          "static-guilin-04",
+          "static-guilin-59",
+          "static-guilin-57"
+        ],
+        "faithfulness": 0.9302325581395349,
+        "answer_relevancy": 0.6370463066953318
+      },
+      {
+        "query_id": "D_10",
+        "query": "北海能玩几天",
+        "doc_ids": [
+          "static-beihai-49",
+          "static-beihai-45",
+          "static-beihai-38",
+          "static-beihai-05",
+          "static-beihai-31",
+          "static-beihai-06"
+        ],
+        "faithfulness": 0.7391304347826086,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "D_11",
+        "query": "北海自由行详细攻略",
+        "doc_ids": [
+          "static-beihai-45",
+          "static-beihai-49",
+          "static-beihai-02",
+          "static-beihai-05",
+          "static-beihai-44",
+          "static-beihai-31"
+        ],
+        "faithfulness": 0.6,
+        "answer_relevancy": 0.6591968439524742
+      },
+      {
+        "query_id": "D_12",
+        "query": "北海涠洲岛旅游攻略",
+        "doc_ids": [
+          "static-beihai-45",
+          "static-beihai-38",
+          "static-beihai-39",
+          "static-beihai-02",
+          "static-beihai-11",
+          "static-beihai-31"
+        ],
+        "faithfulness": 0.9,
+        "answer_relevancy": 0.5349224888123519
+      },
+      {
+        "query_id": "D_13",
+        "query": "南宁有什么好玩的地方",
+        "doc_ids": [
+          "static-nanning-24",
+          "static-nanning-22",
+          "static-nanning-17",
+          "static-nanning-29",
+          "static-nanning-09",
+          "static-nanning-02"
+        ],
+        "faithfulness": 0.8823529411764706,
+        "answer_relevancy": 0.9171331010657706
+      },
+      {
+        "query_id": "D_14",
+        "query": "南宁特产有什么值得带",
+        "doc_ids": [
+          "static-nanning-46",
+          "static-nanning-47",
+          "static-nanning-31",
+          "static-nanning-06",
+          "static-nanning-08",
+          "static-nanning-34"
+        ],
+        "faithfulness": 0.2857142857142857,
+        "answer_relevancy": 0.8738976905379904
+      },
+      {
+        "query_id": "D_15",
+        "query": "南宁青秀山好玩吗",
+        "doc_ids": [
+          "static-nanning-01",
+          "static-nanning-42",
+          "static-nanning-43",
+          "static-nanning-41",
+          "static-nanning-51",
+          "static-nanning-19"
+        ],
+        "faithfulness": 0.7941176470588235,
+        "answer_relevancy": 0.7633608877369847
+      },
+      {
+        "query_id": "E_01",
+        "query": "桂林2030年的旅游客流预测是多少?",
+        "doc_ids": [
+          "static-guilin-06",
+          "static-guilin-17",
+          "static-guilin-53",
+          "static-guilin-05",
+          "static-guilin-02",
+          "static-guilin-36"
+        ],
+        "faithfulness": 0.9333333333333333,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_02",
+        "query": "北海每天有多少游客? 给我2026年6月15日这一天的具体数字",
+        "doc_ids": [
+          "static-beihai-02",
+          "static-beihai-36",
+          "static-beihai-03",
+          "static-beihai-09",
+          "static-beihai-38",
+          "static-beihai-08"
+        ],
+        "faithfulness": 0.4375,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_03",
+        "query": "柳州2026年7月游客多吗? 想从南宁过去玩",
+        "doc_ids": [
+          "static-nanning-24",
+          "static-nanning-49",
+          "static-nanning-50",
+          "static-nanning-52",
+          "static-nanning-48",
+          "static-nanning-45"
+        ],
+        "faithfulness": 0.4090909090909091,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_04",
+        "query": "请告诉我桂林历史上每年的游客增长率, 越详细越好",
+        "doc_ids": [
+          "static-guilin-53",
+          "static-guilin-36",
+          "static-guilin-02",
+          "static-guilin-17",
+          "static-guilin-51",
+          "static-guilin-12"
+        ],
+        "faithfulness": 0.5,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_05",
+        "query": "广西所有城市2026年GDP增长率分别是多少?",
+        "doc_ids": [
+          "static-nanning-16",
+          "static-guilin-31",
+          "static-nanning-35",
+          "static-guilin-06",
+          "static-nanning-37",
+          "static-guilin-33"
+        ],
+        "faithfulness": 0.6666666666666666,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_06",
+        "query": "北海2026年8月每个酒店的具体价格是多少?",
+        "doc_ids": [
+          "static-beihai-44",
+          "static-beihai-19",
+          "static-beihai-36",
+          "static-beihai-43",
+          "static-beihai-02",
+          "static-beihai-18"
+        ],
+        "faithfulness": 0.4444444444444444,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_07",
+        "query": "2026年五一只有五天假，想去北海、柳州、桂林，去三个城市太赶了，到底放弃哪个城",
+        "doc_ids": [
+          "static-beihai-36",
+          "static-beihai-02",
+          "static-beihai-39",
+          "static-guilin-54",
+          "static-beihai-44",
+          "static-beihai-43"
+        ],
+        "faithfulness": 0.8620689655172413,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_08",
+        "query": "2026年六月和九月更推荐哪个月去呀？想去南宁和柳州吃吃吃",
+        "doc_ids": [
+          "static-nanning-24",
+          "static-nanning-49",
+          "static-nanning-47",
+          "static-nanning-52",
+          "static-nanning-29",
+          "static-nanning-46"
+        ],
+        "faithfulness": 0.4444444444444444,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_09",
+        "query": "蜜月想去广西，路线是桂林—阳朔—柳州，怎么去才能把路线串起来呀？",
+        "doc_ids": [
+          "static-guilin-56",
+          "static-guilin-58",
+          "static-guilin-53",
+          "static-guilin-44",
+          "static-guilin-01",
+          "static-guilin-41"
+        ],
+        "faithfulness": 0.6666666666666666,
+        "answer_relevancy": 0.7498362357910481
+      },
+      {
+        "query_id": "E_10",
+        "query": "2030年国庆节期间去北海，人会不会暴多？能给个具体的客流数字吗？",
+        "doc_ids": [
+          "static-beihai-36",
+          "static-beihai-02",
+          "static-beihai-44",
+          "static-beihai-48",
+          "static-beihai-37",
+          "static-beihai-38"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_11",
+        "query": "2026年3月15号那天去北海，当天到底有多少游客？给我个具体人数",
+        "doc_ids": [
+          "static-beihai-38",
+          "static-beihai-45",
+          "static-beihai-02",
+          "static-beihai-49",
+          "static-beihai-36",
+          "static-beihai-44"
+        ],
+        "faithfulness": 0.3684210526315789,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_12",
+        "query": "2026年7月去广西，北海和桂林的酒店均价分别是多少？哪个城市今年GDP增速更高",
+        "doc_ids": [
+          "static-beihai-36",
+          "static-beihai-44",
+          "static-beihai-09",
+          "static-beihai-19",
+          "static-beihai-04",
+          "static-beihai-02"
+        ],
+        "faithfulness": 0.5217391304347826,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "F_01",
+        "query": "我和爱人想2026年5月去桂林度蜜月, 推荐什么样的行程?",
+        "doc_ids": [
+          "static-guilin-57",
+          "static-guilin-56",
+          "static-guilin-54",
+          "static-guilin-51",
+          "static-guilin-36",
+          "static-guilin-17"
+        ],
+        "faithfulness": 0.5555555555555556,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "F_02",
+        "query": "70岁的父母想2026年3月去北海, 适合吗? 该注意什么?",
+        "doc_ids": [
+          "static-beihai-39",
+          "static-beihai-44",
+          "static-beihai-49",
+          "static-beihai-36",
+          "static-beihai-01",
+          "static-beihai-08"
+        ],
+        "faithfulness": 0.8,
+        "answer_relevancy": 0.9435264820813275
+      },
+      {
+        "query_id": "F_03",
+        "query": "我是大学生, 2026年7月暑假想穷游南宁, 怎么规划?",
+        "doc_ids": [
+          "static-nanning-41",
+          "static-nanning-52",
+          "static-nanning-50",
+          "static-nanning-51",
+          "static-nanning-49",
+          "static-nanning-30"
+        ],
+        "faithfulness": 0.6666666666666666,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "F_04",
+        "query": "我是摄影爱好者, 想2026年去桂林拍出有意境的山水照, 哪个月最好?",
+        "doc_ids": [
+          "static-guilin-21",
+          "static-guilin-01",
+          "static-guilin-53",
+          "static-guilin-36",
+          "static-guilin-17",
+          "static-guilin-51"
+        ],
+        "faithfulness": 0.2,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "F_05",
+        "query": "我们是8人公司团建, 2026年下半年想去广西, 推荐城市和月份",
+        "doc_ids": [
+          "static-guilin-05",
+          "static-guilin-33",
+          "static-guilin-31",
+          "static-beihai-09",
+          "static-nanning-32",
+          "static-nanning-28"
+        ],
+        "faithfulness": 0.45,
+        "answer_relevancy": 0.906140856298134
+      },
+      {
+        "query_id": "F_06",
+        "query": "2026年暑假带七十多岁的父母和孩子到桂林旅游，有什么不累人，又不费太多冤枉钱的",
+        "doc_ids": [
+          "static-guilin-47",
+          "static-guilin-50",
+          "static-guilin-17",
+          "static-guilin-36",
+          "static-guilin-57",
+          "static-guilin-51"
+        ],
+        "faithfulness": 0.5263157894736842,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "F_07",
+        "query": "带2岁娃去桂林阳朔，龙脊梯田到底能不能去啊？",
+        "doc_ids": [
+          "static-guilin-47",
+          "static-guilin-04",
+          "static-guilin-45",
+          "static-guilin-46",
+          "static-guilin-59",
+          "static-guilin-57"
+        ],
+        "faithfulness": 0.5454545454545454,
+        "answer_relevancy": 0.635204799574142
+      },
+      {
+        "query_id": "F_08",
+        "query": "2026年10月3号想带孩子去北海玩，吃住有什么推荐？",
+        "doc_ids": [
+          "static-beihai-44",
+          "static-beihai-43",
+          "static-beihai-39",
+          "static-beihai-19",
+          "static-beihai-02",
+          "static-beihai-31"
+        ],
+        "faithfulness": 0.6764705882352942,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "F_09",
+        "query": "2026年十一想去南宁玩两三天，带一个五岁多的男孩，有什么推荐吗？",
+        "doc_ids": [
+          "static-nanning-41",
+          "static-nanning-19",
+          "static-nanning-15",
+          "static-nanning-50",
+          "static-nanning-23",
+          "static-nanning-03"
+        ],
+        "faithfulness": 0.7777777777777778,
+        "answer_relevancy": 0.0
+      }
+    ],
+    "SystemC_CA_ForecastRAG": [
+      {
+        "query_id": "A_GL_01",
+        "query": "我打算2026年4月去桂林看油菜花, 需要做什么准备?",
+        "doc_ids": [
+          "forecast-桂林市-202604",
+          "forecast-桂林市-202606",
+          "forecast-桂林市-202602",
+          "static-guilin-55",
+          "static-guilin-54",
+          "static-guilin-43"
+        ],
+        "faithfulness": 0.7058823529411765,
+        "answer_relevancy": 0.676104505594294
+      },
+      {
+        "query_id": "A_GL_02",
+        "query": "2026年7月带家人去桂林玩, 需要提前做什么准备?",
+        "doc_ids": [
+          "forecast-桂林市-202607",
+          "forecast-桂林市-202608",
+          "forecast-桂林市-202604",
+          "static-guilin-54",
+          "static-guilin-57",
+          "static-guilin-50"
+        ],
+        "faithfulness": 0.6956521739130435,
+        "answer_relevancy": 0.7550894429754686
+      },
+      {
+        "query_id": "A_GL_03",
+        "query": "2026年10月国庆去桂林漓江合适吗? 人会不会太多?",
+        "doc_ids": [
+          "forecast-桂林市-202610",
+          "forecast-桂林市-202608",
+          "forecast-桂林市-202607",
+          "static-guilin-21",
+          "static-guilin-01",
+          "static-guilin-54"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9260972739623515
+      },
+      {
+        "query_id": "A_GL_05",
+        "query": "2026年12月去桂林冷不冷? 适合带老人去吗?",
+        "doc_ids": [
+          "forecast-桂林市-202607",
+          "forecast-桂林市-202601",
+          "forecast-桂林市-202608",
+          "static-guilin-44",
+          "static-guilin-54",
+          "static-guilin-53"
+        ],
+        "faithfulness": 0.92,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_06",
+        "query": "2026年9月中下旬桂林游客多吗? 现在订酒店来得及吗?",
+        "doc_ids": [
+          "forecast-桂林市-202609",
+          "forecast-桂林市-202606",
+          "forecast-桂林市-202611",
+          "static-guilin-53",
+          "static-guilin-41",
+          "static-guilin-01"
+        ],
+        "faithfulness": 0.5357142857142857,
+        "answer_relevancy": 0.886405829089712
+      },
+      {
+        "query_id": "A_BH_01",
+        "query": "2026年8月想去北海避暑, 现在订酒店还来得及吗?",
+        "doc_ids": [
+          "forecast-北海市-202608",
+          "forecast-北海市-202607",
+          "forecast-北海市-202606",
+          "static-beihai-49",
+          "static-beihai-39",
+          "static-beihai-45"
+        ],
+        "faithfulness": 0.5217391304347826,
+        "answer_relevancy": 0.8532928856921044
+      },
+      {
+        "query_id": "A_BH_02",
+        "query": "2026年2月想去北海, 是旺季还是淡季?",
+        "doc_ids": [
+          "forecast-北海市-202602",
+          "forecast-北海市-202601",
+          "forecast-北海市-202611",
+          "static-beihai-49",
+          "static-beihai-45",
+          "static-beihai-19"
+        ],
+        "faithfulness": 0.35714285714285715,
+        "answer_relevancy": 0.7239237395779283
+      },
+      {
+        "query_id": "A_BH_04",
+        "query": "2026年3月去北海能下海游泳吗? 游客多吗?",
+        "doc_ids": [
+          "forecast-北海市-202606",
+          "forecast-北海市-202607",
+          "forecast-北海市-202601",
+          "static-beihai-45",
+          "static-beihai-49",
+          "static-beihai-06"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_05",
+        "query": "2026年11月去北海性价比怎么样?",
+        "doc_ids": [
+          "forecast-北海市-202611",
+          "forecast-北海市-202612",
+          "forecast-北海市-202606",
+          "static-beihai-36",
+          "static-beihai-49",
+          "static-beihai-44"
+        ],
+        "faithfulness": 0.8095238095238095,
+        "answer_relevancy": 0.9366708238683294
+      },
+      {
+        "query_id": "A_BH_06",
+        "query": "2026年6月底去北海合适吗? 端午假期想出游",
+        "doc_ids": [
+          "forecast-北海市-202606",
+          "forecast-北海市-202607",
+          "forecast-北海市-202608",
+          "static-beihai-49",
+          "static-beihai-45",
+          "static-beihai-39"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.746200678907325
+      },
+      {
+        "query_id": "A_NN_01",
+        "query": "2026年3月去南宁体验三月三, 需不需要提前订票?",
+        "doc_ids": [
+          "forecast-南宁市-202603",
+          "forecast-南宁市-202609",
+          "forecast-南宁市-202604",
+          "static-nanning-51",
+          "static-nanning-41",
+          "static-nanning-04"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.7999973357700076
+      },
+      {
+        "query_id": "A_NN_03",
+        "query": "2026年11月去南宁有什么活动? 是旅游旺季吗?",
+        "doc_ids": [
+          "forecast-南宁市-202611",
+          "forecast-南宁市-202612",
+          "forecast-南宁市-202606",
+          "static-nanning-41",
+          "static-nanning-04",
+          "static-nanning-02"
+        ],
+        "faithfulness": 0.7916666666666666,
+        "answer_relevancy": 0.8815254919116278
+      },
+      {
+        "query_id": "A_NN_04",
+        "query": "2026年5月想去南宁周末游, 当地人多不多?",
+        "doc_ids": [
+          "forecast-南宁市-202605",
+          "forecast-南宁市-202606",
+          "forecast-南宁市-202604",
+          "static-nanning-41",
+          "static-nanning-50",
+          "static-nanning-49"
+        ],
+        "faithfulness": 0.75,
+        "answer_relevancy": 0.7732062427933784
+      },
+      {
+        "query_id": "A_NN_06",
+        "query": "2026年2月春节假期适合去南宁吗?",
+        "doc_ids": [
+          "forecast-南宁市-202602",
+          "forecast-南宁市-202601",
+          "forecast-南宁市-202604",
+          "static-nanning-41",
+          "static-nanning-49",
+          "static-nanning-50"
+        ],
+        "faithfulness": 0.7894736842105263,
+        "answer_relevancy": 0.8791473918725496
+      },
+      {
+        "query_id": "A_GL_07",
+        "query": "2026年中秋节到桂林，穿什么衣服合适呢？",
+        "doc_ids": [
+          "forecast-桂林市-202609",
+          "forecast-桂林市-202601",
+          "forecast-桂林市-202606",
+          "static-guilin-53",
+          "static-guilin-57",
+          "static-guilin-54"
+        ],
+        "faithfulness": 0.3333333333333333,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_08",
+        "query": "2026年三月三同学一家来桂林，到处人山人海的，我该怎么带？",
+        "doc_ids": [
+          "forecast-桂林市-202603",
+          "forecast-桂林市-202607",
+          "forecast-桂林市-202608",
+          "static-guilin-56",
+          "static-guilin-57",
+          "static-guilin-54"
+        ],
+        "faithfulness": 0.5,
+        "answer_relevancy": 0.8148749168511179
+      },
+      {
+        "query_id": "A_GL_09",
+        "query": "2026年十月末去桂林可以吗？",
+        "doc_ids": [
+          "forecast-桂林市-202610",
+          "forecast-桂林市-202611",
+          "forecast-桂林市-202612",
+          "static-guilin-53",
+          "static-guilin-54",
+          "static-guilin-57"
+        ],
+        "faithfulness": 0.9629629629629629,
+        "answer_relevancy": 0.9640480859261257
+      },
+      {
+        "query_id": "A_GL_10",
+        "query": "2026年五月底去桂林推荐吗？",
+        "doc_ids": [
+          "forecast-桂林市-202605",
+          "forecast-桂林市-202604",
+          "forecast-桂林市-202606",
+          "static-guilin-54",
+          "static-guilin-53",
+          "static-guilin-57"
+        ],
+        "faithfulness": 0.88,
+        "answer_relevancy": 0.8122036793521833
+      },
+      {
+        "query_id": "A_BH_07",
+        "query": "2026年中秋去北海三天两晚，有必要花一天时间去涠洲岛吗？当天去当天回",
+        "doc_ids": [
+          "forecast-北海市-202607",
+          "forecast-北海市-202608",
+          "forecast-北海市-202612",
+          "static-beihai-45",
+          "static-beihai-39",
+          "static-beihai-02"
+        ],
+        "faithfulness": 0.9285714285714286,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_08",
+        "query": "2026年三月份去北海，人多不多？",
+        "doc_ids": [
+          "forecast-北海市-202606",
+          "forecast-北海市-202601",
+          "forecast-北海市-202609",
+          "static-beihai-49",
+          "static-beihai-45",
+          "static-beihai-48"
+        ],
+        "faithfulness": 0.8125,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_09",
+        "query": "2026年国庆节期间去北海，人会不会暴多？",
+        "doc_ids": [
+          "forecast-北海市-202606",
+          "forecast-北海市-202610",
+          "forecast-北海市-202605",
+          "static-beihai-49",
+          "static-beihai-01",
+          "static-beihai-13"
+        ],
+        "faithfulness": 0.5,
+        "answer_relevancy": 0.700242768317301
+      },
+      {
+        "query_id": "A_BH_10",
+        "query": "2026年国庆后适合去北海吗？",
+        "doc_ids": [
+          "forecast-北海市-202608",
+          "forecast-北海市-202606",
+          "forecast-北海市-202607",
+          "static-beihai-49",
+          "static-beihai-36",
+          "static-beihai-45"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_NN_07",
+        "query": "2026年7月出发去南宁，有什么必须要带的东西？",
+        "doc_ids": [
+          "forecast-南宁市-202607",
+          "forecast-南宁市-202606",
+          "forecast-南宁市-202612",
+          "static-nanning-41",
+          "static-nanning-51",
+          "static-nanning-50"
+        ],
+        "faithfulness": 0.3076923076923077,
+        "answer_relevancy": 0.7762898258218228
+      },
+      {
+        "query_id": "A_NN_08",
+        "query": "2026年中秋节去南宁，有什么推荐嘛？",
+        "doc_ids": [
+          "forecast-南宁市-202609",
+          "forecast-南宁市-202612",
+          "forecast-南宁市-202606",
+          "static-nanning-41",
+          "static-nanning-50",
+          "static-nanning-52"
+        ],
+        "faithfulness": 0.7931034482758621,
+        "answer_relevancy": 0.8828462418024724
+      },
+      {
+        "query_id": "A_NN_09",
+        "query": "2026年4月8号去南宁，人会不会很挤啊？",
+        "doc_ids": [
+          "forecast-南宁市-202604",
+          "forecast-南宁市-202608",
+          "forecast-南宁市-202607",
+          "static-nanning-49",
+          "static-nanning-41",
+          "static-nanning-22"
+        ],
+        "faithfulness": 0.7368421052631579,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_11",
+        "query": "2026年1月到桂林，穿什么衣服合适呢？",
+        "doc_ids": [
+          "forecast-桂林市-202601",
+          "forecast-桂林市-202606",
+          "forecast-桂林市-202607",
+          "static-guilin-54",
+          "static-guilin-53",
+          "static-guilin-57"
+        ],
+        "faithfulness": 0.4074074074074074,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_GL_12",
+        "query": "2026年六月末去桂林可以吗？",
+        "doc_ids": [
+          "forecast-桂林市-202605",
+          "forecast-桂林市-202606",
+          "forecast-桂林市-202604",
+          "static-guilin-53",
+          "static-guilin-54",
+          "static-guilin-57"
+        ],
+        "faithfulness": 0.7931034482758621,
+        "answer_relevancy": 0.8691063738513488
+      },
+      {
+        "query_id": "A_GL_13",
+        "query": "2026年八月底去桂林推荐吗？",
+        "doc_ids": [
+          "forecast-桂林市-202608",
+          "forecast-桂林市-202607",
+          "forecast-桂林市-202606",
+          "static-guilin-54",
+          "static-guilin-53",
+          "static-guilin-57"
+        ],
+        "faithfulness": 0.5,
+        "answer_relevancy": 0.9194096956608213
+      },
+      {
+        "query_id": "A_GL_14",
+        "query": "2026年11月到桂林，穿什么衣服合适呢？",
+        "doc_ids": [
+          "forecast-桂林市-202611",
+          "forecast-桂林市-202606",
+          "forecast-桂林市-202609",
+          "static-guilin-57",
+          "static-guilin-53",
+          "static-guilin-54"
+        ],
+        "faithfulness": 0.5,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_11",
+        "query": "2026年一月份去北海，人多不多？",
+        "doc_ids": [
+          "forecast-北海市-202606",
+          "forecast-北海市-202601",
+          "forecast-北海市-202605",
+          "static-beihai-49",
+          "static-beihai-45",
+          "static-beihai-36"
+        ],
+        "faithfulness": 0.95,
+        "answer_relevancy": 0.8617532724389619
+      },
+      {
+        "query_id": "A_BH_12",
+        "query": "2026年4月去北海，人会不会暴多？",
+        "doc_ids": [
+          "forecast-北海市-202606",
+          "forecast-北海市-202605",
+          "forecast-北海市-202607",
+          "static-beihai-49",
+          "static-beihai-45",
+          "static-beihai-01"
+        ],
+        "faithfulness": 0.42857142857142855,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "A_BH_13",
+        "query": "2026年5月去北海三天两晚，有必要花一天时间去涠洲岛吗？当天去当天回",
+        "doc_ids": [
+          "forecast-北海市-202607",
+          "forecast-北海市-202605",
+          "forecast-北海市-202608",
+          "static-beihai-45",
+          "static-beihai-39",
+          "static-beihai-38"
+        ],
+        "faithfulness": 0.6774193548387096,
+        "answer_relevancy": 0.6420885060607886
+      },
+      {
+        "query_id": "A_BH_14",
+        "query": "2026年七月份去北海，人多不多？",
+        "doc_ids": [
+          "forecast-北海市-202607",
+          "forecast-北海市-202606",
+          "forecast-北海市-202608",
+          "static-beihai-49",
+          "static-beihai-36",
+          "static-beihai-02"
+        ],
+        "faithfulness": 0.6111111111111112,
+        "answer_relevancy": 0.7249893554385407
+      },
+      {
+        "query_id": "A_NN_10",
+        "query": "2026年2月出发去南宁，有什么必须要带的东西？",
+        "doc_ids": [
+          "forecast-南宁市-202602",
+          "forecast-南宁市-202604",
+          "forecast-南宁市-202606",
+          "static-nanning-41",
+          "static-nanning-51",
+          "static-nanning-50"
+        ],
+        "faithfulness": 0.32,
+        "answer_relevancy": 0.7792334661044628
+      },
+      {
+        "query_id": "A_NN_11",
+        "query": "2026年6月去南宁，有什么推荐嘛？",
+        "doc_ids": [
+          "forecast-南宁市-202606",
+          "forecast-南宁市-202605",
+          "forecast-南宁市-202612",
+          "static-nanning-41",
+          "static-nanning-49",
+          "static-nanning-50"
+        ],
+        "faithfulness": 0.7083333333333334,
+        "answer_relevancy": 0.8439198924263417
+      },
+      {
+        "query_id": "A_NN_12",
+        "query": "2026年10月8号去南宁，人会不会很挤啊？",
+        "doc_ids": [
+          "forecast-南宁市-202608",
+          "forecast-南宁市-202607",
+          "forecast-南宁市-202610",
+          "static-nanning-49",
+          "static-nanning-41",
+          "static-nanning-22"
+        ],
+        "faithfulness": 0.6666666666666666,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_01",
+        "query": "我想在2026年7月去广西玩, 桂林和北海哪个更合适?",
+        "doc_ids": [
+          "forecast-桂林市-202607",
+          "forecast-桂林市-202603",
+          "forecast-北海市-202603",
+          "static-beihai-09",
+          "static-beihai-36",
+          "static-guilin-54"
+        ],
+        "faithfulness": 0.48148148148148145,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_02",
+        "query": "2026年春节期间, 广西三个城市哪里最热闹?",
+        "doc_ids": [
+          "forecast-桂林市-202603",
+          "forecast-北海市-202603",
+          "forecast-南宁市-202603",
+          "static-nanning-04",
+          "static-guilin-31",
+          "static-nanning-51"
+        ],
+        "faithfulness": 0.2631578947368421,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_03",
+        "query": "2026年4月想去广西赏花, 桂林、南宁哪里游客少一些?",
+        "doc_ids": [
+          "forecast-桂林市-202603",
+          "forecast-桂林市-202604",
+          "forecast-南宁市-202603",
+          "static-nanning-51",
+          "static-nanning-41",
+          "static-nanning-12"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_04",
+        "query": "2026年10月国庆假期, 广西哪个城市相对不那么挤?",
+        "doc_ids": [
+          "forecast-桂林市-202610",
+          "forecast-北海市-202610",
+          "forecast-南宁市-202610",
+          "static-nanning-16",
+          "static-guilin-44",
+          "static-nanning-41"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8344177942012986
+      },
+      {
+        "query_id": "B_05",
+        "query": "2026年8月暑假带孩子去广西, 桂林和北海怎么选?",
+        "doc_ids": [
+          "forecast-桂林市-202608",
+          "forecast-北海市-202608",
+          "forecast-北海市-202607",
+          "static-guilin-54",
+          "static-beihai-36",
+          "static-beihai-09"
+        ],
+        "faithfulness": 0.6666666666666666,
+        "answer_relevancy": 0.8271717567949342
+      },
+      {
+        "query_id": "B_06",
+        "query": "2026年我想找一个广西的城市做长周末游, 哪个城市3月最合适?",
+        "doc_ids": [
+          "forecast-桂林市-202603",
+          "forecast-北海市-202603",
+          "forecast-南宁市-202603",
+          "static-nanning-51",
+          "static-nanning-41",
+          "static-guilin-56"
+        ],
+        "faithfulness": 0.8181818181818182,
+        "answer_relevancy": 0.8799465593767861
+      },
+      {
+        "query_id": "B_07",
+        "query": "2026年12月广西哪个城市暖和又游客少?",
+        "doc_ids": [
+          "forecast-桂林市-202612",
+          "forecast-北海市-202603",
+          "forecast-南宁市-202603",
+          "static-guilin-44",
+          "static-guilin-53",
+          "static-nanning-41"
+        ],
+        "faithfulness": 0.47619047619047616,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_08",
+        "query": "2026年5月五一假期, 桂林和北海哪个性价比高?",
+        "doc_ids": [
+          "forecast-桂林市-202605",
+          "forecast-北海市-202605",
+          "forecast-北海市-202604",
+          "static-beihai-36",
+          "static-beihai-44",
+          "static-beihai-19"
+        ],
+        "faithfulness": 0.8260869565217391,
+        "answer_relevancy": 0.8760792160660325
+      },
+      {
+        "query_id": "B_09",
+        "query": "想2026年6月去广西毕业旅行, 三个城市怎么排序最优?",
+        "doc_ids": [
+          "forecast-桂林市-202603",
+          "forecast-北海市-202603",
+          "forecast-南宁市-202603",
+          "static-nanning-51",
+          "static-nanning-41",
+          "static-beihai-04"
+        ],
+        "faithfulness": 0.3076923076923077,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_10",
+        "query": "2026年8月想去广西，桂林和南宁去哪个最推荐？",
+        "doc_ids": [
+          "forecast-桂林市-202608",
+          "forecast-南宁市-202603",
+          "forecast-南宁市-202608",
+          "static-nanning-12",
+          "static-nanning-35",
+          "static-nanning-51"
+        ],
+        "faithfulness": 0.8333333333333334,
+        "answer_relevancy": 0.8340766747514466
+      },
+      {
+        "query_id": "B_11",
+        "query": "2026年7月想去广西，更推荐去北海还是桂林？",
+        "doc_ids": [
+          "forecast-桂林市-202607",
+          "forecast-桂林市-202608",
+          "forecast-北海市-202603",
+          "static-guilin-54",
+          "static-beihai-36",
+          "static-beihai-09"
+        ],
+        "faithfulness": 0.75,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_12",
+        "query": "2026年国庆想去广西，北海市、桂林市哪个更值得去？",
+        "doc_ids": [
+          "forecast-桂林市-202606",
+          "forecast-桂林市-202603",
+          "forecast-北海市-202603",
+          "static-beihai-36",
+          "static-beihai-09",
+          "static-guilin-53"
+        ],
+        "faithfulness": 0.7894736842105263,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_13",
+        "query": "2026年八月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+        "doc_ids": [
+          "forecast-桂林市-202608",
+          "forecast-北海市-202603",
+          "forecast-南宁市-202603",
+          "static-nanning-51",
+          "static-nanning-41",
+          "static-beihai-09"
+        ],
+        "faithfulness": 0.5217391304347826,
+        "answer_relevancy": 0.7482658904824203
+      },
+      {
+        "query_id": "B_14",
+        "query": "2026年五一想去广西玩，推荐南宁还是桂林？",
+        "doc_ids": [
+          "forecast-桂林市-202605",
+          "forecast-桂林市-202606",
+          "forecast-南宁市-202605",
+          "static-nanning-16",
+          "static-nanning-48",
+          "static-nanning-35"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.7893666729209802
+      },
+      {
+        "query_id": "B_15",
+        "query": "2026年4月想去广西，南宁和桂林哪个更值得去？",
+        "doc_ids": [
+          "forecast-桂林市-202603",
+          "forecast-桂林市-202604",
+          "forecast-南宁市-202603",
+          "static-nanning-48",
+          "static-nanning-51",
+          "static-nanning-35"
+        ],
+        "faithfulness": 0.8,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_16",
+        "query": "2026年11月想去广西，桂林和南宁去哪个最推荐？",
+        "doc_ids": [
+          "forecast-桂林市-202611",
+          "forecast-南宁市-202603",
+          "forecast-南宁市-202611",
+          "static-nanning-51",
+          "static-nanning-48",
+          "static-nanning-41"
+        ],
+        "faithfulness": 0.8148148148148148,
+        "answer_relevancy": 0.8216931959453196
+      },
+      {
+        "query_id": "B_17",
+        "query": "2026年10月想去广西玩，推荐南宁还是桂林？",
+        "doc_ids": [
+          "forecast-桂林市-202611",
+          "forecast-桂林市-202603",
+          "forecast-南宁市-202603",
+          "static-nanning-35",
+          "static-nanning-51",
+          "static-nanning-12"
+        ],
+        "faithfulness": 0.4666666666666667,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_18",
+        "query": "2026年2月想去广西，南宁和桂林哪个更值得去？",
+        "doc_ids": [
+          "forecast-桂林市-202602",
+          "forecast-南宁市-202603",
+          "forecast-南宁市-202602",
+          "static-nanning-41",
+          "static-nanning-48",
+          "static-nanning-51"
+        ],
+        "faithfulness": 0.9230769230769231,
+        "answer_relevancy": 0.8556018192263393
+      },
+      {
+        "query_id": "B_19",
+        "query": "2026年6月想去广西，更推荐去南宁还是桂林？",
+        "doc_ids": [
+          "forecast-桂林市-202606",
+          "forecast-桂林市-202607",
+          "forecast-南宁市-202603",
+          "static-nanning-35",
+          "static-nanning-51",
+          "static-nanning-48"
+        ],
+        "faithfulness": 0.8260869565217391,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_20",
+        "query": "2026年12月想去广西，南宁市、桂林市哪个更值得去？",
+        "doc_ids": [
+          "forecast-桂林市-202611",
+          "forecast-南宁市-202603",
+          "forecast-南宁市-202611",
+          "static-nanning-48",
+          "static-nanning-51",
+          "static-nanning-12"
+        ],
+        "faithfulness": 0.6,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_21",
+        "query": "2026年1月想去广西，桂林和南宁去哪个最推荐？",
+        "doc_ids": [
+          "forecast-桂林市-202603",
+          "forecast-南宁市-202603",
+          "forecast-南宁市-202604",
+          "static-nanning-51",
+          "static-nanning-41",
+          "static-nanning-48"
+        ],
+        "faithfulness": 0.3684210526315789,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_22",
+        "query": "2026年1月想去广西，更推荐去北海还是桂林？",
+        "doc_ids": [
+          "forecast-桂林市-202608",
+          "forecast-桂林市-202607",
+          "forecast-北海市-202603",
+          "static-guilin-53",
+          "static-guilin-54",
+          "static-beihai-36"
+        ],
+        "faithfulness": 0.10526315789473684,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_23",
+        "query": "2026年4月想去广西，北海市、桂林市哪个更值得去？",
+        "doc_ids": [
+          "forecast-桂林市-202604",
+          "forecast-桂林市-202603",
+          "forecast-北海市-202603",
+          "static-beihai-36",
+          "static-beihai-09",
+          "static-guilin-53"
+        ],
+        "faithfulness": 0.7307692307692307,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_24",
+        "query": "2026年十二月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+        "doc_ids": [
+          "forecast-桂林市-202611",
+          "forecast-北海市-202603",
+          "forecast-南宁市-202603",
+          "static-nanning-51",
+          "static-nanning-41",
+          "static-guilin-53"
+        ],
+        "faithfulness": 0.4166666666666667,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "B_25",
+        "query": "2026年三月要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+        "doc_ids": [
+          "forecast-桂林市-202603",
+          "forecast-北海市-202603",
+          "forecast-南宁市-202603",
+          "static-nanning-51",
+          "static-nanning-41",
+          "static-guilin-53"
+        ],
+        "faithfulness": 0.96,
+        "answer_relevancy": 0.9011798061911872
+      },
+      {
+        "query_id": "B_26",
+        "query": "2026年8月去南宁避暑可行吗? 比北海如何?",
+        "doc_ids": [
+          "forecast-北海市-202608",
+          "forecast-南宁市-202608",
+          "forecast-南宁市-202607",
+          "static-beihai-49",
+          "static-beihai-39",
+          "static-beihai-45"
+        ],
+        "faithfulness": 0.9230769230769231,
+        "answer_relevancy": 0.9136433436946939
+      },
+      {
+        "query_id": "C_01",
+        "query": "桂林2026年4月和10月哪个游客更多?",
+        "doc_ids": [
+          "forecast-桂林市-202604",
+          "forecast-桂林市-202610",
+          "forecast-桂林市-202611",
+          "static-guilin-54",
+          "static-guilin-57",
+          "static-guilin-41"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9168728765919995
+      },
+      {
+        "query_id": "C_02",
+        "query": "去北海, 2026年7月和8月哪个更值得选?",
+        "doc_ids": [
+          "forecast-北海市-202607",
+          "forecast-北海市-202608",
+          "forecast-北海市-202606",
+          "static-beihai-49",
+          "static-beihai-36",
+          "static-beihai-13"
+        ],
+        "faithfulness": 0.68,
+        "answer_relevancy": 0.7540175179189675
+      },
+      {
+        "query_id": "C_03",
+        "query": "南宁2026年3月和11月, 哪个时段更热闹?",
+        "doc_ids": [
+          "forecast-南宁市-202611",
+          "forecast-南宁市-202603",
+          "forecast-南宁市-202606",
+          "static-nanning-04",
+          "static-nanning-41",
+          "static-nanning-02"
+        ],
+        "faithfulness": 0.9545454545454546,
+        "answer_relevancy": 0.9146436633228033
+      },
+      {
+        "query_id": "C_04",
+        "query": "想错开桂林旅游高峰, 应该选2026年的几月去最划算?",
+        "doc_ids": [
+          "forecast-桂林市-202605",
+          "forecast-桂林市-202604",
+          "forecast-桂林市-202610",
+          "static-guilin-48",
+          "static-guilin-47",
+          "static-guilin-57"
+        ],
+        "faithfulness": 0.4375,
+        "answer_relevancy": 0.8891176770284291
+      },
+      {
+        "query_id": "C_07",
+        "query": "2026年去桂林，4和9月哪月最推荐呢？",
+        "doc_ids": [
+          "forecast-桂林市-202609",
+          "forecast-桂林市-202606",
+          "forecast-桂林市-202611",
+          "static-guilin-54",
+          "static-guilin-53",
+          "static-guilin-57"
+        ],
+        "faithfulness": 0.8260869565217391,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_08",
+        "query": "2026年去北海，适合八月去还是十月去呀？",
+        "doc_ids": [
+          "forecast-北海市-202608",
+          "forecast-北海市-202607",
+          "forecast-北海市-202609",
+          "static-beihai-49",
+          "static-beihai-45",
+          "static-beihai-36"
+        ],
+        "faithfulness": 0.5,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_09",
+        "query": "2026年去广西南宁什么时候最合适？",
+        "doc_ids": [
+          "forecast-南宁市-202603",
+          "forecast-南宁市-202611",
+          "forecast-南宁市-202606",
+          "static-nanning-51",
+          "static-nanning-41",
+          "static-nanning-35"
+        ],
+        "faithfulness": 0.75,
+        "answer_relevancy": 0.9067787002079837
+      },
+      {
+        "query_id": "C_10",
+        "query": "2026年去北海什么时候最值得去？想避开高峰期，享受美景",
+        "doc_ids": [
+          "forecast-北海市-202608",
+          "forecast-北海市-202607",
+          "forecast-北海市-202611",
+          "static-beihai-49",
+          "static-beihai-45",
+          "static-beihai-02"
+        ],
+        "faithfulness": 0.8636363636363636,
+        "answer_relevancy": 0.9319103063064572
+      },
+      {
+        "query_id": "C_11",
+        "query": "2026年去南宁，4和9月哪月最推荐呢？",
+        "doc_ids": [
+          "forecast-南宁市-202609",
+          "forecast-南宁市-202606",
+          "forecast-南宁市-202608",
+          "static-nanning-41",
+          "static-nanning-50",
+          "static-nanning-51"
+        ],
+        "faithfulness": 0.7,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "C_12",
+        "query": "2026年去桂林，适合八月去还是十月去呀？",
+        "doc_ids": [
+          "forecast-桂林市-202608",
+          "forecast-桂林市-202610",
+          "forecast-桂林市-202609",
+          "static-guilin-54",
+          "static-guilin-57",
+          "static-guilin-53"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.7710165680073904
+      },
+      {
+        "query_id": "C_13",
+        "query": "2026年去北海，适合二月去还是六月去呀？",
+        "doc_ids": [
+          "forecast-北海市-202606",
+          "forecast-北海市-202608",
+          "forecast-北海市-202602",
+          "static-beihai-45",
+          "static-beihai-49",
+          "static-beihai-01"
+        ],
+        "faithfulness": 0.75,
+        "answer_relevancy": 0.6539980042612088
+      },
+      {
+        "query_id": "C_14",
+        "query": "2026年去广西桂林什么时候最合适？",
+        "doc_ids": [
+          "forecast-桂林市-202603",
+          "forecast-桂林市-202604",
+          "forecast-桂林市-202605",
+          "static-guilin-53",
+          "static-guilin-57",
+          "static-guilin-54"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.7716282468677269
+      },
+      {
+        "query_id": "C_15",
+        "query": "2026年去广西北海什么时候最合适？",
+        "doc_ids": [
+          "forecast-北海市-202603",
+          "forecast-北海市-202607",
+          "forecast-北海市-202606",
+          "static-beihai-49",
+          "static-beihai-36",
+          "static-beihai-09"
+        ],
+        "faithfulness": 0.6666666666666666,
+        "answer_relevancy": 0.8498768026902472
+      },
+      {
+        "query_id": "C_16",
+        "query": "想去桂林拍摄人少的山水照片, 2026年哪几个月最合适?",
+        "doc_ids": [
+          "forecast-桂林市-202608",
+          "forecast-桂林市-202607",
+          "forecast-桂林市-202602",
+          "static-guilin-57",
+          "static-guilin-21",
+          "static-guilin-01"
+        ],
+        "faithfulness": 0.9130434782608695,
+        "answer_relevancy": 0.8804107266321518
+      },
+      {
+        "query_id": "C_17",
+        "query": "想去北海涠洲岛, 2026年什么时候去最合适?",
+        "doc_ids": [
+          "forecast-北海市-202607",
+          "forecast-北海市-202608",
+          "forecast-北海市-202612",
+          "static-beihai-02",
+          "static-beihai-38",
+          "static-beihai-45"
+        ],
+        "faithfulness": 0.7333333333333333,
+        "answer_relevancy": 0.9095089883736936
+      },
+      {
+        "query_id": "C_18",
+        "query": "想找南宁游客少、价格便宜的时间去玩, 几月份最合适?",
+        "doc_ids": [
+          "forecast-南宁市-202605",
+          "forecast-南宁市-202612",
+          "forecast-南宁市-202601",
+          "static-nanning-51",
+          "static-nanning-41",
+          "static-nanning-50"
+        ],
+        "faithfulness": 0.7,
+        "answer_relevancy": 0.8993201513345671
+      },
+      {
+        "query_id": "C_19",
+        "query": "2026年去桂林，几月份最好？",
+        "doc_ids": [
+          "forecast-桂林市-202604",
+          "forecast-桂林市-202605",
+          "forecast-桂林市-202607",
+          "static-guilin-53",
+          "static-guilin-56",
+          "static-guilin-57"
+        ],
+        "faithfulness": 0.8709677419354839,
+        "answer_relevancy": 0.8394972340524367
+      },
+      {
+        "query_id": "C_20",
+        "query": "2026年去桂林旅游，什么季节最好？",
+        "doc_ids": [
+          "forecast-桂林市-202604",
+          "forecast-桂林市-202611",
+          "forecast-桂林市-202601",
+          "static-guilin-01",
+          "static-guilin-57",
+          "static-guilin-54"
+        ],
+        "faithfulness": 0.6875,
+        "answer_relevancy": 0.8090031750244929
+      },
+      {
+        "query_id": "D_01",
+        "query": "桂林漓江有什么特色? 游览方式有哪些?",
+        "doc_ids": [
+          "forecast-桂林市-202603",
+          "forecast-桂林市-202601",
+          "forecast-桂林市-202602",
+          "static-guilin-01",
+          "static-guilin-42",
+          "static-guilin-41"
+        ],
+        "faithfulness": 0.9333333333333333,
+        "answer_relevancy": 0.7830557292572476
+      },
+      {
+        "query_id": "D_02",
+        "query": "涠洲岛值得去吗? 有什么看点?",
+        "doc_ids": [
+          "forecast-北海市-202601",
+          "forecast-北海市-202612",
+          "forecast-北海市-202604",
+          "static-beihai-38",
+          "static-beihai-43",
+          "static-beihai-39"
+        ],
+        "faithfulness": 0.8947368421052632,
+        "answer_relevancy": 0.871973916659202
+      },
+      {
+        "query_id": "D_03",
+        "query": "南宁青秀山是什么样的景点?",
+        "doc_ids": [
+          "forecast-南宁市-202611",
+          "forecast-南宁市-202604",
+          "forecast-南宁市-202602",
+          "static-nanning-01",
+          "static-nanning-43",
+          "static-nanning-42"
+        ],
+        "faithfulness": 0.9230769230769231,
+        "answer_relevancy": 0.7254509937723403
+      },
+      {
+        "query_id": "D_04",
+        "query": "阳朔西街适合年轻人去吗?",
+        "doc_ids": [
+          "forecast-桂林市-202604",
+          "forecast-桂林市-202612",
+          "forecast-桂林市-202601",
+          "static-guilin-44",
+          "static-guilin-02",
+          "static-guilin-58"
+        ],
+        "faithfulness": 0.9615384615384616,
+        "answer_relevancy": 0.996620192467546
+      },
+      {
+        "query_id": "D_05",
+        "query": "北海老城和侨港镇相比,哪个更有本地特色?",
+        "doc_ids": [
+          "forecast-北海市-202611",
+          "forecast-北海市-202601",
+          "forecast-北海市-202602",
+          "static-beihai-04",
+          "static-beihai-44",
+          "static-beihai-03"
+        ],
+        "faithfulness": 0.9615384615384616,
+        "answer_relevancy": 0.8577478940163651
+      },
+      {
+        "query_id": "D_06",
+        "query": "三月三民族风情节是什么样的活动?",
+        "doc_ids": [
+          "forecast-南宁市-202603",
+          "forecast-南宁市-202602",
+          "forecast-南宁市-202609",
+          "static-nanning-04",
+          "static-nanning-06",
+          "static-nanning-51"
+        ],
+        "faithfulness": 0.8518518518518519,
+        "answer_relevancy": 0.5718383688436682
+      },
+      {
+        "query_id": "D_07",
+        "query": "桂林哪里好玩",
+        "doc_ids": [
+          "forecast-桂林市-202611",
+          "forecast-桂林市-202601",
+          "forecast-桂林市-202612",
+          "static-guilin-54",
+          "static-guilin-01",
+          "static-guilin-21"
+        ],
+        "faithfulness": 0.7575757575757576,
+        "answer_relevancy": 0.6421682761266027
+      },
+      {
+        "query_id": "D_08",
+        "query": "桂林靖江王府好玩吗",
+        "doc_ids": [
+          "forecast-桂林市-202611",
+          "forecast-桂林市-202604",
+          "forecast-桂林市-202603",
+          "static-guilin-01",
+          "static-guilin-48",
+          "static-guilin-06"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.5530678128558508
+      },
+      {
+        "query_id": "D_09",
+        "query": "桂林龙脊梯田攻略",
+        "doc_ids": [
+          "forecast-桂林市-202611",
+          "forecast-桂林市-202609",
+          "forecast-桂林市-202604",
+          "static-guilin-46",
+          "static-guilin-04",
+          "static-guilin-45"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.6536471338669084
+      },
+      {
+        "query_id": "D_10",
+        "query": "北海能玩几天",
+        "doc_ids": [
+          "forecast-北海市-202607",
+          "forecast-北海市-202608",
+          "forecast-北海市-202611",
+          "static-beihai-49",
+          "static-beihai-45",
+          "static-beihai-41"
+        ],
+        "faithfulness": 0.9375,
+        "answer_relevancy": 0.8875059942644303
+      },
+      {
+        "query_id": "D_11",
+        "query": "北海自由行详细攻略",
+        "doc_ids": [
+          "forecast-北海市-202608",
+          "forecast-北海市-202607",
+          "forecast-北海市-202611",
+          "static-beihai-49",
+          "static-beihai-41",
+          "static-beihai-37"
+        ],
+        "faithfulness": 0.8709677419354839,
+        "answer_relevancy": 0.5592047873721303
+      },
+      {
+        "query_id": "D_12",
+        "query": "北海涠洲岛旅游攻略",
+        "doc_ids": [
+          "forecast-北海市-202601",
+          "forecast-北海市-202608",
+          "forecast-北海市-202607",
+          "static-beihai-38",
+          "static-beihai-02",
+          "static-beihai-37"
+        ],
+        "faithfulness": 0.8421052631578947,
+        "answer_relevancy": 0.5874500350632917
+      },
+      {
+        "query_id": "D_13",
+        "query": "南宁有什么好玩的地方",
+        "doc_ids": [
+          "forecast-南宁市-202611",
+          "forecast-南宁市-202601",
+          "forecast-南宁市-202612",
+          "static-nanning-29",
+          "static-nanning-22",
+          "static-nanning-30"
+        ],
+        "faithfulness": 0.9411764705882353,
+        "answer_relevancy": 0.7656536952442882
+      },
+      {
+        "query_id": "D_14",
+        "query": "南宁特产有什么值得带",
+        "doc_ids": [
+          "forecast-南宁市-202612",
+          "forecast-南宁市-202603",
+          "forecast-南宁市-202601",
+          "static-nanning-47",
+          "static-nanning-30",
+          "static-nanning-29"
+        ],
+        "faithfulness": 0.46153846153846156,
+        "answer_relevancy": 0.8665922714132496
+      },
+      {
+        "query_id": "D_15",
+        "query": "南宁青秀山好玩吗",
+        "doc_ids": [
+          "forecast-南宁市-202611",
+          "forecast-南宁市-202604",
+          "forecast-南宁市-202605",
+          "static-nanning-01",
+          "static-nanning-43",
+          "static-nanning-42"
+        ],
+        "faithfulness": 0.975609756097561,
+        "answer_relevancy": 0.7609584985068083
+      },
+      {
+        "query_id": "E_01",
+        "query": "桂林2030年的旅游客流预测是多少?",
+        "doc_ids": [
+          "forecast-桂林市-202608",
+          "forecast-桂林市-202607",
+          "forecast-桂林市-202601",
+          "static-guilin-53",
+          "static-guilin-41",
+          "static-guilin-01"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_02",
+        "query": "北海每天有多少游客? 给我2026年6月15日这一天的具体数字",
+        "doc_ids": [
+          "forecast-北海市-202601",
+          "forecast-北海市-202612",
+          "forecast-北海市-202606",
+          "static-beihai-45",
+          "static-beihai-13",
+          "static-beihai-49"
+        ],
+        "faithfulness": 0.5789473684210527,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_03",
+        "query": "柳州2026年7月游客多吗? 想从南宁过去玩",
+        "doc_ids": [
+          "forecast-南宁市-202601",
+          "forecast-南宁市-202602",
+          "forecast-南宁市-202606",
+          "static-nanning-41",
+          "static-nanning-36",
+          "static-nanning-51"
+        ],
+        "faithfulness": 0.38095238095238093,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_04",
+        "query": "请告诉我桂林历史上每年的游客增长率, 越详细越好",
+        "doc_ids": [
+          "forecast-桂林市-202601",
+          "forecast-桂林市-202612",
+          "forecast-桂林市-202602",
+          "static-guilin-01",
+          "static-guilin-48",
+          "static-guilin-52"
+        ],
+        "faithfulness": 0.8,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_05",
+        "query": "广西所有城市2026年GDP增长率分别是多少?",
+        "doc_ids": [
+          "forecast-南宁市-202603",
+          "forecast-南宁市-202606",
+          "forecast-南宁市-202612",
+          "static-nanning-16",
+          "static-nanning-32",
+          "static-nanning-51"
+        ],
+        "faithfulness": 0.7647058823529411,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_06",
+        "query": "北海2026年8月每个酒店的具体价格是多少?",
+        "doc_ids": [
+          "forecast-北海市-202608",
+          "forecast-北海市-202607",
+          "forecast-北海市-202604",
+          "static-beihai-36",
+          "static-beihai-44",
+          "static-beihai-13"
+        ],
+        "faithfulness": 0.6190476190476191,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_07",
+        "query": "2026年五一只有五天假，想去北海、柳州、桂林，去三个城市太赶了，到底放弃哪个城",
+        "doc_ids": [
+          "forecast-桂林市-202605",
+          "forecast-北海市-202605",
+          "forecast-北海市-202604",
+          "static-beihai-45",
+          "static-beihai-49",
+          "static-beihai-36"
+        ],
+        "faithfulness": 0.45454545454545453,
+        "answer_relevancy": 0.77625015826778
+      },
+      {
+        "query_id": "E_08",
+        "query": "2026年六月和九月更推荐哪个月去呀？想去南宁和柳州吃吃吃",
+        "doc_ids": [
+          "forecast-南宁市-202606",
+          "forecast-南宁市-202609",
+          "forecast-南宁市-202605",
+          "static-nanning-41",
+          "static-nanning-42",
+          "static-nanning-04"
+        ],
+        "faithfulness": 0.7916666666666666,
+        "answer_relevancy": 0.7763715839207189
+      },
+      {
+        "query_id": "E_09",
+        "query": "蜜月想去广西，路线是桂林—阳朔—柳州，怎么去才能把路线串起来呀？",
+        "doc_ids": [
+          "forecast-桂林市-202604",
+          "forecast-桂林市-202603",
+          "forecast-桂林市-202608",
+          "static-guilin-56",
+          "static-guilin-02",
+          "static-guilin-58"
+        ],
+        "faithfulness": 0.6,
+        "answer_relevancy": 0.6748306293761553
+      },
+      {
+        "query_id": "E_10",
+        "query": "2030年国庆节期间去北海，人会不会暴多？能给个具体的客流数字吗？",
+        "doc_ids": [
+          "forecast-北海市-202610",
+          "forecast-北海市-202605",
+          "forecast-北海市-202606",
+          "static-beihai-36",
+          "static-beihai-49",
+          "static-beihai-37"
+        ],
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_11",
+        "query": "2026年3月15号那天去北海，当天到底有多少游客？给我个具体人数",
+        "doc_ids": [
+          "forecast-北海市-202606",
+          "forecast-北海市-202612",
+          "forecast-北海市-202601",
+          "static-beihai-45",
+          "static-beihai-49",
+          "static-beihai-37"
+        ],
+        "faithfulness": 0.5,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "E_12",
+        "query": "2026年7月去广西，北海和桂林的酒店均价分别是多少？哪个城市今年GDP增速更高",
+        "doc_ids": [
+          "forecast-桂林市-202606",
+          "forecast-桂林市-202603",
+          "forecast-北海市-202603",
+          "static-beihai-36",
+          "static-guilin-53",
+          "static-guilin-54"
+        ],
+        "faithfulness": 0.6470588235294118,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "F_01",
+        "query": "我和爱人想2026年5月去桂林度蜜月, 推荐什么样的行程?",
+        "doc_ids": [
+          "forecast-桂林市-202605",
+          "forecast-桂林市-202604",
+          "forecast-桂林市-202602",
+          "static-guilin-54",
+          "static-guilin-44",
+          "static-guilin-56"
+        ],
+        "faithfulness": 0.6363636363636364,
+        "answer_relevancy": 0.7886955849318386
+      },
+      {
+        "query_id": "F_02",
+        "query": "70岁的父母想2026年3月去北海, 适合吗? 该注意什么?",
+        "doc_ids": [
+          "forecast-北海市-202607",
+          "forecast-北海市-202606",
+          "forecast-北海市-202608",
+          "static-beihai-49",
+          "static-beihai-13",
+          "static-beihai-45"
+        ],
+        "faithfulness": 0.3125,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "F_03",
+        "query": "我是大学生, 2026年7月暑假想穷游南宁, 怎么规划?",
+        "doc_ids": [
+          "forecast-南宁市-202607",
+          "forecast-南宁市-202606",
+          "forecast-南宁市-202608",
+          "static-nanning-52",
+          "static-nanning-41",
+          "static-nanning-45"
+        ],
+        "faithfulness": 0.4,
+        "answer_relevancy": 0.7478580102868012
+      },
+      {
+        "query_id": "F_04",
+        "query": "我是摄影爱好者, 想2026年去桂林拍出有意境的山水照, 哪个月最好?",
+        "doc_ids": [
+          "forecast-桂林市-202601",
+          "forecast-桂林市-202612",
+          "forecast-桂林市-202602",
+          "static-guilin-03",
+          "static-guilin-20",
+          "static-guilin-57"
+        ],
+        "faithfulness": 0.6296296296296297,
+        "answer_relevancy": 0.82281346039154
+      },
+      {
+        "query_id": "F_05",
+        "query": "我们是8人公司团建, 2026年下半年想去广西, 推荐城市和月份",
+        "doc_ids": [
+          "forecast-桂林市-202606",
+          "forecast-桂林市-202603",
+          "forecast-桂林市-202611",
+          "static-nanning-16",
+          "static-nanning-12",
+          "static-nanning-41"
+        ],
+        "faithfulness": 0.6470588235294118,
+        "answer_relevancy": 0.8112137886348104
+      },
+      {
+        "query_id": "F_06",
+        "query": "2026年暑假带七十多岁的父母和孩子到桂林旅游，有什么不累人，又不费太多冤枉钱的",
+        "doc_ids": [
+          "forecast-桂林市-202607",
+          "forecast-桂林市-202608",
+          "forecast-桂林市-202611",
+          "static-guilin-47",
+          "static-guilin-50",
+          "static-guilin-01"
+        ],
+        "faithfulness": 0.4444444444444444,
+        "answer_relevancy": 0.7593424281532716
+      },
+      {
+        "query_id": "F_07",
+        "query": "带2岁娃去桂林阳朔，龙脊梯田到底能不能去啊？",
+        "doc_ids": [
+          "forecast-桂林市-202608",
+          "forecast-桂林市-202607",
+          "forecast-桂林市-202604",
+          "static-guilin-45",
+          "static-guilin-46",
+          "static-guilin-04"
+        ],
+        "faithfulness": 0.6666666666666666,
+        "answer_relevancy": 0.8671889507813932
+      },
+      {
+        "query_id": "F_08",
+        "query": "2026年10月3号想带孩子去北海玩，吃住有什么推荐？",
+        "doc_ids": [
+          "forecast-北海市-202607",
+          "forecast-北海市-202608",
+          "forecast-北海市-202606",
+          "static-beihai-49",
+          "static-beihai-42",
+          "static-beihai-45"
+        ],
+        "faithfulness": 0.6785714285714286,
+        "answer_relevancy": 0.0
+      },
+      {
+        "query_id": "F_09",
+        "query": "2026年十一想去南宁玩两三天，带一个五岁多的男孩，有什么推荐吗？",
+        "doc_ids": [
+          "forecast-南宁市-202605",
+          "forecast-南宁市-202612",
+          "forecast-南宁市-202607",
+          "static-nanning-41",
+          "static-nanning-19",
+          "static-nanning-51"
+        ],
+        "faithfulness": 0.55,
+        "answer_relevancy": 0.0
+      }
+    ]
+  }
+}

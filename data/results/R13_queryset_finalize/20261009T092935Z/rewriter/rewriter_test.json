@@ -1,0 +1,103 @@
+{
+  "n_fail": 1,
+  "checks": [
+    {
+      "name": "baseline_accepted_0",
+      "status": "PASS",
+      "detail": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "name": "baseline_accepted_1",
+      "status": "PASS",
+      "detail": [
+        "甲",
+        "乙"
+      ]
+    },
+    {
+      "name": "baseline_accepted_2",
+      "status": "PASS",
+      "detail": [
+        "甲",
+        "乙"
+      ]
+    },
+    {
+      "name": "baseline_accepted_3",
+      "status": "PASS",
+      "detail": [
+        "1",
+        "None",
+        "True"
+      ]
+    },
+    {
+      "name": "F_07_multi_array",
+      "status": "PASS",
+      "detail": [
+        "桂林阳朔亲子游适合幼儿的景点",
+        "龙脊梯田景区游览路线和特色",
+        "带小孩去龙脊梯田的玩法体验"
+      ]
+    },
+    {
+      "name": "reject_0",
+      "status": "PASS",
+      "detail": {
+        "error": "Extra data: line 1 column 7 (char 6)"
+      }
+    },
+    {
+      "name": "reject_1",
+      "status": "PASS",
+      "detail": {
+        "error": "Extra data: line 2 column 1 (char 6)"
+      }
+    },
+    {
+      "name": "reject_2",
+      "status": "PASS",
+      "detail": {
+        "error": "Extra data: line 2 column 1 (char 14)"
+      }
+    },
+    {
+      "name": "reject_3",
+      "status": "PASS",
+      "detail": {
+        "error": "解析出空数组"
+      }
+    },
+    {
+      "name": "reject_4",
+      "status": "PASS",
+      "detail": {
+        "error": "未找到 JSON 数组: 没有方括号"
+      }
+    },
+    {
+      "name": "reject_5",
+      "status": "PASS",
+      "detail": {
+        "error": "Expecting value: line 1 column 6 (char 5)"
+      }
+    },
+    {
+      "name": "reject_6",
+      "status": "PASS",
+      "detail": {
+        "error": "Extra data: line 2 column 1 (char 3)"
+      }
+    },
+    {
+      "name": "reject_7",
+      "status": "FAIL",
+      "detail": null,
+      "error": "AssertionError: 应拒绝: '[\"a\"]\\n{}'"
+    }
+  ]
+}

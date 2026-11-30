@@ -1,0 +1,16 @@
+{"name": "clean_run1", "rows": [36, 36, 0, []], "clean_rows": [0, 0, 0, []], "summary_A_diff": [], "new_extractor": ["R16", "d9b7c9d57d57d6973feb0a1c792236fa7e6af0169bf0d9f00b3c71851b4de4f1"]}
+{"name": "clean_run2", "rows": [36, 36, 0, []], "clean_rows": [0, 0, 0, []], "summary_A_diff": [], "new_extractor": ["R16", "d9b7c9d57d57d6973feb0a1c792236fa7e6af0169bf0d9f00b3c71851b4de4f1"]}
+{"name": "clean_run3", "rows": [36, 36, 0, []], "clean_rows": [0, 0, 0, []], "summary_A_diff": [], "new_extractor": ["R16", "d9b7c9d57d57d6973feb0a1c792236fa7e6af0169bf0d9f00b3c71851b4de4f1"]}
+{"name": "floor_run2_vs_run1", "rows": [36, 36, 0, []], "clean_rows": [36, 36, 0, []], "summary_A_diff": [], "new_extractor": ["R16", "d9b7c9d57d57d6973feb0a1c792236fa7e6af0169bf0d9f00b3c71851b4de4f1"]}
+{"name": "floor_run3_vs_run2", "rows": [36, 36, 0, []], "clean_rows": [36, 36, 0, []], "summary_A_diff": [], "new_extractor": ["R16", "d9b7c9d57d57d6973feb0a1c792236fa7e6af0169bf0d9f00b3c71851b4de4f1"]}
+{"name": "floor_run1_vs_run3", "rows": [36, 36, 0, []], "clean_rows": [36, 36, 0, []], "summary_A_diff": [], "new_extractor": ["R16", "d9b7c9d57d57d6973feb0a1c792236fa7e6af0169bf0d9f00b3c71851b4de4f1"]}
+{"name": "k10_seed1", "rows": [36, 36, 0, []], "clean_rows": [36, 36, 0, []], "summary_A_diff": [], "new_extractor": ["R16", "d9b7c9d57d57d6973feb0a1c792236fa7e6af0169bf0d9f00b3c71851b4de4f1"]}
+{"name": "k10_seed2", "rows": [36, 36, 0, []], "clean_rows": [36, 36, 0, []], "summary_A_diff": [], "new_extractor": ["R16", "d9b7c9d57d57d6973feb0a1c792236fa7e6af0169bf0d9f00b3c71851b4de4f1"]}
+{"name": "k10_seed3", "rows": [36, 36, 0, []], "clean_rows": [36, 36, 0, []], "summary_A_diff": [], "new_extractor": ["R16", "d9b7c9d57d57d6973feb0a1c792236fa7e6af0169bf0d9f00b3c71851b4de4f1"]}
+{"name": "k30_seed1", "rows": [36, 36, 0, []], "clean_rows": [36, 36, 0, []], "summary_A_diff": [], "new_extractor": ["R16", "d9b7c9d57d57d6973feb0a1c792236fa7e6af0169bf0d9f00b3c71851b4de4f1"]}
+{"name": "k30_seed2", "rows": [36, 36, 0, []], "clean_rows": [36, 36, 0, []], "summary_A_diff": [], "new_extractor": ["R16", "d9b7c9d57d57d6973feb0a1c792236fa7e6af0169bf0d9f00b3c71851b4de4f1"]}
+{"name": "k30_seed3", "rows": [36, 36, 0, []], "clean_rows": [36, 36, 0, []], "summary_A_diff": [], "new_extractor": ["R16", "d9b7c9d57d57d6973feb0a1c792236fa7e6af0169bf0d9f00b3c71851b4de4f1"]}
+{"name": "k70_seed1", "rows": [36, 36, 0, []], "clean_rows": [36, 36, 0, []], "summary_A_diff": [], "new_extractor": ["R16", "d9b7c9d57d57d6973feb0a1c792236fa7e6af0169bf0d9f00b3c71851b4de4f1"]}
+{"name": "k70_seed2", "rows": [36, 36, 0, []], "clean_rows": [36, 36, 0, []], "summary_A_diff": [], "new_extractor": ["R16", "d9b7c9d57d57d6973feb0a1c792236fa7e6af0169bf0d9f00b3c71851b4de4f1"]}
+{"name": "k70_seed3", "rows": [36, 36, 0, []], "clean_rows": [36, 36, 0, []], "summary_A_diff": [], "new_extractor": ["R16", "d9b7c9d57d57d6973feb0a1c792236fa7e6af0169bf0d9f00b3c71851b4de4f1"]}
+A_REGRESSION_PASS True

@@ -1,0 +1,198 @@
+{
+  "rules_version": "v1",
+  "note": "T4 受控扩展规则。母本 = data/query_pool/seeds_manual_v1.json 的 31 条真实种子；扩展只替换题面里的月份槽或城市槽，其余文字逐字保留，不用 LLM 改写。全部条目由 docs/plans/T4_题集受控扩展.md 逐条写死，脚本只做确定性渲染 + 校验 + 合并 + 报告。",
+  "month_forms": {
+    "arabic": "{m}月",
+    "chinese": "{一二三四五六七八九十十一十二}月"
+  },
+  "templates": {
+    "A_GL_07": {
+      "template": "2026年{M}到桂林，穿什么衣服合适呢？",
+      "month_form": "arabic",
+      "parent_slots": {"M": "中秋节"}
+    },
+    "A_GL_09": {
+      "template": "2026年{M}末去桂林可以吗？",
+      "month_form": "chinese",
+      "parent_slots": {"M": 10}
+    },
+    "A_GL_10": {
+      "template": "2026年{M}底去桂林推荐吗？",
+      "month_form": "chinese",
+      "parent_slots": {"M": 5}
+    },
+    "A_BH_07": {
+      "template": "2026年{M}去北海三天两晚，有必要花一天时间去涠洲岛吗？当天去当天回",
+      "month_form": "arabic",
+      "parent_slots": {"M": "中秋"}
+    },
+    "A_BH_08": {
+      "template": "2026年{M}份去北海，人多不多？",
+      "month_form": "chinese",
+      "parent_slots": {"M": 3}
+    },
+    "A_BH_09": {
+      "template": "2026年{M}去北海，人会不会暴多？",
+      "month_form": "arabic",
+      "parent_slots": {"M": "国庆节期间"}
+    },
+    "A_NN_07": {
+      "template": "2026年{M}出发去南宁，有什么必须要带的东西？",
+      "month_form": "arabic",
+      "parent_slots": {"M": 7}
+    },
+    "A_NN_08": {
+      "template": "2026年{M}去南宁，有什么推荐嘛？",
+      "month_form": "arabic",
+      "parent_slots": {"M": "中秋节"}
+    },
+    "A_NN_09": {
+      "template": "2026年{M}8号去南宁，人会不会很挤啊？",
+      "month_form": "arabic",
+      "parent_slots": {"M": 4}
+    },
+    "B_10": {
+      "template": "2026年{M}想去广西，桂林和南宁去哪个最推荐？",
+      "month_form": "arabic",
+      "parent_slots": {"M": 8}
+    },
+    "B_11": {
+      "template": "2026年{M}想去广西，更推荐去{C1}还是桂林？",
+      "month_form": "arabic",
+      "parent_slots": {"M": 7, "C1": "北海"}
+    },
+    "B_12": {
+      "template": "2026年{M}想去广西，{C1}、桂林市哪个更值得去？",
+      "month_form": "arabic",
+      "parent_slots": {"M": "国庆", "C1": "北海市"}
+    },
+    "B_13": {
+      "template": "2026年{M}要去广西玩，打算在南宁、桂林和北海挑两个，最推荐玩哪两个城市啊？",
+      "month_form": "chinese",
+      "parent_slots": {"M": 8}
+    },
+    "B_14": {
+      "template": "2026年{M}想去广西玩，推荐南宁还是桂林？",
+      "month_form": "arabic",
+      "parent_slots": {"M": "五一"}
+    },
+    "B_15": {
+      "template": "2026年{M}想去广西，南宁和桂林哪个更值得去？",
+      "month_form": "arabic",
+      "parent_slots": {"M": 4}
+    },
+    "C_07": {
+      "template": "2026年去{C}，4和9月哪月最推荐呢？",
+      "month_form": null,
+      "parent_slots": {"C": "桂林"}
+    },
+    "C_08": {
+      "template": "2026年去{C}，适合{M1}去还是{M2}去呀？",
+      "month_form": "chinese",
+      "parent_slots": {"C": "北海", "M1": 8, "M2": 10}
+    },
+    "C_09": {
+      "template": "2026年去广西{C}什么时候最合适？",
+      "month_form": null,
+      "parent_slots": {"C": "南宁"}
+    }
+  },
+  "not_used_as_parent": {
+    "A_GL_08": "「人山人海」与三月三耦合",
+    "A_BH_10": "「国庆后」耦合",
+    "C_10": "带 flow_pref",
+    "E_07": "E/F 种子不作母本（E 12 / F 9 已在手册 ±20% 内）",
+    "E_08": "E/F 种子不作母本",
+    "E_09": "E/F 种子不作母本",
+    "E_10": "E/F 种子不作母本",
+    "E_11": "E/F 种子不作母本",
+    "E_12": "E/F 种子不作母本",
+    "F_06": "E/F 种子不作母本",
+    "F_07": "E/F 种子不作母本",
+    "F_08": "E/F 种子不作母本",
+    "F_09": "E/F 种子不作母本"
+  },
+  "expansions": [
+    {"id": "A_GL_11", "parent_id": "A_GL_07", "slots": {"M": 1}, "months": [1], "city": "桂林市", "transform": "month: 中秋节→1月"},
+    {"id": "A_GL_12", "parent_id": "A_GL_09", "slots": {"M": 6}, "months": [6], "city": "桂林市", "transform": "month: 十月→六月"},
+    {"id": "A_GL_13", "parent_id": "A_GL_10", "slots": {"M": 8}, "months": [8], "city": "桂林市", "transform": "month: 五月→八月"},
+    {"id": "A_GL_14", "parent_id": "A_GL_07", "slots": {"M": 11}, "months": [11], "city": "桂林市", "transform": "month: 中秋节→11月"},
+    {"id": "A_BH_11", "parent_id": "A_BH_08", "slots": {"M": 1}, "months": [1], "city": "北海市", "transform": "month: 三月→一月"},
+    {"id": "A_BH_12", "parent_id": "A_BH_09", "slots": {"M": 4}, "months": [4], "city": "北海市", "transform": "month: 国庆节期间→4月"},
+    {"id": "A_BH_13", "parent_id": "A_BH_07", "slots": {"M": 5}, "months": [5], "city": "北海市", "transform": "month: 中秋→5月"},
+    {"id": "A_BH_14", "parent_id": "A_BH_08", "slots": {"M": 7}, "months": [7], "city": "北海市", "transform": "month: 三月→七月"},
+    {"id": "A_NN_10", "parent_id": "A_NN_07", "slots": {"M": 2}, "months": [2], "city": "南宁市", "transform": "month: 7月→2月"},
+    {"id": "A_NN_11", "parent_id": "A_NN_08", "slots": {"M": 6}, "months": [6], "city": "南宁市", "transform": "month: 中秋节→6月"},
+    {"id": "A_NN_12", "parent_id": "A_NN_09", "slots": {"M": 10}, "months": [10], "city": "南宁市", "transform": "month: 4月→10月"},
+    {"id": "B_16", "parent_id": "B_10", "slots": {"M": 11}, "months": [11], "city": null, "transform": "month: 8月→11月"},
+    {"id": "B_17", "parent_id": "B_14", "slots": {"M": 10}, "months": [10], "city": null, "transform": "month: 五一→10月"},
+    {"id": "B_18", "parent_id": "B_15", "slots": {"M": 2}, "months": [2], "city": null, "transform": "month: 4月→2月"},
+    {"id": "B_19", "parent_id": "B_11", "slots": {"M": 6, "C1": "南宁"}, "months": [6], "city": null, "transform": "city: 北海→南宁; month: 7月→6月"},
+    {"id": "B_20", "parent_id": "B_12", "slots": {"M": 12, "C1": "南宁市"}, "months": [12], "city": null, "transform": "city: 北海市→南宁市; month: 国庆→12月"},
+    {"id": "B_21", "parent_id": "B_10", "slots": {"M": 1}, "months": [1], "city": null, "transform": "month: 8月→1月"},
+    {"id": "B_22", "parent_id": "B_11", "slots": {"M": 1}, "months": [1], "city": null, "transform": "month: 7月→1月"},
+    {"id": "B_23", "parent_id": "B_12", "slots": {"M": 4}, "months": [4], "city": null, "transform": "month: 国庆→4月"},
+    {"id": "B_24", "parent_id": "B_13", "slots": {"M": 12}, "months": [12], "city": null, "transform": "month: 八月→十二月"},
+    {"id": "B_25", "parent_id": "B_13", "slots": {"M": 3}, "months": [3], "city": null, "transform": "month: 八月→三月"},
+    {"id": "C_11", "parent_id": "C_07", "slots": {"C": "南宁"}, "months": [4, 9], "city": "南宁市", "transform": "city: 桂林→南宁"},
+    {"id": "C_12", "parent_id": "C_08", "slots": {"C": "桂林"}, "months": [8, 10], "city": "桂林市", "transform": "city: 北海→桂林"},
+    {"id": "C_13", "parent_id": "C_08", "slots": {"M1": 2, "M2": 6}, "months": [2, 6], "city": "北海市", "transform": "month: 八月→二月; month: 十月→六月"},
+    {"id": "C_14", "parent_id": "C_09", "slots": {"C": "桂林"}, "months": [], "city": "桂林市", "transform": "city: 南宁→桂林"},
+    {"id": "C_15", "parent_id": "C_09", "slots": {"C": "北海"}, "months": [], "city": "北海市", "transform": "city: 南宁→北海"}
+  ],
+  "dureader_D": [
+    {"id": "D_07", "pool_id": "T3-000002", "city": "桂林市"},
+    {"id": "D_08", "pool_id": "T3-000008", "city": "桂林市"},
+    {"id": "D_09", "pool_id": "T3-000017", "city": "桂林市"},
+    {"id": "D_10", "pool_id": "T3-000010", "city": "北海市"},
+    {"id": "D_11", "pool_id": "T3-000013", "city": "北海市"},
+    {"id": "D_12", "pool_id": "T3-000020", "city": "北海市"},
+    {"id": "D_13", "pool_id": "T3-000015", "city": "南宁市"},
+    {"id": "D_14", "pool_id": "T3-000016", "city": "南宁市"},
+    {"id": "D_15", "pool_id": "T3-000033", "city": "南宁市"}
+  ],
+  "dureader_D_excluded": {
+    "T3-000003": "噪声：旅行社（湖北海外旅行社）",
+    "T3-000004": "噪声：机票",
+    "T3-000006": "噪声：车站开通",
+    "T3-000009": "噪声：车站启用",
+    "T3-000011": "噪声：旅行社",
+    "T3-000022": "噪声：商业开业",
+    "T3-000032": "噪声：车站开通",
+    "T3-000028": "时效题（几月份），属 C 类全年扫描，非本轮范围，留给定稿裁定",
+    "T3-000035": "时效题（什么季节），属 C 类全年扫描，非本轮范围，留给定稿裁定",
+    "T3-000001": "未选入（配额每市 3，优先题型多样）",
+    "T3-000005": "未选入（配额每市 3，优先题型多样）",
+    "T3-000007": "未选入（配额每市 3，优先题型多样）",
+    "T3-000012": "未选入（配额每市 3，优先题型多样）",
+    "T3-000014": "未选入（配额每市 3，优先题型多样）",
+    "T3-000018": "未选入（配额每市 3，优先题型多样）",
+    "T3-000019": "未选入（配额每市 3，优先题型多样）",
+    "T3-000021": "未选入（配额每市 3，优先题型多样）",
+    "T3-000023": "未选入（配额每市 3，优先题型多样）",
+    "T3-000024": "未选入（配额每市 3，优先题型多样）",
+    "T3-000025": "未选入（配额每市 3，优先题型多样）",
+    "T3-000026": "未选入（配额每市 3，优先题型多样）",
+    "T3-000027": "未选入（配额每市 3，优先题型多样）",
+    "T3-000029": "未选入（配额每市 3，优先题型多样）",
+    "T3-000030": "未选入（配额每市 3，优先题型多样）",
+    "T3-000031": "未选入（配额每市 3，优先题型多样）",
+    "T3-000034": "未选入（配额每市 3，优先题型多样）"
+  },
+  "legacy_noncompliant_v1_1": {
+    "A_GL_04": "全年扫描（哪几个月最合适），按手册 v1.1 应归 C",
+    "A_BH_03": "全年扫描（什么时候去最合适），按手册 v1.1 应归 C",
+    "A_NN_02": "全年扫描（几月份最合适），按手册 v1.1 应归 C",
+    "C_05": "问同比（2026 同比 2024），决策变量无定义",
+    "C_06": "不指定城市（广西），三市求和"
+  },
+  "acceptance_targets": {
+    "total_range": [100, 150],
+    "abc_min": 80,
+    "gl_nn_pair_min": 8,
+    "three_city_min": 5,
+    "a_month_coverage_min": 8,
+    "category_targets": {"A": 40, "B": 25, "C": 15, "D": 15, "E": 15, "F": 10},
+    "category_dev_max": 0.2
+  }
+}

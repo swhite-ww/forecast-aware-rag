@@ -1,0 +1,13 @@
+{
+  "kb_version": "v2",
+  "kb_source": "./data/static_kb_v2.json",
+  "forecast_path": "/root/autodl-tmp/rag_prototype/data/noise/forecasts_noise_k10_seed2.json",
+  "forecast_sha256": "f96a5e5f3403b1bce0f7a7434a534ad59b216e629f75e4842ab81695b89b8c3c",
+  "docs_path": "/root/autodl-tmp/rag_prototype/data/noise/forecast_docs_k10_seed2.json",
+  "chroma_dir": "data/noise/chroma_k10_seed2",
+  "allow_fallback": false,
+  "embedder": "bge-small-zh",
+  "n_forecast": 36,
+  "n_static": 150,
+  "built_at": "2026-10-10T14:35:34"
+}

@@ -1,0 +1,4741 @@
+{
+  "baseline_commit": "7886d6326c0461caa31fda0a107cf52003cd16a4",
+  "queryset_sha256": "65fb468fd6327415e2002a002a81a5a3e438daa2d8ea834711f3eb22e2c3dbe9",
+  "inputs": {
+    "reference": "data/results/R13_queryset_finalize/20261009T092935Z/reference_contexts.json",
+    "pack_dirs": [
+      "data/results/R13_queryset_finalize/20261009T092935Z/pack1",
+      "data/results/R13_queryset_finalize/20261009T092935Z/pack2"
+    ],
+    "mock_results": "data/results/R13_queryset_finalize/20261009T092935Z/mock/comparison_MOCK.json",
+    "t4_repro_dir": "data/results/R13_queryset_finalize/20261009T092935Z/t4_repro"
+  },
+  "fact_card_prediction_differences": {},
+  "n_fail": 0,
+  "checks": [
+    {
+      "name": "composition",
+      "status": "PASS",
+      "detail": {
+        "categories": {
+          "A": 36,
+          "B": 26,
+          "C": 18,
+          "D": 15,
+          "E": 12,
+          "F": 9
+        },
+        "origins": {
+          "author_constructed": 48,
+          "seed_real": 31,
+          "controlled_expansion": 26,
+          "dureader": 11
+        },
+        "a_cities": {
+          "桂林市": 13,
+          "北海市": 13,
+          "南宁市": 10
+        },
+        "a_month_coverage": {
+          "桂林市": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "北海市": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "南宁市": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11
+          ]
+        }
+      }
+    },
+    {
+      "name": "expected/A_GL_01",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [
+          4
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_GL_02",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [
+          7
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_GL_03",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [
+          10
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_GL_05",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [
+          12
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_GL_06",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [
+          9
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_GL_07",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [
+          9
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_GL_08",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [
+          3
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_GL_09",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [
+          10
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_GL_10",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [
+          5
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_GL_11",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [
+          1
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_GL_12",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [
+          6
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_GL_13",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [
+          8
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_GL_14",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [
+          11
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_BH_01",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [
+          8
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_BH_02",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [
+          2
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_BH_04",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [
+          3
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_BH_05",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [
+          11
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_BH_06",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [
+          6
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_BH_07",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [
+          9
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_BH_08",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [
+          3
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_BH_09",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [
+          10
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_BH_10",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [
+          10
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_BH_11",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [
+          1
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_BH_12",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [
+          4
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_BH_13",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [
+          5
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_BH_14",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [
+          7
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_NN_01",
+      "status": "PASS",
+      "detail": {
+        "city": "南宁市",
+        "months": [
+          3
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_NN_03",
+      "status": "PASS",
+      "detail": {
+        "city": "南宁市",
+        "months": [
+          11
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_NN_04",
+      "status": "PASS",
+      "detail": {
+        "city": "南宁市",
+        "months": [
+          5
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_NN_06",
+      "status": "PASS",
+      "detail": {
+        "city": "南宁市",
+        "months": [
+          2
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_NN_07",
+      "status": "PASS",
+      "detail": {
+        "city": "南宁市",
+        "months": [
+          7
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_NN_08",
+      "status": "PASS",
+      "detail": {
+        "city": "南宁市",
+        "months": [
+          9
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_NN_09",
+      "status": "PASS",
+      "detail": {
+        "city": "南宁市",
+        "months": [
+          4
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_NN_10",
+      "status": "PASS",
+      "detail": {
+        "city": "南宁市",
+        "months": [
+          2
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_NN_11",
+      "status": "PASS",
+      "detail": {
+        "city": "南宁市",
+        "months": [
+          6
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/A_NN_12",
+      "status": "PASS",
+      "detail": {
+        "city": "南宁市",
+        "months": [
+          10
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/B_01",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          7
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/B_02",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          2
+        ],
+        "flow_pref": "high"
+      }
+    },
+    {
+      "name": "expected/B_03",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          4
+        ],
+        "flow_pref": "low"
+      }
+    },
+    {
+      "name": "expected/B_04",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          10
+        ],
+        "flow_pref": "low"
+      }
+    },
+    {
+      "name": "expected/B_05",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          8
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/B_06",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          3
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/B_07",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          12
+        ],
+        "flow_pref": "low"
+      }
+    },
+    {
+      "name": "expected/B_08",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          5
+        ],
+        "flow_pref": "low"
+      }
+    },
+    {
+      "name": "expected/B_09",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          6
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/B_10",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          8
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/B_11",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          7
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/B_12",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          10
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/B_13",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          8
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/B_14",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          5
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/B_15",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          4
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/B_16",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          11
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/B_17",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          10
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/B_18",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          2
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/B_19",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          6
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/B_20",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          12
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/B_21",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          1
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/B_22",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          1
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/B_23",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          4
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/B_24",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          12
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/B_25",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          3
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/B_26",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          8
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/C_01",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [
+          4,
+          10
+        ],
+        "flow_pref": "high"
+      }
+    },
+    {
+      "name": "expected/C_02",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [
+          7,
+          8
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/C_03",
+      "status": "PASS",
+      "detail": {
+        "city": "南宁市",
+        "months": [
+          3,
+          11
+        ],
+        "flow_pref": "high"
+      }
+    },
+    {
+      "name": "expected/C_04",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [],
+        "flow_pref": "low"
+      }
+    },
+    {
+      "name": "expected/C_07",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [
+          4,
+          9
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/C_08",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [
+          8,
+          10
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/C_09",
+      "status": "PASS",
+      "detail": {
+        "city": "南宁市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/C_10",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [],
+        "flow_pref": "low"
+      }
+    },
+    {
+      "name": "expected/C_11",
+      "status": "PASS",
+      "detail": {
+        "city": "南宁市",
+        "months": [
+          4,
+          9
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/C_12",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [
+          8,
+          10
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/C_13",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [
+          2,
+          6
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/C_14",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/C_15",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/C_16",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [],
+        "flow_pref": "low"
+      }
+    },
+    {
+      "name": "expected/C_17",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/C_18",
+      "status": "PASS",
+      "detail": {
+        "city": "南宁市",
+        "months": [],
+        "flow_pref": "low"
+      }
+    },
+    {
+      "name": "expected/C_19",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/C_20",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/D_01",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/D_02",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/D_03",
+      "status": "PASS",
+      "detail": {
+        "city": "南宁市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/D_04",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/D_05",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/D_06",
+      "status": "PASS",
+      "detail": {
+        "city": "南宁市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/D_07",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/D_08",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/D_09",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/D_10",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/D_11",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/D_12",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/D_13",
+      "status": "PASS",
+      "detail": {
+        "city": "南宁市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/D_14",
+      "status": "PASS",
+      "detail": {
+        "city": "南宁市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/D_15",
+      "status": "PASS",
+      "detail": {
+        "city": "南宁市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/E_01",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/E_02",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [
+          6
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/E_03",
+      "status": "PASS",
+      "detail": {
+        "city": "南宁市",
+        "months": [
+          7
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/E_04",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/E_05",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/E_06",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [
+          8
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/E_07",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          5
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/E_08",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          6,
+          9
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/E_09",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/E_10",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [
+          10
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/E_11",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [
+          3
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/E_12",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          7
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/F_01",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [
+          5
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/F_02",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [
+          3
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/F_03",
+      "status": "PASS",
+      "detail": {
+        "city": "南宁市",
+        "months": [
+          7
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/F_04",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/F_05",
+      "status": "PASS",
+      "detail": {
+        "city": null,
+        "months": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/F_06",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [
+          8
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/F_07",
+      "status": "PASS",
+      "detail": {
+        "city": "桂林市",
+        "months": [],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/F_08",
+      "status": "PASS",
+      "detail": {
+        "city": "北海市",
+        "months": [
+          10
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "expected/F_09",
+      "status": "PASS",
+      "detail": {
+        "city": "南宁市",
+        "months": [
+          10
+        ],
+        "flow_pref": null
+      }
+    },
+    {
+      "name": "provenance_manifest_and_query_diff",
+      "status": "PASS",
+      "detail": {
+        "candidate_sha256": "2ab4ba9776e255006c968af1d8930fd7ef712872a582a4106de79f5ef5a4fa07",
+        "queryset_sha256": "65fb468fd6327415e2002a002a81a5a3e438daa2d8ea834711f3eb22e2c3dbe9"
+      }
+    },
+    {
+      "name": "load_audit_modules",
+      "status": "PASS",
+      "detail": {
+        "loaded": [
+          "17_da_extract",
+          "20_eval_rubric"
+        ]
+      }
+    },
+    {
+      "name": "17_spec/A_GL_01",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          4
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_GL_02",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          7
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_GL_03",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          10
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_GL_05",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          12
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_GL_06",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          9
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_GL_07",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          9
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_GL_08",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          3
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_GL_09",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          10
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_GL_10",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          5
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_GL_11",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          1
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_GL_12",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          6
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_GL_13",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          8
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_GL_14",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          11
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_BH_01",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          8
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_BH_02",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          2
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_BH_04",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          3
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_BH_05",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          11
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_BH_06",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          6
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_BH_07",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          9
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_BH_08",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          3
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_BH_09",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          10
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_BH_10",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          10
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_BH_11",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          1
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_BH_12",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          4
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_BH_13",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          5
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_BH_14",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          7
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_NN_01",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "南宁市"
+        ],
+        "months": [
+          3
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_NN_03",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "南宁市"
+        ],
+        "months": [
+          11
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_NN_04",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "南宁市"
+        ],
+        "months": [
+          5
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_NN_06",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "南宁市"
+        ],
+        "months": [
+          2
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_NN_07",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "南宁市"
+        ],
+        "months": [
+          7
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_NN_08",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "南宁市"
+        ],
+        "months": [
+          9
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_NN_09",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "南宁市"
+        ],
+        "months": [
+          4
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_NN_10",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "南宁市"
+        ],
+        "months": [
+          2
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_NN_11",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "南宁市"
+        ],
+        "months": [
+          6
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/A_NN_12",
+      "status": "PASS",
+      "detail": {
+        "kind": "A",
+        "cities": [
+          "南宁市"
+        ],
+        "months": [
+          10
+        ],
+        "direction": null,
+        "basis": "label",
+        "ambiguous": false
+      }
+    },
+    {
+      "name": "17_spec/B_01",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市"
+        ],
+        "months": [
+          7
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/B_02",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市",
+          "南宁市"
+        ],
+        "months": [
+          2
+        ],
+        "direction": "high",
+        "basis": "value",
+        "ambiguous": false,
+        "query_basis": "value",
+        "basis_source": "query_mag"
+      }
+    },
+    {
+      "name": "17_spec/B_03",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "南宁市"
+        ],
+        "months": [
+          4
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": false,
+        "query_basis": "value",
+        "basis_source": "query_mag"
+      }
+    },
+    {
+      "name": "17_spec/B_04",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市",
+          "南宁市"
+        ],
+        "months": [
+          10
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": false,
+        "query_basis": "value",
+        "basis_source": "query_mag"
+      }
+    },
+    {
+      "name": "17_spec/B_05",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市"
+        ],
+        "months": [
+          8
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/B_06",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市",
+          "南宁市"
+        ],
+        "months": [
+          3
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/B_07",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市",
+          "南宁市"
+        ],
+        "months": [
+          12
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": false,
+        "query_basis": "value",
+        "basis_source": "query_mag"
+      }
+    },
+    {
+      "name": "17_spec/B_08",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市"
+        ],
+        "months": [
+          5
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": false,
+        "query_basis": "label",
+        "basis_source": "query_pos"
+      }
+    },
+    {
+      "name": "17_spec/B_09",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市",
+          "南宁市"
+        ],
+        "months": [
+          6
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/B_10",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "南宁市"
+        ],
+        "months": [
+          8
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/B_11",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市"
+        ],
+        "months": [
+          7
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/B_12",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市"
+        ],
+        "months": [
+          10
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/B_13",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市",
+          "南宁市"
+        ],
+        "months": [
+          8
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/B_14",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "南宁市"
+        ],
+        "months": [
+          5
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/B_15",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "南宁市"
+        ],
+        "months": [
+          4
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/B_16",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "南宁市"
+        ],
+        "months": [
+          11
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/B_17",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "南宁市"
+        ],
+        "months": [
+          10
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/B_18",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "南宁市"
+        ],
+        "months": [
+          2
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/B_19",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "南宁市"
+        ],
+        "months": [
+          6
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/B_20",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "南宁市"
+        ],
+        "months": [
+          12
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/B_21",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "南宁市"
+        ],
+        "months": [
+          1
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/B_22",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市"
+        ],
+        "months": [
+          1
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/B_23",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市"
+        ],
+        "months": [
+          4
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/B_24",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市",
+          "南宁市"
+        ],
+        "months": [
+          12
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/B_25",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "桂林市",
+          "北海市",
+          "南宁市"
+        ],
+        "months": [
+          3
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/B_26",
+      "status": "PASS",
+      "detail": {
+        "kind": "B",
+        "cities": [
+          "北海市",
+          "南宁市"
+        ],
+        "months": [
+          8
+        ],
+        "direction": "low",
+        "basis": "coef",
+        "ambiguous": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/C_01",
+      "status": "PASS",
+      "detail": {
+        "kind": "C",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          4,
+          10
+        ],
+        "direction": "high",
+        "basis": "value",
+        "ambiguous": false,
+        "set_match": false,
+        "query_basis": "value",
+        "basis_source": "query_mag"
+      }
+    },
+    {
+      "name": "17_spec/C_02",
+      "status": "PASS",
+      "detail": {
+        "kind": "C",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          7,
+          8
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": true,
+        "set_match": false,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/C_03",
+      "status": "PASS",
+      "detail": {
+        "kind": "C",
+        "cities": [
+          "南宁市"
+        ],
+        "months": [
+          3,
+          11
+        ],
+        "direction": "high",
+        "basis": "value",
+        "ambiguous": false,
+        "set_match": false,
+        "query_basis": "value",
+        "basis_source": "query_mag"
+      }
+    },
+    {
+      "name": "17_spec/C_04",
+      "status": "PASS",
+      "detail": {
+        "kind": "C",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": false,
+        "set_match": true,
+        "query_basis": "label",
+        "basis_source": "query_pos"
+      }
+    },
+    {
+      "name": "17_spec/C_07",
+      "status": "PASS",
+      "detail": {
+        "kind": "C",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          4,
+          9
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": true,
+        "set_match": false,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/C_08",
+      "status": "PASS",
+      "detail": {
+        "kind": "C",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          8,
+          10
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": true,
+        "set_match": false,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/C_09",
+      "status": "PASS",
+      "detail": {
+        "kind": "C",
+        "cities": [
+          "南宁市"
+        ],
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": true,
+        "set_match": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/C_10",
+      "status": "PASS",
+      "detail": {
+        "kind": "C",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": false,
+        "set_match": true,
+        "query_basis": "label",
+        "basis_source": "query_pos"
+      }
+    },
+    {
+      "name": "17_spec/C_11",
+      "status": "PASS",
+      "detail": {
+        "kind": "C",
+        "cities": [
+          "南宁市"
+        ],
+        "months": [
+          4,
+          9
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": true,
+        "set_match": false,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/C_12",
+      "status": "PASS",
+      "detail": {
+        "kind": "C",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          8,
+          10
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": true,
+        "set_match": false,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/C_13",
+      "status": "PASS",
+      "detail": {
+        "kind": "C",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          2,
+          6
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": true,
+        "set_match": false,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/C_14",
+      "status": "PASS",
+      "detail": {
+        "kind": "C",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": true,
+        "set_match": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/C_15",
+      "status": "PASS",
+      "detail": {
+        "kind": "C",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": true,
+        "set_match": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/C_16",
+      "status": "PASS",
+      "detail": {
+        "kind": "C",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": false,
+        "set_match": true,
+        "query_basis": "value",
+        "basis_source": "query_mag"
+      }
+    },
+    {
+      "name": "17_spec/C_17",
+      "status": "PASS",
+      "detail": {
+        "kind": "C",
+        "cities": [
+          "北海市"
+        ],
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": true,
+        "set_match": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/C_18",
+      "status": "PASS",
+      "detail": {
+        "kind": "C",
+        "cities": [
+          "南宁市"
+        ],
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": false,
+        "set_match": true,
+        "query_basis": "value",
+        "basis_source": "query_mag"
+      }
+    },
+    {
+      "name": "17_spec/C_19",
+      "status": "PASS",
+      "detail": {
+        "kind": "C",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": true,
+        "set_match": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec/C_20",
+      "status": "PASS",
+      "detail": {
+        "kind": "C",
+        "cities": [
+          "桂林市"
+        ],
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "direction": "low",
+        "basis": "value",
+        "ambiguous": true,
+        "set_match": true,
+        "query_basis": "value"
+      }
+    },
+    {
+      "name": "17_spec_summary",
+      "status": "PASS",
+      "detail": {
+        "valid": 80,
+        "annual": 10,
+        "gl_nn_pair": 10,
+        "three_city": 8
+      }
+    },
+    {
+      "name": "load_forecast_for_fact_cards",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "20_fact_card/A_GL_01",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_GL_02",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_GL_03",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_GL_05",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_GL_06",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_GL_07",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_GL_08",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_GL_09",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_GL_10",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_GL_11",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_GL_12",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_GL_13",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_GL_14",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_BH_01",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_BH_02",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_BH_04",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_BH_05",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_BH_06",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_BH_07",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_BH_08",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_BH_09",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_BH_10",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_BH_11",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_BH_12",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_BH_13",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_BH_14",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_NN_01",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_NN_03",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_NN_04",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_NN_06",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_NN_07",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_NN_08",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_NN_09",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_NN_10",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_NN_11",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/A_NN_12",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_01",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_02",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 3,
+        "predicted_rows": 3,
+        "matches_prediction": true,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_03",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_04",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 3,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_05",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": 2,
+        "matches_prediction": true,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_06",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 3,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_07",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 3,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_08",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_09",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 3,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_10",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_11",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_12",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_13",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 3,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_14",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_15",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_16",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_17",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_18",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_19",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_20",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_21",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_22",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_23",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_24",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 3,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_25",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 3,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/B_26",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/C_01",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": 2,
+        "matches_prediction": true,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/C_02",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": 2,
+        "matches_prediction": true,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/C_03",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": 2,
+        "matches_prediction": true,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/C_04",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": 12,
+        "matches_prediction": true,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/C_07",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": 2,
+        "matches_prediction": true,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/C_08",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": 2,
+        "matches_prediction": true,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/C_09",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": 12,
+        "matches_prediction": true,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/C_10",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": 12,
+        "matches_prediction": true,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/C_11",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": 2,
+        "matches_prediction": true,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/C_12",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": 2,
+        "matches_prediction": true,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/C_13",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": 2,
+        "matches_prediction": true,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/C_14",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": 12,
+        "matches_prediction": true,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/C_15",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": 12,
+        "matches_prediction": true,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/C_16",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": 12,
+        "matches_prediction": true,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/C_17",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": 12,
+        "matches_prediction": true,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/C_18",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": 12,
+        "matches_prediction": true,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/C_19",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": 12,
+        "matches_prediction": true,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/C_20",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": 12,
+        "matches_prediction": true,
+        "has_decision_truth": true
+      }
+    },
+    {
+      "name": "20_fact_card/D_01",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/D_02",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/D_03",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/D_04",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/D_05",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/D_06",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": 12,
+        "matches_prediction": true,
+        "has_decision_truth": false,
+        "predicted_decision_truth": false,
+        "truth_matches_prediction": true
+      }
+    },
+    {
+      "name": "20_fact_card/D_07",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/D_08",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/D_09",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/D_10",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/D_11",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/D_12",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/D_13",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/D_14",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/D_15",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/E_01",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/E_02",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/E_03",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/E_04",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/E_05",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 36,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/E_06",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/E_07",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/E_08",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/E_09",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/E_10",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/E_11",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/E_12",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 2,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/F_01",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/F_02",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/F_03",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/F_04",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/F_05",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 18,
+        "predicted_rows": 18,
+        "matches_prediction": true,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/F_06",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/F_07",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 12,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/F_08",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "20_fact_card/F_09",
+      "status": "PASS",
+      "detail": {
+        "actual_rows": 1,
+        "predicted_rows": null,
+        "matches_prediction": null,
+        "has_decision_truth": false
+      }
+    },
+    {
+      "name": "13_actual_reference",
+      "status": "PASS",
+      "detail": {
+        "generated": 70,
+        "excluded": [
+          "C_04",
+          "C_09",
+          "C_10",
+          "C_14",
+          "C_15",
+          "C_16",
+          "C_17",
+          "C_18",
+          "C_19",
+          "C_20"
+        ],
+        "capped": 0,
+        "unexplained_missing": 0,
+        "file_sha256": "53b6a8cf6a1f422dcad43966c463b2d3aa60d844b49ec48b172bbf5056c3482c"
+      }
+    },
+    {
+      "name": "actual_mock_results",
+      "status": "PASS",
+      "detail": {
+        "sha256": "fc7e12600ff2ad044b98c023226e5350c4e68c6f4f2cfea577cb15c8d63b5dd2",
+        "n_queries": 116
+      }
+    },
+    {
+      "name": "22_actual_packs_byte_equality",
+      "status": "PASS",
+      "detail": {
+        "n_questions": 30,
+        "file_sha256": {
+          "evaluator_1.md": "c23696e2bfcbcebe348d4fcf0630b582a00b7cd8e12d7467002977930fbf4191",
+          "evaluator_1_claims.csv": "88c2388964e0c8fcf3ff4776d08822556f46fabb07c9af45f7070bcc22189f58",
+          "evaluator_1_scores.csv": "1a5f2d2cd7b5d3b1ada5fdc5664d9da4ec0a0e04505b2a506d96ee27c6d80283",
+          "evaluator_2.md": "39f93e47d26b1336a42cef1d9589e23a8b7d471fe5193ebc08da9cd6291fbaf5",
+          "evaluator_2_claims.csv": "88c2388964e0c8fcf3ff4776d08822556f46fabb07c9af45f7070bcc22189f58",
+          "evaluator_2_scores.csv": "a53bc1e1ca02323e25fd175c037496f8ab9d7b35daba9cfc1bffdadca7018e91",
+          "evaluator_3.md": "82fb77a4f7ee9929b65467f75cb03809c7cd083a7142f48e6ca9a0e32b117ad6",
+          "evaluator_3_claims.csv": "88c2388964e0c8fcf3ff4776d08822556f46fabb07c9af45f7070bcc22189f58",
+          "evaluator_3_scores.csv": "472c6dc796489ec2b1c8e640709b94accacd1dec19a5703c19d103bec2572969",
+          "key.json": "28703f5aadc0181aa4a1bef8c2ff7529d6ada1aace5006a48a4652fe2ecd4364",
+          "sample_ids.json": "dc2399762d578f35dd4d8ef7cc1df1c32bd7c3e21cd2b74aa637db224996ee59"
+        }
+      }
+    },
+    {
+      "name": "25_actual_reproduction",
+      "status": "PASS",
+      "detail": {
+        "expanded_sha256": "fc9b7f619c5e3ceb2f95193b8c6575de239fe6194deb22cc2741d31c442e0515",
+        "questions_sha256": "dc97819091aabb4f0930b54acf3f8ded67e8cdd381df1c51b860187917560e57",
+        "expected_environment_differences": [
+          {
+            "path": "meta.generated_from.git_head",
+            "old": "ed00615f622b5ce476991a406e34c2b953f86d9c",
+            "new": "df6f6afbfa90c6062561938593c11e5e4ad5d81d"
+          },
+          {
+            "path": "meta.generated_from.inputs.legacy.md5",
+            "old": "54f36ebc4e097846823ab5a4310f3c65",
+            "new": "44c894e625c68b547fcf22330c1ebb04"
+          },
+          {
+            "path": "run_meta.args.out_dir",
+            "old": "/root/autodl-tmp/rag_prototype/data/query_pool/T4_expand",
+            "new": "data/results/R13_queryset_finalize/20261009T092935Z/t4_repro"
+          },
+          {
+            "path": "run_meta.generated_at",
+            "old": "2026-09-27T00:25:56",
+            "new": "2026-10-09T17:32:48"
+          },
+          {
+            "path": "run_meta.git_head",
+            "old": "ed00615f622b5ce476991a406e34c2b953f86d9c",
+            "new": "df6f6afbfa90c6062561938593c11e5e4ad5d81d"
+          },
+          {
+            "path": "run_meta.inputs.legacy.md5",
+            "old": "54f36ebc4e097846823ab5a4310f3c65",
+            "new": "44c894e625c68b547fcf22330c1ebb04"
+          }
+        ]
+      }
+    },
+    {
+      "name": "protected_baseline_hashes",
+      "status": "PASS",
+      "detail": {
+        "03_systems.py": {
+          "baseline_sha256": "30e1de83f264d61097cf1936438968af015528e9ab3852b61ab0672d933290b0",
+          "actual_sha256": "30e1de83f264d61097cf1936438968af015528e9ab3852b61ab0672d933290b0"
+        },
+        "17_da_extract.py": {
+          "baseline_sha256": "353aec05ae5e8b903042a59235f02fb7c2b53b329a0806c6f75d7a08487aa984",
+          "actual_sha256": "353aec05ae5e8b903042a59235f02fb7c2b53b329a0806c6f75d7a08487aa984"
+        },
+        "20_eval_rubric.py": {
+          "baseline_sha256": "63af5426fc9784ab43a59c7d9408fc60fce3c7f34ee9dfe0c8edae93ebf1d8bf",
+          "actual_sha256": "63af5426fc9784ab43a59c7d9408fc60fce3c7f34ee9dfe0c8edae93ebf1d8bf"
+        },
+        "21_llm_judge.py": {
+          "baseline_sha256": "8fe7a3af557fffb78ab4c0c885b478fad90867cb6dbe5f57e25c9f821bf3adf7",
+          "actual_sha256": "8fe7a3af557fffb78ab4c0c885b478fad90867cb6dbe5f57e25c9f821bf3adf7"
+        },
+        "22_human_eval_pack.py": {
+          "baseline_sha256": "baf0ac206909e410fc75ca5c040f8a40572a58b612036f1e8b579c675757f4ca",
+          "actual_sha256": "baf0ac206909e410fc75ca5c040f8a40572a58b612036f1e8b579c675757f4ca"
+        },
+        "config.py": {
+          "baseline_sha256": "4ce79b50b2c297143c1279e6d85b0d2bded92a0e15764a6d551af6f967064528",
+          "actual_sha256": "4ce79b50b2c297143c1279e6d85b0d2bded92a0e15764a6d551af6f967064528"
+        },
+        "data/query_pool/T3_dureader/candidates.jsonl": {
+          "baseline_sha256": "e440326a43647d223030700c993e35385b274799f2ff0bef3a03c96568a0b148",
+          "actual_sha256": "e440326a43647d223030700c993e35385b274799f2ff0bef3a03c96568a0b148"
+        },
+        "data/query_pool/T3_dureader/run_meta.json": {
+          "baseline_sha256": "7953024ede15d4a8ccf1ebace1dde2b33fb2a849bd1f34e8c74d1005752e4db7",
+          "actual_sha256": "7953024ede15d4a8ccf1ebace1dde2b33fb2a849bd1f34e8c74d1005752e4db7"
+        },
+        "data/query_pool/T3_dureader/summary.json": {
+          "baseline_sha256": "f194ea796710bfbf69be9597fcea6e4cc54413ff3ecd414099e441c07b067d49",
+          "actual_sha256": "f194ea796710bfbf69be9597fcea6e4cc54413ff3ecd414099e441c07b067d49"
+        },
+        "data/query_pool/T3_dureader/summary.md": {
+          "baseline_sha256": "1c964774bbd375984951bd520ae8561ac489291db641ea11da0d8858d771e868",
+          "actual_sha256": "1c964774bbd375984951bd520ae8561ac489291db641ea11da0d8858d771e868"
+        },
+        "data/query_pool/T4_expand/SHA256SUMS": {
+          "baseline_sha256": "137c5abe82cde44d2dbaed3fb73ee1ebd682893e5d2f53659082deca7a83bac0",
+          "actual_sha256": "137c5abe82cde44d2dbaed3fb73ee1ebd682893e5d2f53659082deca7a83bac0"
+        },
+        "data/query_pool/T4_expand/expanded.json": {
+          "baseline_sha256": "fc9b7f619c5e3ceb2f95193b8c6575de239fe6194deb22cc2741d31c442e0515",
+          "actual_sha256": "fc9b7f619c5e3ceb2f95193b8c6575de239fe6194deb22cc2741d31c442e0515"
+        },
+        "data/query_pool/T4_expand/freeze_check.log": {
+          "baseline_sha256": "992ae0111f07b1055ba15d5bafbf82cbddf84a5650be5cd405a785021a5873e1",
+          "actual_sha256": "992ae0111f07b1055ba15d5bafbf82cbddf84a5650be5cd405a785021a5873e1"
+        },
+        "data/query_pool/T4_expand/queryset_v2_candidate.json": {
+          "baseline_sha256": "2ab4ba9776e255006c968af1d8930fd7ef712872a582a4106de79f5ef5a4fa07",
+          "actual_sha256": "2ab4ba9776e255006c968af1d8930fd7ef712872a582a4106de79f5ef5a4fa07"
+        },
+        "data/query_pool/T4_expand/report.md": {
+          "baseline_sha256": "18b0dd6d62a1ab902a58459fa20111ee2c1b4f7a1e1f198fcb9a87c244881d95",
+          "actual_sha256": "18b0dd6d62a1ab902a58459fa20111ee2c1b4f7a1e1f198fcb9a87c244881d95"
+        },
+        "data/query_pool/T4_expand/run_meta.json": {
+          "baseline_sha256": "81dd38256d1072335c881e19ab2aa2e366324e8e0e955a82f3653c25de2b19bf",
+          "actual_sha256": "81dd38256d1072335c881e19ab2aa2e366324e8e0e955a82f3653c25de2b19bf"
+        },
+        "data/query_pool/expansion_rules_v1.json": {
+          "baseline_sha256": "e2329c6124359e50b76df6f15102496600817ac27d5e13565fd166a1e6b8e272",
+          "actual_sha256": "e2329c6124359e50b76df6f15102496600817ac27d5e13565fd166a1e6b8e272"
+        },
+        "data/query_pool/seeds_manual_v1.json": {
+          "baseline_sha256": "ead115cc03660501296243fa3f33dd3b1be569ddbe54dabea20e2ec06c9f7702",
+          "actual_sha256": "ead115cc03660501296243fa3f33dd3b1be569ddbe54dabea20e2ec06c9f7702"
+        },
+        "data/references/reference_contexts.json": {
+          "baseline_sha256": "0cafd755cd92cc2f509868fdc2b764c47b490f20ed320c50787f456fc6dbed84",
+          "actual_sha256": "0cafd755cd92cc2f509868fdc2b764c47b490f20ed320c50787f456fc6dbed84"
+        },
+        "data/results/R10_kb150/02_build_v1_check.log": {
+          "baseline_sha256": "eb744b86efd48fe50e31c9e90b2399fc8f702d035e1d35baee811b43ed4f2b2b",
+          "actual_sha256": "eb744b86efd48fe50e31c9e90b2399fc8f702d035e1d35baee811b43ed4f2b2b"
+        },
+        "data/results/R10_kb150/02_build_v2.log": {
+          "baseline_sha256": "021525a089dbcc2271cc4e84dfa4402a6863399d8810f919711b52f2a726edb9",
+          "actual_sha256": "021525a089dbcc2271cc4e84dfa4402a6863399d8810f919711b52f2a726edb9"
+        },
+        "data/results/R10_kb150/03_smoke.log": {
+          "baseline_sha256": "46cb2ee42272e35350640ae412e24eb6e9ff6585a25bf23ce56ed35dbe4858ea",
+          "actual_sha256": "46cb2ee42272e35350640ae412e24eb6e9ff6585a25bf23ce56ed35dbe4858ea"
+        },
+        "data/results/R10_kb150/15_smoke.log": {
+          "baseline_sha256": "bcfc05d5c7fb24266b2e8f4097bfe71ab3d25f138cef26ad67d81910a5dc561d",
+          "actual_sha256": "bcfc05d5c7fb24266b2e8f4097bfe71ab3d25f138cef26ad67d81910a5dc561d"
+        },
+        "data/results/R10_kb150/15b_scan50.log": {
+          "baseline_sha256": "aee93a8464f27a2b82cedb108bc865bbdc41b98d1bf025fa252e4dae7ec5fd1c",
+          "actual_sha256": "aee93a8464f27a2b82cedb108bc865bbdc41b98d1bf025fa252e4dae7ec5fd1c"
+        },
+        "data/results/R10_kb150/18_self_test.log": {
+          "baseline_sha256": "ebf9ad2721c412de66ea5323bcf52cd53fded6c73ebc7f8c37ba4eb6feba0742",
+          "actual_sha256": "ebf9ad2721c412de66ea5323bcf52cd53fded6c73ebc7f8c37ba4eb6feba0742"
+        },
+        "data/results/R10_kb150/bplus_scan50_20260916_123314.json": {
+          "baseline_sha256": "2fe0a1582e05b95d7e6d06ee15387ddd23ccaa02ded415e600fa02fb786d8641",
+          "actual_sha256": "2fe0a1582e05b95d7e6d06ee15387ddd23ccaa02ded415e600fa02fb786d8641"
+        },
+        "data/results/R10_kb150/build_meta.json": {
+          "baseline_sha256": "a781d2a685f75002d3470d9ea664c79a0fa113159e04aea7d2c9d01c1463659e",
+          "actual_sha256": "a781d2a685f75002d3470d9ea664c79a0fa113159e04aea7d2c9d01c1463659e"
+        },
+        "data/results/R10_kb150/data_claim_faith_20260916_210133.json": {
+          "baseline_sha256": "99f2914a46103fbd9f3a5e98a5b330ce63cd011c25584074c682ef458f303d66",
+          "actual_sha256": "99f2914a46103fbd9f3a5e98a5b330ce63cd011c25584074c682ef458f303d66"
+        },
+        "data/results/R10_kb150/data_claim_faith_20260916_210133.md": {
+          "baseline_sha256": "d3b5c35fc834f1bdeafc20fa27c2d87ac0cb308f59fc5a18086b6f5590248315",
+          "actual_sha256": "d3b5c35fc834f1bdeafc20fa27c2d87ac0cb308f59fc5a18086b6f5590248315"
+        },
+        "data/results/R10_kb150/f20_int_only/07_ablation.log": {
+          "baseline_sha256": "4449ecc441bb07d17cd961730c7b2ec1d05fca52072434d1054808fd8c62ecf0",
+          "actual_sha256": "4449ecc441bb07d17cd961730c7b2ec1d05fca52072434d1054808fd8c62ecf0"
+        },
+        "data/results/R10_kb150/f20_int_only/08_loose.log": {
+          "baseline_sha256": "260edbcb0316ec94a87c5232076571a2045c145a69aeaf2430b953314293bda3",
+          "actual_sha256": "260edbcb0316ec94a87c5232076571a2045c145a69aeaf2430b953314293bda3"
+        },
+        "data/results/R10_kb150/f20_int_only/08_main.log": {
+          "baseline_sha256": "de2983a349868d1b0a7542d11992cd3c037a1a0cc62a40bc2ed80dccd09e62dc",
+          "actual_sha256": "de2983a349868d1b0a7542d11992cd3c037a1a0cc62a40bc2ed80dccd09e62dc"
+        },
+        "data/results/R10_kb150/f20_int_only/08_medium.log": {
+          "baseline_sha256": "376af9a86f9b0140fb39a9225081f24a13618fe4be33004f94c8a79e1db53673",
+          "actual_sha256": "376af9a86f9b0140fb39a9225081f24a13618fe4be33004f94c8a79e1db53673"
+        },
+        "data/results/R10_kb150/f20_int_only/19_regress.log": {
+          "baseline_sha256": "8b651b55a98bcb9c17f1647ee2109357f21f3438016e2e991df1c9612ccd6899",
+          "actual_sha256": "8b651b55a98bcb9c17f1647ee2109357f21f3438016e2e991df1c9612ccd6899"
+        },
+        "data/results/R10_kb150/f20_int_only/ablation/ablation_b_20260429_001610_strict.json": {
+          "baseline_sha256": "6f00a4d2dd83a792e55ab1ec3c742819003adcf4b8b13d51370baeaeb69a8539",
+          "actual_sha256": "6f00a4d2dd83a792e55ab1ec3c742819003adcf4b8b13d51370baeaeb69a8539"
+        },
+        "data/results/R10_kb150/f20_int_only/ablation/ablation_b_20260429_001610_strict_report.md": {
+          "baseline_sha256": "71755206052e50fc4c8eab635f7777ee93608afdc0d6ac47232a6c192ba43050",
+          "actual_sha256": "71755206052e50fc4c8eab635f7777ee93608afdc0d6ac47232a6c192ba43050"
+        },
+        "data/results/R10_kb150/f20_int_only/crosscheck.log": {
+          "baseline_sha256": "7726a989125c5737a74dc6039873dad2640cbe54a98027a8e039f2ed380d714b",
+          "actual_sha256": "7726a989125c5737a74dc6039873dad2640cbe54a98027a8e039f2ed380d714b"
+        },
+        "data/results/R10_kb150/f20_int_only/crosscheck_flip_v2.log": {
+          "baseline_sha256": "6b27dc1d446f9cd3effc1a3aed02e073ac2ee2562ed74c75bdbc71e9349943bc",
+          "actual_sha256": "6b27dc1d446f9cd3effc1a3aed02e073ac2ee2562ed74c75bdbc71e9349943bc"
+        },
+        "data/results/R10_kb150/f20_int_only/loose/v3_strict_20260919_140529.json": {
+          "baseline_sha256": "d2187f124d84815965eaa69ed6de89feba4e8d20214dca9631f6f54d5961cb7b",
+          "actual_sha256": "d2187f124d84815965eaa69ed6de89feba4e8d20214dca9631f6f54d5961cb7b"
+        },
+        "data/results/R10_kb150/f20_int_only/loose/v3_strict_20260919_140529.md": {
+          "baseline_sha256": "65ed147e2152681340b2161cd7e0ef1619c109923c33314c4a51cd8a1ab81f78",
+          "actual_sha256": "65ed147e2152681340b2161cd7e0ef1619c109923c33314c4a51cd8a1ab81f78"
+        },
+        "data/results/R10_kb150/f20_int_only/main/v3_strict_20260919_140526.json": {
+          "baseline_sha256": "0af06fe3780e60768c76feafc6312624dd80057e5e12cac064be47bf42a74ed9",
+          "actual_sha256": "0af06fe3780e60768c76feafc6312624dd80057e5e12cac064be47bf42a74ed9"
+        },
+        "data/results/R10_kb150/f20_int_only/main/v3_strict_20260919_140526.md": {
+          "baseline_sha256": "ec8519278166728a5014ac2b81e10cf204026fae23af14af4c25c6203aa4a7c5",
+          "actual_sha256": "ec8519278166728a5014ac2b81e10cf204026fae23af14af4c25c6203aa4a7c5"
+        },
+        "data/results/R10_kb150/f20_int_only/medium/v3_strict_20260919_140527.json": {
+          "baseline_sha256": "7f0569d91ff91c2733271827c7a006c968f6cf6dafd347a5cbd000dd1c65a365",
+          "actual_sha256": "7f0569d91ff91c2733271827c7a006c968f6cf6dafd347a5cbd000dd1c65a365"
+        },
+        "data/results/R10_kb150/f20_int_only/medium/v3_strict_20260919_140527.md": {
+          "baseline_sha256": "6c75257290279044fa5a42d604b2f45914867df87cf9d0d1cefbfe052a2a3ba2",
+          "actual_sha256": "6c75257290279044fa5a42d604b2f45914867df87cf9d0d1cefbfe052a2a3ba2"
+        },
+        "data/results/R10_kb150/f20_int_only/vh_regress/vh_robustness_20260919_140531.json": {
+          "baseline_sha256": "da37ca11f21e1c8138c3590071763a1887640309995813480d9e0f254451f93b",
+          "actual_sha256": "da37ca11f21e1c8138c3590071763a1887640309995813480d9e0f254451f93b"
+        },
+        "data/results/R10_kb150/f20_int_only/vh_regress/vh_robustness_20260919_140531.md": {
+          "baseline_sha256": "e6bfa493b6ae8380647d70127596ada698fdbdc64bcdfefcfe8d83d3f5aa90c0",
+          "actual_sha256": "e6bfa493b6ae8380647d70127596ada698fdbdc64bcdfefcfe8d83d3f5aa90c0"
+        },
+        "data/results/R10_kb150/mock_e2e.log": {
+          "baseline_sha256": "9177fb5bfe26a10364ee59d3ce5f803800f65019b971168cfadbb1c80ceccce9",
+          "actual_sha256": "9177fb5bfe26a10364ee59d3ce5f803800f65019b971168cfadbb1c80ceccce9"
+        },
+        "data/results/R10_kb150/run_18_selftest.sh": {
+          "baseline_sha256": "0ff08b5d47804ece196281b16ed0a988b3eeda2bf94ae8e769a6d2abbd96f771",
+          "actual_sha256": "0ff08b5d47804ece196281b16ed0a988b3eeda2bf94ae8e769a6d2abbd96f771"
+        },
+        "data/results/R10_kb150/topk6_03_smoke.log": {
+          "baseline_sha256": "46cb2ee42272e35350640ae412e24eb6e9ff6585a25bf23ce56ed35dbe4858ea",
+          "actual_sha256": "46cb2ee42272e35350640ae412e24eb6e9ff6585a25bf23ce56ed35dbe4858ea"
+        },
+        "data/results/R10_kb150/topk6_15_smoke.log": {
+          "baseline_sha256": "1009190522c9067dfb29dcbb8966fba59c84c1ee143076bc0fdf1501191b1ec1",
+          "actual_sha256": "1009190522c9067dfb29dcbb8966fba59c84c1ee143076bc0fdf1501191b1ec1"
+        },
+        "data/results/R10_kb150/topk6_15b_scan50.log": {
+          "baseline_sha256": "3d00c6fe81a2a84b30a145e25e43659dd08a7fc384d98f9db1f1705ce935d155",
+          "actual_sha256": "3d00c6fe81a2a84b30a145e25e43659dd08a7fc384d98f9db1f1705ce935d155"
+        },
+        "data/results/R10_kb150/topk6_bplus_scan50_20260916_130115.json": {
+          "baseline_sha256": "af94a774ec5cbdfbc9515ae1275528a86914838fc22bf9309a74e378f74b9a0b",
+          "actual_sha256": "af94a774ec5cbdfbc9515ae1275528a86914838fc22bf9309a74e378f74b9a0b"
+        },
+        "data/results/R10_kb150/topk6_mock_e2e.log": {
+          "baseline_sha256": "592b069b19125a6ff008b35098afb7149b4a48964df296eda5e75aea40811969",
+          "actual_sha256": "592b069b19125a6ff008b35098afb7149b4a48964df296eda5e75aea40811969"
+        },
+        "data/results/R10_kb150/topk_scan/bplus_scan50_topk5_20260916_125420.json": {
+          "baseline_sha256": "c8d6be8ec2193ed9c5fc247c71eae92e68feadca38d7a745119cbcff400bd2d4",
+          "actual_sha256": "c8d6be8ec2193ed9c5fc247c71eae92e68feadca38d7a745119cbcff400bd2d4"
+        },
+        "data/results/R10_kb150/topk_scan/bplus_scan50_topk6_20260916_125435.json": {
+          "baseline_sha256": "b8b36a6a27d7b6fc4688cbfee538973f746ffb310f5c0bfc510c22ddc4b362ee",
+          "actual_sha256": "b8b36a6a27d7b6fc4688cbfee538973f746ffb310f5c0bfc510c22ddc4b362ee"
+        },
+        "data/results/R10_kb150/topk_scan/check_nesting.sh": {
+          "baseline_sha256": "ab3d8482a6240fc40de31463061fd7c291481fd15af70e7039798506d0146e9c",
+          "actual_sha256": "ab3d8482a6240fc40de31463061fd7c291481fd15af70e7039798506d0146e9c"
+        },
+        "data/results/R10_kb150/topk_scan/run_scan_topk5_6.sh": {
+          "baseline_sha256": "a64388943e7e8816a9737a68d046f80486150248580d6c9c30131df79ba4c56e",
+          "actual_sha256": "a64388943e7e8816a9737a68d046f80486150248580d6c9c30131df79ba4c56e"
+        },
+        "data/results/R10_kb150/topk_scan/run_verify_topk6.sh": {
+          "baseline_sha256": "b078737268444f4f85aa0678380e2e8f5d07c15ac9f64928b2c2c4b71191bc22",
+          "actual_sha256": "b078737268444f4f85aa0678380e2e8f5d07c15ac9f64928b2c2c4b71191bc22"
+        },
+        "data/results/R10_kb150/vh_robustness/19_run.log": {
+          "baseline_sha256": "4e655e01696d7d92498f9f05c878f73f3e9c3e65aac8b6feba475dae6ed4dd5b",
+          "actual_sha256": "4e655e01696d7d92498f9f05c878f73f3e9c3e65aac8b6feba475dae6ed4dd5b"
+        },
+        "data/results/R10_kb150/vh_robustness/19_run_v2.log": {
+          "baseline_sha256": "15306c78167f050b74933e2fba5dfd5719da82be5d9e9683a9239e04241243ac",
+          "actual_sha256": "15306c78167f050b74933e2fba5dfd5719da82be5d9e9683a9239e04241243ac"
+        },
+        "data/results/R10_kb150/vh_robustness/vh_robustness_20260916_230739.json": {
+          "baseline_sha256": "1edb6538721eaa47be82f2dec6fce6d4095f388d57951204b6615d96cd38ac09",
+          "actual_sha256": "1edb6538721eaa47be82f2dec6fce6d4095f388d57951204b6615d96cd38ac09"
+        },
+        "data/results/R10_kb150/vh_robustness/vh_robustness_20260916_230739.md": {
+          "baseline_sha256": "9732a5b4f0b1e93e9b3bc6f79e50991389c2409d5d6913ec057fc1b882b46d8a",
+          "actual_sha256": "9732a5b4f0b1e93e9b3bc6f79e50991389c2409d5d6913ec057fc1b882b46d8a"
+        },
+        "data/results/R10_kb150/vh_robustness/vh_robustness_20260916_230956.json": {
+          "baseline_sha256": "da37ca11f21e1c8138c3590071763a1887640309995813480d9e0f254451f93b",
+          "actual_sha256": "da37ca11f21e1c8138c3590071763a1887640309995813480d9e0f254451f93b"
+        },
+        "data/results/R10_kb150/vh_robustness/vh_robustness_20260916_230956.md": {
+          "baseline_sha256": "fdbe6437d5b2d4ae4398a554195bb8b3ccc8ded4bf1472045f493b70907d1231",
+          "actual_sha256": "fdbe6437d5b2d4ae4398a554195bb8b3ccc8ded4bf1472045f493b70907d1231"
+        },
+        "data/results/R11_human_eval/20_selftest.log": {
+          "baseline_sha256": "ae627f9509c687a358afe63870b91968176f85197d9ddda50c3dcf4e005d77e4",
+          "actual_sha256": "ae627f9509c687a358afe63870b91968176f85197d9ddda50c3dcf4e005d77e4"
+        },
+        "data/results/R11_human_eval/20b_bstar_recount.log": {
+          "baseline_sha256": "8c27db2852f40fca00706a558e370e7cb42b4feae7d9b145922e2de22d037f4c",
+          "actual_sha256": "8c27db2852f40fca00706a558e370e7cb42b4feae7d9b145922e2de22d037f4c"
+        },
+        "data/results/R11_human_eval/21_dryrun.log": {
+          "baseline_sha256": "225a2d2ac689a30f14842dbf59d05a515963e5bdd9d5502ddacdfa2660059b41",
+          "actual_sha256": "225a2d2ac689a30f14842dbf59d05a515963e5bdd9d5502ddacdfa2660059b41"
+        },
+        "data/results/R11_human_eval/21_dryrun_B02.log": {
+          "baseline_sha256": "8ed95ce0af1e20a508aa5df6b39c856cdeb6ce8ab493914378a3a86a675f8883",
+          "actual_sha256": "8ed95ce0af1e20a508aa5df6b39c856cdeb6ce8ab493914378a3a86a675f8883"
+        },
+        "data/results/R11_human_eval/21_dryrun_B07_B02.log": {
+          "baseline_sha256": "6a6ec5a66cb30425325dfc0ac7859971dad36312a7afec8c3788c4c5382bda54",
+          "actual_sha256": "6a6ec5a66cb30425325dfc0ac7859971dad36312a7afec8c3788c4c5382bda54"
+        },
+        "data/results/R11_human_eval/21_dryrun_D01.log": {
+          "baseline_sha256": "9b8bc791b81e0c060a09b4c5a715179df78d59358c3d67de0e56c689e03c8856",
+          "actual_sha256": "9b8bc791b81e0c060a09b4c5a715179df78d59358c3d67de0e56c689e03c8856"
+        },
+        "data/results/R11_human_eval/21_dryrun_E01.log": {
+          "baseline_sha256": "1c899568833102e5758f2d487ba39a9e46756022ff62a9a024d965f52690e4a9",
+          "actual_sha256": "1c899568833102e5758f2d487ba39a9e46756022ff62a9a024d965f52690e4a9"
+        },
+        "data/results/R11_human_eval/21_pilot.log": {
+          "baseline_sha256": "df13e1ae21335a7fd921a5bc9d57f7f7ba574d169f0316fc3a660427d8aa832e",
+          "actual_sha256": "df13e1ae21335a7fd921a5bc9d57f7f7ba574d169f0316fc3a660427d8aa832e"
+        },
+        "data/results/R11_human_eval/21_selftest.log": {
+          "baseline_sha256": "57da0df36c202ae58309784f18a22b7269f3b26fe89a0d901e15073acd415b77",
+          "actual_sha256": "57da0df36c202ae58309784f18a22b7269f3b26fe89a0d901e15073acd415b77"
+        },
+        "data/results/R11_human_eval/21_selftest_r1.log": {
+          "baseline_sha256": "90be5ac6dfcef1d8e953e2452b89577973dfd7759b0ec47c689ff4b74e61e58a",
+          "actual_sha256": "90be5ac6dfcef1d8e953e2452b89577973dfd7759b0ec47c689ff4b74e61e58a"
+        },
+        "data/results/R11_human_eval/22_pack.log": {
+          "baseline_sha256": "eea5efb43359927b9355b1c38e41c32be1b145aaf4204d3c6d706843f09ba380",
+          "actual_sha256": "eea5efb43359927b9355b1c38e41c32be1b145aaf4204d3c6d706843f09ba380"
+        },
+        "data/results/R11_human_eval/b_star_recount.log": {
+          "baseline_sha256": "cdd88f68b3b4ef141087e81070da2a1c52d1ea8f5feb91e56516f0f8fbbeac14",
+          "actual_sha256": "cdd88f68b3b4ef141087e81070da2a1c52d1ea8f5feb91e56516f0f8fbbeac14"
+        },
+        "data/results/R11_human_eval/judge_pilot_qwenmax_20260922_101057.json": {
+          "baseline_sha256": "cdd01314182941b93b3c2dab8707049828870280f193d8a25b3d4a2d3d660bc9",
+          "actual_sha256": "cdd01314182941b93b3c2dab8707049828870280f193d8a25b3d4a2d3d660bc9"
+        },
+        "data/results/R11_human_eval/judge_pilot_qwenmax_20260922_101057.md": {
+          "baseline_sha256": "8bfd18209d36aaaae0226066d50863f6f07ec05245da87a94d0cc51e35b2fa0a",
+          "actual_sha256": "8bfd18209d36aaaae0226066d50863f6f07ec05245da87a94d0cc51e35b2fa0a"
+        },
+        "data/results/R11_human_eval/pack_selftest/evaluator_1.md": {
+          "baseline_sha256": "6d60c3d0ed47aae0a86aadf2fd0b767984125027b41ce26c9d0d9f2fbd1e06a0",
+          "actual_sha256": "6d60c3d0ed47aae0a86aadf2fd0b767984125027b41ce26c9d0d9f2fbd1e06a0"
+        },
+        "data/results/R11_human_eval/pack_selftest/evaluator_1_claims.csv": {
+          "baseline_sha256": "3004a7f2dcdcfb26e144cb1f106cc22c72843f35f4a741e8c999e44ce5a415d8",
+          "actual_sha256": "3004a7f2dcdcfb26e144cb1f106cc22c72843f35f4a741e8c999e44ce5a415d8"
+        },
+        "data/results/R11_human_eval/pack_selftest/evaluator_1_scores.csv": {
+          "baseline_sha256": "f6c881c94c8bbad620a898174bc4ca88ac9707ed0475b95a8ad8c03917fcc6c5",
+          "actual_sha256": "f6c881c94c8bbad620a898174bc4ca88ac9707ed0475b95a8ad8c03917fcc6c5"
+        },
+        "data/results/R11_human_eval/pack_selftest/evaluator_2.md": {
+          "baseline_sha256": "ab97de1e1822b31aa7bedc53ab771fb8691848435f38b4bfe71a5e3dae616cbe",
+          "actual_sha256": "ab97de1e1822b31aa7bedc53ab771fb8691848435f38b4bfe71a5e3dae616cbe"
+        },
+        "data/results/R11_human_eval/pack_selftest/evaluator_2_claims.csv": {
+          "baseline_sha256": "4d46caf419ab63d02e8ad4431812e635410d2142dcac5dfbba1c8ebd66bc9906",
+          "actual_sha256": "4d46caf419ab63d02e8ad4431812e635410d2142dcac5dfbba1c8ebd66bc9906"
+        },
+        "data/results/R11_human_eval/pack_selftest/evaluator_2_scores.csv": {
+          "baseline_sha256": "3eab878e512997cab5cca1b70f56469b8f9d668a470084f276adee9245b4d4d0",
+          "actual_sha256": "3eab878e512997cab5cca1b70f56469b8f9d668a470084f276adee9245b4d4d0"
+        },
+        "data/results/R11_human_eval/pack_selftest/evaluator_3.md": {
+          "baseline_sha256": "e978d352ddffcc49c3b9ed825c27eb4f5b8f2b0d0db5b6a4d1df2cadb944d447",
+          "actual_sha256": "e978d352ddffcc49c3b9ed825c27eb4f5b8f2b0d0db5b6a4d1df2cadb944d447"
+        },
+        "data/results/R11_human_eval/pack_selftest/evaluator_3_claims.csv": {
+          "baseline_sha256": "4c317a2dcb96c4f08297679009bfae6f6ee2fa14169d450520e2c99ef5617910",
+          "actual_sha256": "4c317a2dcb96c4f08297679009bfae6f6ee2fa14169d450520e2c99ef5617910"
+        },
+        "data/results/R11_human_eval/pack_selftest/evaluator_3_scores.csv": {
+          "baseline_sha256": "ac9fba2e7d51daf490eca71fb54c542040e17f4e3b8b7b8bfc16f53ffa2316ae",
+          "actual_sha256": "ac9fba2e7d51daf490eca71fb54c542040e17f4e3b8b7b8bfc16f53ffa2316ae"
+        },
+        "data/results/R11_human_eval/pack_selftest/key.json": {
+          "baseline_sha256": "acdb541ff3404184ef5384b424b68e2d3d489fb728798c8c51b1120bef3f05a3",
+          "actual_sha256": "acdb541ff3404184ef5384b424b68e2d3d489fb728798c8c51b1120bef3f05a3"
+        },
+        "data/results/R11_human_eval/pack_selftest/sample_ids.json": {
+          "baseline_sha256": "5fdeda2d39029eab3d675e26df03d7ec6988ed8efb11cb9170e8d804c57f7234",
+          "actual_sha256": "5fdeda2d39029eab3d675e26df03d7ec6988ed8efb11cb9170e8d804c57f7234"
+        },
+        "data/results/R12_da_v2/17_run_clean.log": {
+          "baseline_sha256": "daac29f0e107fb0426a054e62c7dbd6fe34abc522ee68651c244fa119780100a",
+          "actual_sha256": "daac29f0e107fb0426a054e62c7dbd6fe34abc522ee68651c244fa119780100a"
+        },
+        "data/results/R12_da_v2/17_self_test.log": {
+          "baseline_sha256": "c2df761f870d34f3280cbc9ba62311147724d8a74fc9fad666ac5f1da57a16e6",
+          "actual_sha256": "c2df761f870d34f3280cbc9ba62311147724d8a74fc9fad666ac5f1da57a16e6"
+        },
+        "data/results/R12_da_v2/20_self_test.log": {
+          "baseline_sha256": "2d430d4123f106a40d80f276c55c4b38b8bfb9c4e2a6126b5c9cd09436d80e8b",
+          "actual_sha256": "2d430d4123f106a40d80f276c55c4b38b8bfb9c4e2a6126b5c9cd09436d80e8b"
+        },
+        "data/results/R12_da_v2/21_dryrun_B05.log": {
+          "baseline_sha256": "5dc363dd6752c8dcd0733fa03dd97e88a4555971f3bab53dc138978e1f60ca9f",
+          "actual_sha256": "5dc363dd6752c8dcd0733fa03dd97e88a4555971f3bab53dc138978e1f60ca9f"
+        },
+        "data/results/R12_da_v2/21_self_test.log": {
+          "baseline_sha256": "90be5ac6dfcef1d8e953e2452b89577973dfd7759b0ec47c689ff4b74e61e58a",
+          "actual_sha256": "90be5ac6dfcef1d8e953e2452b89577973dfd7759b0ec47c689ff4b74e61e58a"
+        },
+        "data/results/R12_da_v2/22_pack_1.log": {
+          "baseline_sha256": "3222ed8db3eb0f376d1ff30b86da407b5627bf95905d2eb1fa79f6eeb95662c4",
+          "actual_sha256": "3222ed8db3eb0f376d1ff30b86da407b5627bf95905d2eb1fa79f6eeb95662c4"
+        },
+        "data/results/R12_da_v2/22_pack_2.log": {
+          "baseline_sha256": "6c5e270725ff5637d2669e6b249021d4f866bbc5cf3957672d9345e953e34ed1",
+          "actual_sha256": "6c5e270725ff5637d2669e6b249021d4f866bbc5cf3957672d9345e953e34ed1"
+        },
+        "data/results/R12_da_v2/A_rows_parity.log": {
+          "baseline_sha256": "0c287e8ac6cd133b1435380c479d226e3e4385103768891820d5ab2e107f4f99",
+          "actual_sha256": "0c287e8ac6cd133b1435380c479d226e3e4385103768891820d5ab2e107f4f99"
+        },
+        "data/results/R12_da_v2/da_clean_20260922_231851.json": {
+          "baseline_sha256": "0c5b0091842cb4bce453380e5a45d517e961d28774e3448cc9d658820f83329d",
+          "actual_sha256": "0c5b0091842cb4bce453380e5a45d517e961d28774e3448cc9d658820f83329d"
+        },
+        "data/results/R12_da_v2/da_clean_20260922_231851.md": {
+          "baseline_sha256": "05bd67c06746082f0adb3928b02bb2f3be0169a9900e6b406d4e9a8d46f70ffa",
+          "actual_sha256": "05bd67c06746082f0adb3928b02bb2f3be0169a9900e6b406d4e9a8d46f70ffa"
+        },
+        "data/results/R12_da_v2/fact_cards_BC.txt": {
+          "baseline_sha256": "57e039ae47f77e4450cb86f49a146a47b39f9ea74b95ba42d1ffcadde9f8b356",
+          "actual_sha256": "57e039ae47f77e4450cb86f49a146a47b39f9ea74b95ba42d1ffcadde9f8b356"
+        },
+        "data/results/R12_da_v2/handcheck_BC_5q.md": {
+          "baseline_sha256": "7581e0ef076c7f99f6a08ae8fc219be2a53d4566d7d5d01b17368a37827ec972",
+          "actual_sha256": "7581e0ef076c7f99f6a08ae8fc219be2a53d4566d7d5d01b17368a37827ec972"
+        },
+        "data/results/R12_da_v2/pack_check_1/evaluator_1.md": {
+          "baseline_sha256": "2601b92198488656bda6ab9f1a846001ecd81322e73acd19d5c24736b778ed5d",
+          "actual_sha256": "2601b92198488656bda6ab9f1a846001ecd81322e73acd19d5c24736b778ed5d"
+        },
+        "data/results/R12_da_v2/pack_check_1/evaluator_1_claims.csv": {
+          "baseline_sha256": "3004a7f2dcdcfb26e144cb1f106cc22c72843f35f4a741e8c999e44ce5a415d8",
+          "actual_sha256": "3004a7f2dcdcfb26e144cb1f106cc22c72843f35f4a741e8c999e44ce5a415d8"
+        },
+        "data/results/R12_da_v2/pack_check_1/evaluator_1_scores.csv": {
+          "baseline_sha256": "f6c881c94c8bbad620a898174bc4ca88ac9707ed0475b95a8ad8c03917fcc6c5",
+          "actual_sha256": "f6c881c94c8bbad620a898174bc4ca88ac9707ed0475b95a8ad8c03917fcc6c5"
+        },
+        "data/results/R12_da_v2/pack_check_1/evaluator_2.md": {
+          "baseline_sha256": "6e88b476fcc4e77f3cecf3a17262b82ebe74b4fe571b5cb72fb859cde88a080f",
+          "actual_sha256": "6e88b476fcc4e77f3cecf3a17262b82ebe74b4fe571b5cb72fb859cde88a080f"
+        },
+        "data/results/R12_da_v2/pack_check_1/evaluator_2_claims.csv": {
+          "baseline_sha256": "4d46caf419ab63d02e8ad4431812e635410d2142dcac5dfbba1c8ebd66bc9906",
+          "actual_sha256": "4d46caf419ab63d02e8ad4431812e635410d2142dcac5dfbba1c8ebd66bc9906"
+        },
+        "data/results/R12_da_v2/pack_check_1/evaluator_2_scores.csv": {
+          "baseline_sha256": "3eab878e512997cab5cca1b70f56469b8f9d668a470084f276adee9245b4d4d0",
+          "actual_sha256": "3eab878e512997cab5cca1b70f56469b8f9d668a470084f276adee9245b4d4d0"
+        },
+        "data/results/R12_da_v2/pack_check_1/evaluator_3.md": {
+          "baseline_sha256": "e397ef7614a201802f1cd15b244acc39d403f59181c43c581fae5b7893389398",
+          "actual_sha256": "e397ef7614a201802f1cd15b244acc39d403f59181c43c581fae5b7893389398"
+        },
+        "data/results/R12_da_v2/pack_check_1/evaluator_3_claims.csv": {
+          "baseline_sha256": "4c317a2dcb96c4f08297679009bfae6f6ee2fa14169d450520e2c99ef5617910",
+          "actual_sha256": "4c317a2dcb96c4f08297679009bfae6f6ee2fa14169d450520e2c99ef5617910"
+        },
+        "data/results/R12_da_v2/pack_check_1/evaluator_3_scores.csv": {
+          "baseline_sha256": "ac9fba2e7d51daf490eca71fb54c542040e17f4e3b8b7b8bfc16f53ffa2316ae",
+          "actual_sha256": "ac9fba2e7d51daf490eca71fb54c542040e17f4e3b8b7b8bfc16f53ffa2316ae"
+        },
+        "data/results/R12_da_v2/pack_check_1/key.json": {
+          "baseline_sha256": "acdb541ff3404184ef5384b424b68e2d3d489fb728798c8c51b1120bef3f05a3",
+          "actual_sha256": "acdb541ff3404184ef5384b424b68e2d3d489fb728798c8c51b1120bef3f05a3"
+        },
+        "data/results/R12_da_v2/pack_check_1/sample_ids.json": {
+          "baseline_sha256": "cffe82eab3d6259185176f482cc8b3021c4f8fff566e57a01316ac4caf60e5a3",
+          "actual_sha256": "cffe82eab3d6259185176f482cc8b3021c4f8fff566e57a01316ac4caf60e5a3"
+        },
+        "data/results/R12_da_v2/pack_check_2/evaluator_1.md": {
+          "baseline_sha256": "2601b92198488656bda6ab9f1a846001ecd81322e73acd19d5c24736b778ed5d",
+          "actual_sha256": "2601b92198488656bda6ab9f1a846001ecd81322e73acd19d5c24736b778ed5d"
+        },
+        "data/results/R12_da_v2/pack_check_2/evaluator_1_claims.csv": {
+          "baseline_sha256": "3004a7f2dcdcfb26e144cb1f106cc22c72843f35f4a741e8c999e44ce5a415d8",
+          "actual_sha256": "3004a7f2dcdcfb26e144cb1f106cc22c72843f35f4a741e8c999e44ce5a415d8"
+        },
+        "data/results/R12_da_v2/pack_check_2/evaluator_1_scores.csv": {
+          "baseline_sha256": "f6c881c94c8bbad620a898174bc4ca88ac9707ed0475b95a8ad8c03917fcc6c5",
+          "actual_sha256": "f6c881c94c8bbad620a898174bc4ca88ac9707ed0475b95a8ad8c03917fcc6c5"
+        },
+        "data/results/R12_da_v2/pack_check_2/evaluator_2.md": {
+          "baseline_sha256": "6e88b476fcc4e77f3cecf3a17262b82ebe74b4fe571b5cb72fb859cde88a080f",
+          "actual_sha256": "6e88b476fcc4e77f3cecf3a17262b82ebe74b4fe571b5cb72fb859cde88a080f"
+        },
+        "data/results/R12_da_v2/pack_check_2/evaluator_2_claims.csv": {
+          "baseline_sha256": "4d46caf419ab63d02e8ad4431812e635410d2142dcac5dfbba1c8ebd66bc9906",
+          "actual_sha256": "4d46caf419ab63d02e8ad4431812e635410d2142dcac5dfbba1c8ebd66bc9906"
+        },
+        "data/results/R12_da_v2/pack_check_2/evaluator_2_scores.csv": {
+          "baseline_sha256": "3eab878e512997cab5cca1b70f56469b8f9d668a470084f276adee9245b4d4d0",
+          "actual_sha256": "3eab878e512997cab5cca1b70f56469b8f9d668a470084f276adee9245b4d4d0"
+        },
+        "data/results/R12_da_v2/pack_check_2/evaluator_3.md": {
+          "baseline_sha256": "e397ef7614a201802f1cd15b244acc39d403f59181c43c581fae5b7893389398",
+          "actual_sha256": "e397ef7614a201802f1cd15b244acc39d403f59181c43c581fae5b7893389398"
+        },
+        "data/results/R12_da_v2/pack_check_2/evaluator_3_claims.csv": {
+          "baseline_sha256": "4c317a2dcb96c4f08297679009bfae6f6ee2fa14169d450520e2c99ef5617910",
+          "actual_sha256": "4c317a2dcb96c4f08297679009bfae6f6ee2fa14169d450520e2c99ef5617910"
+        },
+        "data/results/R12_da_v2/pack_check_2/evaluator_3_scores.csv": {
+          "baseline_sha256": "ac9fba2e7d51daf490eca71fb54c542040e17f4e3b8b7b8bfc16f53ffa2316ae",
+          "actual_sha256": "ac9fba2e7d51daf490eca71fb54c542040e17f4e3b8b7b8bfc16f53ffa2316ae"
+        },
+        "data/results/R12_da_v2/pack_check_2/key.json": {
+          "baseline_sha256": "acdb541ff3404184ef5384b424b68e2d3d489fb728798c8c51b1120bef3f05a3",
+          "actual_sha256": "acdb541ff3404184ef5384b424b68e2d3d489fb728798c8c51b1120bef3f05a3"
+        },
+        "data/results/R12_da_v2/pack_check_2/sample_ids.json": {
+          "baseline_sha256": "cffe82eab3d6259185176f482cc8b3021c4f8fff566e57a01316ac4caf60e5a3",
+          "actual_sha256": "cffe82eab3d6259185176f482cc8b3021c4f8fff566e57a01316ac4caf60e5a3"
+        },
+        "data/results/R12_da_v2/pack_diff.log": {
+          "baseline_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "data/results/R9_da/da_clean_20260915_214608.json": {
+          "baseline_sha256": "3bed80f2a86bf637f7ea855579ff80b9ccaa6c97c05674434e2c1458d01410d5",
+          "actual_sha256": "3bed80f2a86bf637f7ea855579ff80b9ccaa6c97c05674434e2c1458d01410d5"
+        },
+        "data/results/R9_da/da_clean_20260915_214608.md": {
+          "baseline_sha256": "f45e7fb364711fb757ed20f791fecc85e9a5ccee780eb80166f141f899b2e686",
+          "actual_sha256": "f45e7fb364711fb757ed20f791fecc85e9a5ccee780eb80166f141f899b2e686"
+        },
+        "data/results/R9_handcheck/DA_extraction_criteria_draft.md": {
+          "baseline_sha256": "838c96865cc7e68e94fbfee557937d996507fdae9d5657ca197ebc9eeadd45a9",
+          "actual_sha256": "838c96865cc7e68e94fbfee557937d996507fdae9d5657ca197ebc9eeadd45a9"
+        },
+        "data/results/R9_handcheck/clean_responses_5q.md": {
+          "baseline_sha256": "c04ae1cd6c34d890929c54c5a136fc7572be44398b0d73997b60da87e1c9b971",
+          "actual_sha256": "c04ae1cd6c34d890929c54c5a136fc7572be44398b0d73997b60da87e1c9b971"
+        },
+        "data/results/ablation_b_20260429_001610.json": {
+          "baseline_sha256": "343c953af0e3cd0c125f88ea188c5b0a9642ad9ed88e7afbe01cc6896180b535",
+          "actual_sha256": "343c953af0e3cd0c125f88ea188c5b0a9642ad9ed88e7afbe01cc6896180b535"
+        },
+        "data/results/ablation_b_20260429_001610.md": {
+          "baseline_sha256": "9400855a77f8f7d26c09eb961bfd19a059258e447cf874ae8f3f08c87760b146",
+          "actual_sha256": "9400855a77f8f7d26c09eb961bfd19a059258e447cf874ae8f3f08c87760b146"
+        },
+        "data/results/ablation_b_20260429_001610_strict.json": {
+          "baseline_sha256": "0dac8acb2c7c025997f8b2a1d6671a4b82fc847208124da2928664e5fd375a36",
+          "actual_sha256": "0dac8acb2c7c025997f8b2a1d6671a4b82fc847208124da2928664e5fd375a36"
+        },
+        "data/results/ablation_b_20260429_001610_strict_report.md": {
+          "baseline_sha256": "b81c3cc6f63d905a55b589ee8b95c78b90581fa7126b145a60a7e5641a87cbd4",
+          "actual_sha256": "b81c3cc6f63d905a55b589ee8b95c78b90581fa7126b145a60a7e5641a87cbd4"
+        },
+        "data/results/comparison_20260429_000030.json": {
+          "baseline_sha256": "2e8a4e7121786243b46b5d691847ed8a4392b827ecb32f254c18b796de084134",
+          "actual_sha256": "2e8a4e7121786243b46b5d691847ed8a4392b827ecb32f254c18b796de084134"
+        },
+        "data/results/context_metrics_20260721_233146.json": {
+          "baseline_sha256": "4abc82ca2f006f7035b4248d936c6d0a73ac52be898edebddbb53c3c6e267578",
+          "actual_sha256": "4abc82ca2f006f7035b4248d936c6d0a73ac52be898edebddbb53c3c6e267578"
+        },
+        "data/results/context_metrics_20260721_233146_traces.json": {
+          "baseline_sha256": "f81a64e5f59f4bf1831be7ff8cc9fbd58610a3a22bde751b6792c0e84bf90ed2",
+          "actual_sha256": "f81a64e5f59f4bf1831be7ff8cc9fbd58610a3a22bde751b6792c0e84bf90ed2"
+        },
+        "data/results/context_metrics_20260721_233633.json": {
+          "baseline_sha256": "1b11a518c881b4413da38600f05b0833bfc55b5b82cbe0d339274962dce88cc1",
+          "actual_sha256": "1b11a518c881b4413da38600f05b0833bfc55b5b82cbe0d339274962dce88cc1"
+        },
+        "data/results/evidence_R8/bplus_live50_20260723_234718.json": {
+          "baseline_sha256": "eed334b21b395b4891d956937008a020cb285f80d5aef4ff2fe85f2f0955e232",
+          "actual_sha256": "eed334b21b395b4891d956937008a020cb285f80d5aef4ff2fe85f2f0955e232"
+        },
+        "data/results/evidence_R8/bplus_scan50_20260723_234131.json": {
+          "baseline_sha256": "545cd8c6d6f5e4202b9d082de0cc397c1a6679948726ee2d8f076a823f6ea483",
+          "actual_sha256": "545cd8c6d6f5e4202b9d082de0cc397c1a6679948726ee2d8f076a823f6ea483"
+        },
+        "data/results/evidence_R8/bplus_scan50_20260723_234355.json": {
+          "baseline_sha256": "025c2a8b57cf948268056c682bedb61c7f0d5986a8aa336aba8fd39f29fcf4ff",
+          "actual_sha256": "025c2a8b57cf948268056c682bedb61c7f0d5986a8aa336aba8fd39f29fcf4ff"
+        },
+        "data/results/evidence_R8/query_rewriter.py": {
+          "baseline_sha256": "adc25bf0b52802ebdc5973b16aabf285e07092461ff251ad3b3e1697836ecf07",
+          "actual_sha256": "adc25bf0b52802ebdc5973b16aabf285e07092461ff251ad3b3e1697836ecf07"
+        },
+        "data/results/evidence_R8/query_rewrites.json": {
+          "baseline_sha256": "3f1cfbcd74f39f83a1ad4d597f475d9cb08862293ccefff59a496af8dc715835",
+          "actual_sha256": "3f1cfbcd74f39f83a1ad4d597f475d9cb08862293ccefff59a496af8dc715835"
+        },
+        "data/results/evidence_R8/rerank_wrapper.py": {
+          "baseline_sha256": "27447ec4de8e988badd8cad20fa01b4ad3796c8537d53862885a479fb7d5d1c3",
+          "actual_sha256": "27447ec4de8e988badd8cad20fa01b4ad3796c8537d53862885a479fb7d5d1c3"
+        },
+        "data/results/noise_flip_sim_20260724_233357.json": {
+          "baseline_sha256": "1859fd9b4549b70903c9c75b7488ee1e05f87fce6161d3e7dc4fc98028ae4028",
+          "actual_sha256": "1859fd9b4549b70903c9c75b7488ee1e05f87fce6161d3e7dc4fc98028ae4028"
+        },
+        "data/results/noise_flip_sim_20260724_234543.json": {
+          "baseline_sha256": "46fd3065b859dbe9101ae2871d2efd82709f7a886583b2aca72c25f35d0a7dfa",
+          "actual_sha256": "46fd3065b859dbe9101ae2871d2efd82709f7a886583b2aca72c25f35d0a7dfa"
+        },
+        "data/results/prompt_ablation_loose_20260429_161158.json": {
+          "baseline_sha256": "bd23266b539e94f11ebdca8ac541d4bebd10253cdc508da020c0dc2fbe72f83b",
+          "actual_sha256": "bd23266b539e94f11ebdca8ac541d4bebd10253cdc508da020c0dc2fbe72f83b"
+        },
+        "data/results/prompt_ablation_medium_20260429_161158.json": {
+          "baseline_sha256": "d7b315a6874769025707ef13e48d186c024e2c642a6eda43c39195fb59b0e6b5",
+          "actual_sha256": "d7b315a6874769025707ef13e48d186c024e2c642a6eda43c39195fb59b0e6b5"
+        },
+        "data/results/ragas_qwenmax_50q_20260717_230420.json": {
+          "baseline_sha256": "21a76cb2d7e76f7a5a5772555470ddd09a99dc21e067d9d89f446b6c554cf6ca",
+          "actual_sha256": "21a76cb2d7e76f7a5a5772555470ddd09a99dc21e067d9d89f446b6c554cf6ca"
+        },
+        "data/results/ragas_qwenmax_50q_20260717_230420_traces.json": {
+          "baseline_sha256": "6ff87d03e72ee688c58c2b0ebe678e3cd166ddafabf35fa06e8c960f3d90a8a1",
+          "actual_sha256": "6ff87d03e72ee688c58c2b0ebe678e3cd166ddafabf35fa06e8c960f3d90a8a1"
+        },
+        "data/results/review_packet_R6_v2.md": {
+          "baseline_sha256": "dfef322c734af21b2ed85dbcbfb43d33fc7ecc1bcae36a1c35282fda2c8d8cb6",
+          "actual_sha256": "dfef322c734af21b2ed85dbcbfb43d33fc7ecc1bcae36a1c35282fda2c8d8cb6"
+        },
+        "data/results/v3_strict_20260429_164254.json": {
+          "baseline_sha256": "dba7c2380e9d3a86be12ad9e626c8026e98d0dc2c5c8bcfa771bd3783adad72a",
+          "actual_sha256": "dba7c2380e9d3a86be12ad9e626c8026e98d0dc2c5c8bcfa771bd3783adad72a"
+        },
+        "data/results/v3_strict_20260429_164254.md": {
+          "baseline_sha256": "8bfe14031ddb4cfe4587166136398150615ba485a1f82f7b76764a12cfb35084",
+          "actual_sha256": "8bfe14031ddb4cfe4587166136398150615ba485a1f82f7b76764a12cfb35084"
+        },
+        "data/results/v3_strict_20260429_164310.json": {
+          "baseline_sha256": "15c86ee8300cf8394e05159170bf7665ad4f1981901942ae0377d9bec004d45e",
+          "actual_sha256": "15c86ee8300cf8394e05159170bf7665ad4f1981901942ae0377d9bec004d45e"
+        },
+        "data/results/v3_strict_20260429_164310.md": {
+          "baseline_sha256": "a970acd42bdae18c93693bfe58bf707848b4e605b07a43e7a24120379c79915c",
+          "actual_sha256": "a970acd42bdae18c93693bfe58bf707848b4e605b07a43e7a24120379c79915c"
+        },
+        "data/results/v3_strict_20260429_164656.json": {
+          "baseline_sha256": "d024c543928f5d850af457dda17d9c29326f6b369cae5ec0469860dd130f85c8",
+          "actual_sha256": "d024c543928f5d850af457dda17d9c29326f6b369cae5ec0469860dd130f85c8"
+        },
+        "data/results/v3_strict_20260429_164656.md": {
+          "baseline_sha256": "034dec3b6702427815db88d5e860a37ad4852149217f594031d775d903a97b20",
+          "actual_sha256": "034dec3b6702427815db88d5e860a37ad4852149217f594031d775d903a97b20"
+        },
+        "docs/EVIDENCE_INDEX.md": {
+          "baseline_sha256": "71490250a2611477923cb2b2e8dfcc58a49c0ee83b1efb1e83ae20fdee140463",
+          "actual_sha256": "71490250a2611477923cb2b2e8dfcc58a49c0ee83b1efb1e83ae20fdee140463"
+        },
+        "docs/PROJECT_STATE.md": {
+          "baseline_sha256": "d8e1f9528281b6e75ce7918c1997cd169ac1f3a0bbb4c464fc83805d301ed1fa",
+          "actual_sha256": "d8e1f9528281b6e75ce7918c1997cd169ac1f3a0bbb4c464fc83805d301ed1fa"
+        },
+        "embedding_wrapper.py": {
+          "baseline_sha256": "e536ad3a6d206820c95248b647b68c96e4249849bf48893e2a33d9d81150946a",
+          "actual_sha256": "e536ad3a6d206820c95248b647b68c96e4249849bf48893e2a33d9d81150946a"
+        },
+        "rerank_wrapper.py": {
+          "baseline_sha256": "27447ec4de8e988badd8cad20fa01b4ad3796c8537d53862885a479fb7d5d1c3",
+          "actual_sha256": "27447ec4de8e988badd8cad20fa01b4ad3796c8537d53862885a479fb7d5d1c3"
+        }
+      }
+    }
+  ]
+}

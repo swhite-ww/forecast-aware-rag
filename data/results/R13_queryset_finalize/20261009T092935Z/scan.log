@@ -1,0 +1,50 @@
+题数: 116
+
+[embedder] 尝试加载 BAAI/bge-small-zh-v1.5 ...
+[embedder] OK: 使用真实 bge-small-zh (dim=512)
+[embedder] 尝试加载 BAAI/bge-small-zh-v1.5 ...
+[embedder] OK: 使用真实 bge-small-zh (dim=512)
+[reranker] 警告: 未设置 HF_ENDPOINT, 国内环境下载可能超时。建议 export HF_ENDPOINT=https://hf-mirror.com
+[reranker] 尝试加载 BAAI/bge-reranker-v2-m3 ...
+[reranker] OK: BAAI/bge-reranker-v2-m3 (device=cuda)
+n_final=6 n_candidates_per_query=20 use_city_filter=True
+
+======================================================================
+Part 1 · 检索层全量扫描 (缓存缺失会调用改写 API)
+======================================================================
+KB 条数 = 150  kb_meta = {'forecast_path': './data/forecasts.json', 'built_at': '2026-09-16T12:31:20', 'chroma_dir': './data/chroma_db', 'n_forecast': 36, 'n_static': 150, 'kb_source': './data/static_kb_v2.json', 'allow_fallback': False, 'kb_version': 'v2', 'embedder': 'bge-small-zh'}
+
+条数/去重断言: 116/116 PASS
+
+总计 (KB 150 条): 集合全同 4/116 题 (带 city 4/84, city=null 0/32); 顺序也全同 0/116; 整体 Jaccard 均值 0.296
+  → B+ 与 B 检索集合有差异的题: 112/116
+
+分类 Jaccard(B, B+):
+  类      n       均值       最小        集合全同占比
+  A     36    0.308    0.000           6%
+  B     26    0.209    0.000           0%
+  C     18    0.239    0.000           0%
+  D     15    0.454    0.091           7%
+  E     12    0.250    0.000           0%
+  F      9    0.412    0.091          11%
+
+多城市 query 实体覆盖率 (n=28):
+  SystemB  = 0.774
+  SystemB+ = 0.619   (下降)
+  覆盖下降的题 (14):
+    B_01: 1.00 -> 0.50  cities=['桂林市', '北海市']
+    B_02: 1.00 -> 0.67  cities=['桂林市', '北海市', '南宁市']
+    B_05: 1.00 -> 0.50  cities=['桂林市', '北海市']
+    B_09: 1.00 -> 0.67  cities=['桂林市', '北海市', '南宁市']
+    B_11: 1.00 -> 0.50  cities=['桂林市', '北海市']
+    B_12: 1.00 -> 0.50  cities=['桂林市', '北海市']
+    B_13: 1.00 -> 0.33  cities=['桂林市', '北海市', '南宁市']
+    B_16: 1.00 -> 0.50  cities=['桂林市', '南宁市']
+    B_18: 1.00 -> 0.50  cities=['桂林市', '南宁市']
+    B_22: 1.00 -> 0.50  cities=['桂林市', '北海市']
+    B_23: 1.00 -> 0.50  cities=['桂林市', '北海市']
+    B_24: 1.00 -> 0.33  cities=['桂林市', '北海市', '南宁市']
+    B_25: 0.67 -> 0.33  cities=['桂林市', '北海市', '南宁市']
+    E_12: 1.00 -> 0.50  cities=['桂林市', '北海市']
+
+逐题明细 -> data/results/R13_queryset_finalize/20261009T092935Z/scan/bplus_scan50_20261009_173352.json

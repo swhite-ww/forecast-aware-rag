@@ -1,0 +1,1435 @@
+{
+  "source": "data/results/R14_main/run3/ablation_b_20261010_122001.json",
+  "strict_results": [
+    {
+      "id": "B_01",
+      "target_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "n_target": 2,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "北海市": [
+              517.8
+            ],
+            "桂林市": [
+              1842.2,
+              1400.0
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1842.2,
+              1400.0
+            ],
+            "北海市": [
+              517.8
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_02",
+      "target_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "n_target": 3,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": false,
+            "北海市": false,
+            "南宁市": false
+          },
+          "city_value_hit_rate": 0.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "南宁市": [
+              1980.8
+            ],
+            "桂林市": [
+              1400.0
+            ],
+            "北海市": [
+              517.8
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": false,
+            "北海市": false,
+            "南宁市": false
+          },
+          "city_value_hit_rate": 0.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1400.0
+            ],
+            "北海市": [
+              517.8
+            ],
+            "南宁市": [
+              1980.8
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_03",
+      "target_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "n_target": 2,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1400.0,
+              1989.5
+            ],
+            "南宁市": [
+              1980.8
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1400.0,
+              1989.5
+            ],
+            "南宁市": [
+              1980.8
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_04",
+      "target_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "n_target": 3,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              2210.5
+            ],
+            "北海市": [
+              776.6
+            ],
+            "南宁市": [
+              1898.3
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              2210.5
+            ],
+            "北海市": [
+              776.6
+            ],
+            "南宁市": [
+              1898.3
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_05",
+      "target_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "n_target": 2,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1768.5,
+              1842.2
+            ],
+            "北海市": [
+              1003.1
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1768.5
+            ],
+            "北海市": [
+              1003.1,
+              1003.1
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_06",
+      "target_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "n_target": 3,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1400.0
+            ],
+            "南宁市": [
+              1980.8
+            ],
+            "北海市": [
+              517.8
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1400.0
+            ],
+            "北海市": [
+              517.8
+            ],
+            "南宁市": [
+              1980.8
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_07",
+      "target_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "n_target": 3,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "北海市": false,
+            "南宁市": false
+          },
+          "city_value_hit_rate": 0.3333333333333333,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1179.0,
+              958.0,
+              1105.2
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "北海市": false,
+            "南宁市": false
+          },
+          "city_value_hit_rate": 0.3333333333333333,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1179.0
+            ],
+            "北海市": [
+              517.8
+            ],
+            "南宁市": [
+              1980.8
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_08",
+      "target_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "n_target": 2,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "北海市": [
+              711.9,
+              614.9
+            ],
+            "桂林市": [
+              2063.2
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              2063.2
+            ],
+            "北海市": [
+              711.9,
+              614.9
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_09",
+      "target_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "n_target": 3,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": false,
+            "北海市": false,
+            "南宁市": false
+          },
+          "city_value_hit_rate": 0.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "南宁市": [
+              1980.8
+            ],
+            "桂林市": [
+              1400.0
+            ],
+            "北海市": [
+              517.8
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": false,
+            "北海市": false,
+            "南宁市": false
+          },
+          "city_value_hit_rate": 0.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1400.0
+            ],
+            "北海市": [
+              517.8
+            ],
+            "南宁市": [
+              1980.8
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_10",
+      "target_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "n_target": 2,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1768.5
+            ],
+            "南宁市": [
+              1980.8,
+              1898.3
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1768.5
+            ],
+            "南宁市": [
+              1980.8,
+              1898.3
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_11",
+      "target_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "n_target": 2,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "北海市": false
+          },
+          "city_value_hit_rate": 0.5,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1842.2,
+              1768.5
+            ],
+            "北海市": [
+              517.8
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1842.2,
+              1768.5
+            ],
+            "北海市": [
+              517.8
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_12",
+      "target_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "n_target": 2,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "北海市": [
+              517.8
+            ],
+            "桂林市": [
+              1547.4,
+              1400.0
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": false,
+            "北海市": false
+          },
+          "city_value_hit_rate": 0.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1547.4,
+              1400.0
+            ],
+            "北海市": [
+              517.8
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_13",
+      "target_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "n_target": 3,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "北海市": false,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 0.6666666666666666,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "南宁市": [
+              1980.8
+            ],
+            "桂林市": [
+              1768.5,
+              1989.5
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "北海市": false,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 0.6666666666666666,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1768.5
+            ],
+            "北海市": [
+              517.8
+            ],
+            "南宁市": [
+              1980.8
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_14",
+      "target_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "n_target": 2,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "南宁市": [
+              1568.2,
+              1980.8
+            ],
+            "桂林市": [
+              2063.2
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              2063.2,
+              1547.4
+            ],
+            "南宁市": [
+              1568.2
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_15",
+      "target_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "n_target": 2,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "南宁市": [
+              1980.8,
+              1733.2
+            ],
+            "桂林市": [
+              1400.0
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1400.0,
+              1989.5
+            ],
+            "南宁市": [
+              1980.8
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_16",
+      "target_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "n_target": 2,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1400.0
+            ],
+            "南宁市": [
+              1980.8,
+              2228.4
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1400.0
+            ],
+            "南宁市": [
+              1980.8,
+              2228.4
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_17",
+      "target_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "n_target": 2,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": false,
+            "南宁市": false
+          },
+          "city_value_hit_rate": 0.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1400.0,
+              1400.0
+            ],
+            "南宁市": [
+              1980.8
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": false,
+            "南宁市": false
+          },
+          "city_value_hit_rate": 0.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1400.0,
+              1400.0
+            ],
+            "南宁市": [
+              1980.8
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_18",
+      "target_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "n_target": 2,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "南宁市": [
+              1980.8,
+              1320.5
+            ],
+            "桂林市": [
+              1105.2
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1105.2
+            ],
+            "南宁市": [
+              1980.8,
+              1320.5
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_19",
+      "target_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "n_target": 2,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "南宁市": false
+          },
+          "city_value_hit_rate": 0.5,
+          "city_unit_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "南宁市": [
+              1980.8
+            ],
+            "桂林市": [
+              1547.4,
+              1842.2
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1547.4,
+              1842.2
+            ],
+            "南宁市": [
+              1980.8
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_20",
+      "target_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "n_target": 2,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "南宁市": [
+              1980.8,
+              2228.4
+            ],
+            "桂林市": [
+              1400.0
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": false,
+            "南宁市": false
+          },
+          "city_value_hit_rate": 0.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1400.0
+            ],
+            "南宁市": [
+              1980.8,
+              2228.4
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_21",
+      "target_cities": [
+        "桂林市",
+        "南宁市"
+      ],
+      "n_target": 2,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": false,
+            "南宁市": false
+          },
+          "city_value_hit_rate": 0.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "南宁市": [
+              1980.8,
+              1733.2
+            ],
+            "桂林市": [
+              1400.0
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1400.0
+            ],
+            "南宁市": [
+              1980.8,
+              1733.2
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_22",
+      "target_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "n_target": 2,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": false,
+            "北海市": false
+          },
+          "city_value_hit_rate": 0.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1768.5,
+              1842.2
+            ],
+            "北海市": [
+              517.8
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": false,
+            "北海市": false
+          },
+          "city_value_hit_rate": 0.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1768.5,
+              1842.2
+            ],
+            "北海市": [
+              517.8
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_23",
+      "target_cities": [
+        "桂林市",
+        "北海市"
+      ],
+      "n_target": 2,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "北海市": [
+              517.8
+            ],
+            "桂林市": [
+              1989.5,
+              1400.0
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1989.5,
+              1400.0
+            ],
+            "北海市": [
+              517.8
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_24",
+      "target_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "n_target": 3,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": false,
+            "北海市": false,
+            "南宁市": false
+          },
+          "city_value_hit_rate": 0.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "南宁市": [
+              1980.8
+            ],
+            "桂林市": [
+              1400.0,
+              1400.0
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": false,
+            "北海市": false,
+            "南宁市": false
+          },
+          "city_value_hit_rate": 0.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1400.0
+            ],
+            "北海市": [
+              517.8
+            ],
+            "南宁市": [
+              1980.8
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_25",
+      "target_cities": [
+        "桂林市",
+        "北海市",
+        "南宁市"
+      ],
+      "n_target": 3,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "南宁市": [
+              1980.8
+            ],
+            "桂林市": [
+              1400.0
+            ],
+            "北海市": [
+              517.8
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "桂林市": true,
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "桂林市": true,
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "桂林市": [
+              1400.0
+            ],
+            "北海市": [
+              517.8
+            ],
+            "南宁市": [
+              1980.8
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "B_26",
+      "target_cities": [
+        "北海市",
+        "南宁市"
+      ],
+      "n_target": 2,
+      "systems": {
+        "SystemC_ForecastRAG": {
+          "city_value_hits": {
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "南宁市": [
+              1898.3,
+              1815.7
+            ],
+            "北海市": [
+              1003.1
+            ]
+          }
+        },
+        "SystemC_CA_ForecastRAG": {
+          "city_value_hits": {
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_value_hit_rate": 1.0,
+          "city_unit_hits": {
+            "北海市": true,
+            "南宁市": true
+          },
+          "city_unit_hit_rate": 1.0,
+          "retrieved_city_values": {
+            "北海市": [
+              1003.1
+            ],
+            "南宁市": [
+              1898.3,
+              1815.7
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "n_valid": {
+      "SystemC_ForecastRAG": 26,
+      "SystemC_CA_ForecastRAG": 26
+    },
+    "n_gen_failed": {
+      "SystemC_ForecastRAG": 0,
+      "SystemC_CA_ForecastRAG": 0
+    },
+    "failed_ids": {
+      "SystemC_ForecastRAG": [],
+      "SystemC_CA_ForecastRAG": []
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "test_data": true,
+  "queryset_sha256": "65fb468fd6327415e2002a002a81a5a3e438daa2d8ea834711f3eb22e2c3dbe9",
+  "n_fail": 0,
+  "checks": [
+    {
+      "name": "04_passthrough",
+      "status": "PASS",
+      "detail": {
+        "n_rows": 116,
+        "fields": [
+          "months",
+          "flow_pref",
+          "origin",
+          "legacy_id",
+          "parent_id",
+          "pool_id"
+        ]
+      }
+    },
+    {
+      "name": "06_passthrough",
+      "status": "PASS",
+      "detail": {
+        "n_rows": 116,
+        "fields": [
+          "months",
+          "flow_pref",
+          "origin",
+          "legacy_id",
+          "parent_id",
+          "pool_id"
+        ]
+      }
+    },
+    {
+      "name": "09_medium_passthrough",
+      "status": "PASS",
+      "detail": {
+        "n_rows": 116,
+        "fields": [
+          "months",
+          "flow_pref",
+          "origin",
+          "legacy_id",
+          "parent_id",
+          "pool_id"
+        ]
+      }
+    },
+    {
+      "name": "09_loose_passthrough",
+      "status": "PASS",
+      "detail": {
+        "n_rows": 116,
+        "fields": [
+          "months",
+          "flow_pref",
+          "origin",
+          "legacy_id",
+          "parent_id",
+          "pool_id"
+        ]
+      }
+    },
+    {
+      "name": "15b_scan_passthrough",
+      "status": "PASS",
+      "detail": {
+        "n_rows": 116,
+        "fields": [
+          "months",
+          "flow_pref",
+          "origin",
+          "legacy_id",
+          "parent_id",
+          "pool_id"
+        ]
+      }
+    },
+    {
+      "name": "15b_answer_passthrough",
+      "status": "PASS",
+      "detail": {
+        "n_rows": 116,
+        "fields": [
+          "months",
+          "flow_pref",
+          "origin",
+          "legacy_id",
+          "parent_id",
+          "pool_id"
+        ]
+      }
+    },
+    {
+      "name": "system_inputs_and_prompts",
+      "status": "PASS",
+      "detail": {
+        "calls": 1392,
+        "prompts": 1392,
+        "retrieval_calls": 2776,
+        "rewrite_requests": 116
+      }
+    },
+    {
+      "name": "isolated_rewrite_cache",
+      "status": "PASS",
+      "detail": {
+        "temporary_cache": "/root/autodl-tmp/rag_prototype/data/results/R13_queryset_finalize/20261009T092935Z/mock/mock_query_rewrites.json",
+        "rewriter": {
+          "hit": 116,
+          "miss": 116,
+          "parse_fail": 0,
+          "api_fail": 0,
+          "multi_array": 1,
+          "multi_array_records": [
+            {
+              "query": "带2岁娃去桂林阳朔，龙脊梯田到底能不能去啊？",
+              "raw": "[\"桂林阳朔亲子游适合幼儿的景点\"]  \n[\"龙脊梯田景区游览路线和特色\"]  \n[\"带小孩去龙脊梯田的玩法体验\"]"
+            }
+          ]
+        },
+        "production_cache_stat_before": {
+          "size": 20294,
+          "mtime_ns": 1790521641296021794,
+          "ctime_ns": 1791538044656070775,
+          "inode": 3003621702
+        },
+        "production_cache_stat_after": {
+          "size": 20294,
+          "mtime_ns": 1790521641296021794,
+          "ctime_ns": 1791538044656070775,
+          "inode": 3003621702
+        },
+        "production_cache_content_read": false
+      }
+    },
+    {
+      "name": "04_09_resume_guard",
+      "status": "PASS",
+      "detail": {
+        "complete_resume": "PASS",
+        "04_query_mismatch": "PASS",
+        "09_query_mismatch": "PASS"
+      }
+    }
+  ]
+}

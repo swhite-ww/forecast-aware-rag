@@ -1,0 +1,726 @@
+{
+  "meta": {
+    "time": "2026-10-14T13:28:31.088844",
+    "result_file": "data/results/R14_main/run1/ablation_b_20261010_115319.json",
+    "references": "data/results/R13_queryset_finalize/20261009T092935Z/reference_contexts.json",
+    "judge": null,
+    "judge_base_url": null,
+    "systems": [
+      "SystemC_ForecastRAG",
+      "SystemC_CA_ForecastRAG"
+    ],
+    "metrics": [
+      "recall"
+    ],
+    "n": 26,
+    "note_recall": "SystemB recall 低为设计使然(sanity check); capped 题存在结构性上限"
+  },
+  "per_question": {
+    "SystemC_ForecastRAG": {
+      "B_01": {
+        "category": "B",
+        "context_recall": 0.5,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202607"
+        ],
+        "ref_miss_ids": [
+          "forecast-北海市-202607"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_02": {
+        "category": "B",
+        "context_recall": 0.0,
+        "recall_capped": false,
+        "n_refs": 3,
+        "ref_hit_ids": [],
+        "ref_miss_ids": [
+          "forecast-桂林市-202602",
+          "forecast-北海市-202602",
+          "forecast-南宁市-202602"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_03": {
+        "category": "B",
+        "context_recall": 0.5,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202604"
+        ],
+        "ref_miss_ids": [
+          "forecast-南宁市-202604"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_04": {
+        "category": "B",
+        "context_recall": 1.0,
+        "recall_capped": false,
+        "n_refs": 3,
+        "ref_hit_ids": [
+          "forecast-桂林市-202610",
+          "forecast-北海市-202610",
+          "forecast-南宁市-202610"
+        ],
+        "ref_miss_ids": [],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_05": {
+        "category": "B",
+        "context_recall": 1.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202608",
+          "forecast-北海市-202608"
+        ],
+        "ref_miss_ids": [],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_06": {
+        "category": "B",
+        "context_recall": 1.0,
+        "recall_capped": false,
+        "n_refs": 3,
+        "ref_hit_ids": [
+          "forecast-桂林市-202603",
+          "forecast-北海市-202603",
+          "forecast-南宁市-202603"
+        ],
+        "ref_miss_ids": [],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_07": {
+        "category": "B",
+        "context_recall": 0.3333333333333333,
+        "recall_capped": false,
+        "n_refs": 3,
+        "ref_hit_ids": [
+          "forecast-桂林市-202612"
+        ],
+        "ref_miss_ids": [
+          "forecast-北海市-202612",
+          "forecast-南宁市-202612"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_08": {
+        "category": "B",
+        "context_recall": 1.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202605",
+          "forecast-北海市-202605"
+        ],
+        "ref_miss_ids": [],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_09": {
+        "category": "B",
+        "context_recall": 0.0,
+        "recall_capped": false,
+        "n_refs": 3,
+        "ref_hit_ids": [],
+        "ref_miss_ids": [
+          "forecast-桂林市-202606",
+          "forecast-北海市-202606",
+          "forecast-南宁市-202606"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_10": {
+        "category": "B",
+        "context_recall": 1.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202608",
+          "forecast-南宁市-202608"
+        ],
+        "ref_miss_ids": [],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_11": {
+        "category": "B",
+        "context_recall": 0.5,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202607"
+        ],
+        "ref_miss_ids": [
+          "forecast-北海市-202607"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_12": {
+        "category": "B",
+        "context_recall": 0.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [],
+        "ref_miss_ids": [
+          "forecast-桂林市-202610",
+          "forecast-北海市-202610"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_13": {
+        "category": "B",
+        "context_recall": 0.3333333333333333,
+        "recall_capped": false,
+        "n_refs": 3,
+        "ref_hit_ids": [
+          "forecast-桂林市-202608"
+        ],
+        "ref_miss_ids": [
+          "forecast-北海市-202608",
+          "forecast-南宁市-202608"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_14": {
+        "category": "B",
+        "context_recall": 1.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202605",
+          "forecast-南宁市-202605"
+        ],
+        "ref_miss_ids": [],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_15": {
+        "category": "B",
+        "context_recall": 0.5,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-南宁市-202604"
+        ],
+        "ref_miss_ids": [
+          "forecast-桂林市-202604"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_16": {
+        "category": "B",
+        "context_recall": 1.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202611",
+          "forecast-南宁市-202611"
+        ],
+        "ref_miss_ids": [],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_17": {
+        "category": "B",
+        "context_recall": 0.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [],
+        "ref_miss_ids": [
+          "forecast-桂林市-202610",
+          "forecast-南宁市-202610"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_18": {
+        "category": "B",
+        "context_recall": 1.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202602",
+          "forecast-南宁市-202602"
+        ],
+        "ref_miss_ids": [],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_19": {
+        "category": "B",
+        "context_recall": 0.5,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202606"
+        ],
+        "ref_miss_ids": [
+          "forecast-南宁市-202606"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_20": {
+        "category": "B",
+        "context_recall": 0.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [],
+        "ref_miss_ids": [
+          "forecast-桂林市-202612",
+          "forecast-南宁市-202612"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_21": {
+        "category": "B",
+        "context_recall": 0.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [],
+        "ref_miss_ids": [
+          "forecast-桂林市-202601",
+          "forecast-南宁市-202601"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_22": {
+        "category": "B",
+        "context_recall": 0.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [],
+        "ref_miss_ids": [
+          "forecast-桂林市-202601",
+          "forecast-北海市-202601"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_23": {
+        "category": "B",
+        "context_recall": 0.5,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202604"
+        ],
+        "ref_miss_ids": [
+          "forecast-北海市-202604"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_24": {
+        "category": "B",
+        "context_recall": 0.0,
+        "recall_capped": false,
+        "n_refs": 3,
+        "ref_hit_ids": [],
+        "ref_miss_ids": [
+          "forecast-桂林市-202612",
+          "forecast-北海市-202612",
+          "forecast-南宁市-202612"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_25": {
+        "category": "B",
+        "context_recall": 1.0,
+        "recall_capped": false,
+        "n_refs": 3,
+        "ref_hit_ids": [
+          "forecast-桂林市-202603",
+          "forecast-北海市-202603",
+          "forecast-南宁市-202603"
+        ],
+        "ref_miss_ids": [],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_26": {
+        "category": "B",
+        "context_recall": 1.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-北海市-202608",
+          "forecast-南宁市-202608"
+        ],
+        "ref_miss_ids": [],
+        "context_recall_ragas_nonllm": 1.0
+      }
+    },
+    "SystemC_CA_ForecastRAG": {
+      "B_01": {
+        "category": "B",
+        "context_recall": 0.5,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202607"
+        ],
+        "ref_miss_ids": [
+          "forecast-北海市-202607"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_02": {
+        "category": "B",
+        "context_recall": 0.0,
+        "recall_capped": false,
+        "n_refs": 3,
+        "ref_hit_ids": [],
+        "ref_miss_ids": [
+          "forecast-桂林市-202602",
+          "forecast-北海市-202602",
+          "forecast-南宁市-202602"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_03": {
+        "category": "B",
+        "context_recall": 0.5,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202604"
+        ],
+        "ref_miss_ids": [
+          "forecast-南宁市-202604"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_04": {
+        "category": "B",
+        "context_recall": 1.0,
+        "recall_capped": false,
+        "n_refs": 3,
+        "ref_hit_ids": [
+          "forecast-桂林市-202610",
+          "forecast-北海市-202610",
+          "forecast-南宁市-202610"
+        ],
+        "ref_miss_ids": [],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_05": {
+        "category": "B",
+        "context_recall": 1.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202608",
+          "forecast-北海市-202608"
+        ],
+        "ref_miss_ids": [],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_06": {
+        "category": "B",
+        "context_recall": 1.0,
+        "recall_capped": false,
+        "n_refs": 3,
+        "ref_hit_ids": [
+          "forecast-桂林市-202603",
+          "forecast-北海市-202603",
+          "forecast-南宁市-202603"
+        ],
+        "ref_miss_ids": [],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_07": {
+        "category": "B",
+        "context_recall": 0.3333333333333333,
+        "recall_capped": false,
+        "n_refs": 3,
+        "ref_hit_ids": [
+          "forecast-桂林市-202612"
+        ],
+        "ref_miss_ids": [
+          "forecast-北海市-202612",
+          "forecast-南宁市-202612"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_08": {
+        "category": "B",
+        "context_recall": 1.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202605",
+          "forecast-北海市-202605"
+        ],
+        "ref_miss_ids": [],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_09": {
+        "category": "B",
+        "context_recall": 0.0,
+        "recall_capped": false,
+        "n_refs": 3,
+        "ref_hit_ids": [],
+        "ref_miss_ids": [
+          "forecast-桂林市-202606",
+          "forecast-北海市-202606",
+          "forecast-南宁市-202606"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_10": {
+        "category": "B",
+        "context_recall": 1.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202608",
+          "forecast-南宁市-202608"
+        ],
+        "ref_miss_ids": [],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_11": {
+        "category": "B",
+        "context_recall": 0.5,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202607"
+        ],
+        "ref_miss_ids": [
+          "forecast-北海市-202607"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_12": {
+        "category": "B",
+        "context_recall": 0.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [],
+        "ref_miss_ids": [
+          "forecast-桂林市-202610",
+          "forecast-北海市-202610"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_13": {
+        "category": "B",
+        "context_recall": 0.3333333333333333,
+        "recall_capped": false,
+        "n_refs": 3,
+        "ref_hit_ids": [
+          "forecast-桂林市-202608"
+        ],
+        "ref_miss_ids": [
+          "forecast-北海市-202608",
+          "forecast-南宁市-202608"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_14": {
+        "category": "B",
+        "context_recall": 1.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202605",
+          "forecast-南宁市-202605"
+        ],
+        "ref_miss_ids": [],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_15": {
+        "category": "B",
+        "context_recall": 0.5,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202604"
+        ],
+        "ref_miss_ids": [
+          "forecast-南宁市-202604"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_16": {
+        "category": "B",
+        "context_recall": 1.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202611",
+          "forecast-南宁市-202611"
+        ],
+        "ref_miss_ids": [],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_17": {
+        "category": "B",
+        "context_recall": 0.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [],
+        "ref_miss_ids": [
+          "forecast-桂林市-202610",
+          "forecast-南宁市-202610"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_18": {
+        "category": "B",
+        "context_recall": 1.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202602",
+          "forecast-南宁市-202602"
+        ],
+        "ref_miss_ids": [],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_19": {
+        "category": "B",
+        "context_recall": 0.5,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202606"
+        ],
+        "ref_miss_ids": [
+          "forecast-南宁市-202606"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_20": {
+        "category": "B",
+        "context_recall": 0.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [],
+        "ref_miss_ids": [
+          "forecast-桂林市-202612",
+          "forecast-南宁市-202612"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_21": {
+        "category": "B",
+        "context_recall": 0.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [],
+        "ref_miss_ids": [
+          "forecast-桂林市-202601",
+          "forecast-南宁市-202601"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_22": {
+        "category": "B",
+        "context_recall": 0.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [],
+        "ref_miss_ids": [
+          "forecast-桂林市-202601",
+          "forecast-北海市-202601"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_23": {
+        "category": "B",
+        "context_recall": 0.5,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-桂林市-202604"
+        ],
+        "ref_miss_ids": [
+          "forecast-北海市-202604"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_24": {
+        "category": "B",
+        "context_recall": 0.0,
+        "recall_capped": false,
+        "n_refs": 3,
+        "ref_hit_ids": [],
+        "ref_miss_ids": [
+          "forecast-桂林市-202612",
+          "forecast-北海市-202612",
+          "forecast-南宁市-202612"
+        ],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_25": {
+        "category": "B",
+        "context_recall": 1.0,
+        "recall_capped": false,
+        "n_refs": 3,
+        "ref_hit_ids": [
+          "forecast-桂林市-202603",
+          "forecast-北海市-202603",
+          "forecast-南宁市-202603"
+        ],
+        "ref_miss_ids": [],
+        "context_recall_ragas_nonllm": 1.0
+      },
+      "B_26": {
+        "category": "B",
+        "context_recall": 1.0,
+        "recall_capped": false,
+        "n_refs": 2,
+        "ref_hit_ids": [
+          "forecast-北海市-202608",
+          "forecast-南宁市-202608"
+        ],
+        "ref_miss_ids": [],
+        "context_recall_ragas_nonllm": 1.0
+      }
+    }
+  },
+  "summary": {
+    "SystemC_ForecastRAG": {
+      "context_recall": {
+        "overall": 0.5256410256410257,
+        "n": 26,
+        "by_category": {
+          "B": {
+            "mean": 0.5256410256410257,
+            "n": 26
+          }
+        }
+      },
+      "context_recall_ragas_nonllm": {
+        "overall": 1.0,
+        "n": 26,
+        "by_category": {
+          "B": {
+            "mean": 1.0,
+            "n": 26
+          }
+        }
+      }
+    },
+    "SystemC_CA_ForecastRAG": {
+      "context_recall": {
+        "overall": 0.5256410256410257,
+        "n": 26,
+        "by_category": {
+          "B": {
+            "mean": 0.5256410256410257,
+            "n": 26
+          }
+        }
+      },
+      "context_recall_ragas_nonllm": {
+        "overall": 1.0,
+        "n": 26,
+        "by_category": {
+          "B": {
+            "mean": 1.0,
+            "n": 26
+          }
+        }
+      }
+    }
+  }
+}
