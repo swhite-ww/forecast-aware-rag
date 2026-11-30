@@ -24,7 +24,7 @@ Generation used the DeepSeek API alias `deepseek-chat` on 2026-10-09 and 2026-10
 - API keys are read only from environment variables: `DEEPSEEK_API_KEY` (generation and query rewriting) and `QWEN_API_KEY` (RAGAS evaluator and LLM judge). `10_ragas_eval.py` additionally accepts `EMB_BASE_URL` to override the embedding endpoint.
 - Set `HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1` when the Hugging Face models are already cached. The Chroma vector store is not included; levels 1-2 do not need it.
 
-**Verified (2026-11-30):** in a fresh venv on Python 3.12.3 (Linux x86_64) with only `requirements-repro.txt` installed, `31_paper_figures_tables.py` printed `EXPECTED_CHECK_OK n=158`; all nine generated LaTeX tables and all five figure previews (PNG) were byte-identical to those used in the manuscript, and the PDF figures differed only in their creation-date metadata. Both `29_significance.py` commands below reproduced the frozen `results` and `warnings` fields exactly.
+**Verified (2026-11-30):** in a fresh venv on Python 3.12.3 (Linux x86_64) with only `requirements-repro.txt` installed, `31_paper_figures_tables.py` printed `EXPECTED_CHECK_OK n=158`; all nine generated LaTeX tables and all five figure previews (PNG) were byte-identical to those used in the manuscript, and the PDF figures differed only in their creation-date metadata. All `29_significance.py` and `23_human_judge_agreement.py` commands below reproduced the frozen `results`/`warnings` (respectively `criteria`/`descriptions`/`warnings`) fields exactly; only the `meta` blocks, which record paths and commit hashes, differ.
 
 ## Reproducing the paper
 
@@ -77,7 +77,19 @@ python 29_significance.py --sources judge \
     --out-dir <new dir>
 ```
 
-reproduces `data/results/R21_judge_v12/significance_judge/significance.json`. The output directory must not exist; the script refuses to overwrite. The `--sources human` mode cannot be re-run because the individual evaluator scores are not released (see "Differences from the original working tree").
+reproduces `data/results/R21_judge_v12/significance_judge/significance.json`. The output directory must not exist; the script refuses to overwrite. The human-evaluation results are reproduced with
+
+```
+python 29_significance.py --sources judge,human \
+    --judge-files <the three R21 run files above> \
+    --human-dir data/results/R22_human_agreement/human_csv/formal \
+    --out-dir <new dir>
+python 23_human_judge_agreement.py \
+    --human-dir data/results/R22_human_agreement/human_csv/formal \
+    --out-dir <new dir>
+```
+
+which reproduce `data/results/R22_human_agreement/significance_human/significance.json` and `data/results/R22_human_agreement/agreement/agreement.json` (Table 6).
 
 ### 3. Full pipeline re-run
 
@@ -173,7 +185,7 @@ Each directory contains the outputs of one work package, plus run metadata and l
 - `R19_significance/existing/` — the pre-registered and exploratory paired significance tests (Table 5).
 - `R20_judge_full/` — LLM-judge scores under rubric v1.1 (three runs, self-consistency checks, significance).
 - `R21_judge_v12/` — LLM-judge scores under rubric v1.2, the version reported in the paper (three runs, self-consistency checks, significance).
-- `R22_human_agreement/` — human-judge agreement and the human-evaluation significance tests (Table 6); individual evaluator scores are withheld.
+- `R22_human_agreement/` — the three evaluators' scores (`human_csv/`, anonymised as evaluator 1-3; `calib/` is the calibration round, `formal/` the 120 scored answers per evaluator), human-judge agreement and the human-evaluation significance tests (Table 6). The evaluators consented to the release of their anonymised scores.
 - `R24_gm11_annual/` — the GM(1,1) annual extrapolation recomputation.
 
 Files under `data/results/` are AI-generated, unverified experimental artefacts; baseline answers may contain deliberate or known errors.
@@ -185,7 +197,7 @@ Relative to the original working repository, this release differs as follows. Al
 - `test_queries.py`: the fields `query_original` (original wording of the collected platform posts) and `notes` (annotation notes quoting post details) were removed; the `source` values of platform-derived queries were normalised to "小红书，已脱敏改写" (Xiaohongshu, de-identified rewrite), and post dates were removed; three adapted adversarial queries (E_10 to E_12) keep their original source wording, which gives only the collection month. The query texts used in the experiments (`query`) and all other fields are unchanged.
 - `data/query_pool/R13_finalize/change_manifest.json`: the old/new values of `query_original`, `question`, `notes` and `source` were replaced by `[redacted]`; `queryset_sha256` was recomputed for the redacted query set (original value: `65fb468fd6327415e2002a002a81a5a3e438daa2d8ea834711f3eb22e2c3dbe9`).
 - `10_ragas_eval.py`: the account-specific embedding endpoint was replaced by the public DashScope endpoint, overridable via `EMB_BASE_URL`.
-- Not released: raw query collection records; `data/results/R13_queryset_finalize/*/t4_repro/`; individual human-evaluation scores (`R22_human_agreement/human_csv/`), available on reasonable request subject to the evaluators' consent; prototype-stage results (R9-R12 and earlier); internal lab notes.
+- Not released: raw query collection records; `data/results/R13_queryset_finalize/*/t4_repro/`; prototype-stage results (R9-R12 and earlier); internal lab notes.
 
 ## Notes
 
