@@ -26,6 +26,8 @@ Generation used the DeepSeek API alias `deepseek-chat` on 2026-10-09 and 2026-10
 
 **Verified (2026-11-30):** in a fresh venv on Python 3.12.3 (Linux x86_64) with only `requirements-repro.txt` installed, `31_paper_figures_tables.py` printed `EXPECTED_CHECK_OK n=158`; all nine generated LaTeX tables and all five figure previews (PNG) were byte-identical to those used in the manuscript, and the PDF figures differed only in their creation-date metadata. All `29_significance.py` and `23_human_judge_agreement.py` commands below reproduced the frozen `results`/`warnings` (respectively `criteria`/`descriptions`/`warnings`) fields exactly; only the `meta` blocks, which record paths and commit hashes, differ.
 
+**Update (2026-12-09):** `31_paper_figures_tables.py` now labels the season legend of Fig. 2 "off-season" and "sub-peak" (previously "off-peak" and "shoulder-high"), matching the manuscript; data, tables and all other figures are unchanged. `33_online_resource.py` was extended with sections S7–S10 and English translations of the ablation prompts. The fresh-environment verification above was not repeated for this update.
+
 ## Reproducing the paper
 
 Three levels of reproduction are supported. Levels 1 and 2 need no API access and run on CPU.
@@ -51,8 +53,8 @@ The generated file names do not match the paper's numbering. The mapping is:
 | Table 7 (ablations) | `paper/tables/tab5_ablation.tex` | `tab5` |
 | Table 8 (forecast perturbation) | `paper/tables/tab6_sensitivity.tex` | `tab6` |
 | Table D1 (exploratory test E3c) | `paper/tables/tabA1_e3c.tex` | `tabA1` |
-| Table D2 (rubric v1.1 vs v1.2) | `paper/tables/tabA2_r20_r21.tex` | `tabA2` |
-| Table E1 (extractor acceptance) | `paper/tables/tabA3_extractor.tex` | `tabA3` |
+| Online Resource 1, Table S1 (rubric v1.1 vs v1.2) | `paper/tables/tabA2_r20_r21.tex` | `tabA2` |
+| Online Resource 1, Table S2 (extractor acceptance) | `paper/tables/tabA3_extractor.tex` | `tabA3` |
 | Fig. 2 (the 36 forecasts) | `paper/figures/fig2_forecasts.pdf` | `fig2` |
 | Fig. 3 (value_hit by category/run/prompt) | `paper/figures/fig3_valuehit_prompt.pdf` | `fig3` |
 | Fig. 4 (judge score distributions) | `paper/figures/fig6_judge_dist.pdf` | `fig6` |
@@ -145,7 +147,7 @@ Scripts `24`, `25` and `26` are provenance-only: they document how the query set
 | `30_human_eval_web.py` | Convert the frozen blind packs into single-file web questionnaires and import returned scores. |
 | `31_paper_figures_tables.py` | Regenerate all paper figures and LaTeX tables from the frozen results (see above). |
 | `32_gm11_annual.py` | Recompute the GM(1,1) annual extrapolation error on the yearbook visitor series. |
-| `33_online_resource.py` | Generate the Online Resource 1 LaTeX file (verbatim prompts and a sample fact card). |
+| `33_online_resource.py` | Generate the Online Resource 1 LaTeX file: verbatim Chinese prompts with English translations of the ablation prompts, the judge prompt, example fact cards (S1–S6) and supplementary material (S7–S10: common-sense sentence extraction rule, offline rating pages, rubric v1.1/v1.2 comparison, rule-based claim extractor). Run `31_paper_figures_tables.py` first, because S9 and S10 read `paper/tables/tabA2_r20_r21.tex` and `tabA3_extractor.tex`. |
 
 ### Support modules
 
@@ -197,6 +199,7 @@ Relative to the original working repository, this release differs as follows. Al
 - `test_queries.py`: the fields `query_original` (original wording of the collected platform posts) and `notes` (annotation notes quoting post details) were removed; the `source` values of platform-derived queries were normalised to "小红书，已脱敏改写" (Xiaohongshu, de-identified rewrite), and post dates were removed; three adapted adversarial queries (E_10 to E_12) keep their original source wording, which gives only the collection month. The query texts used in the experiments (`query`) and all other fields are unchanged.
 - `data/query_pool/R13_finalize/change_manifest.json`: the old/new values of `query_original`, `question`, `notes` and `source` were replaced by `[redacted]`; `queryset_sha256` was recomputed for the redacted query set (original value: `65fb468fd6327415e2002a002a81a5a3e438daa2d8ea834711f3eb22e2c3dbe9`).
 - `10_ragas_eval.py`: the account-specific embedding endpoint was replaced by the public DashScope endpoint, overridable via `EMB_BASE_URL`.
+- `33_online_resource.py`: the author line of the generated Online Resource 1 is left as a placeholder (`Authors: TODO`); the article's Online Resource 1 gives the author names.
 - Not released: raw query collection records; `data/results/R13_queryset_finalize/*/t4_repro/`; prototype-stage results (R9-R12 and earlier); internal lab notes.
 
 ## Notes

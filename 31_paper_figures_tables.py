@@ -108,8 +108,8 @@ METRIC_LABELS = {**DIMENSIONS, "faithfulness": "faithfulness",
                  "answer_relevancy": "answer relevancy",
                  "value_hit_rate": "value_hit", "city_value_hit_rate": "city_value_hit"}
 CITIES = {"桂林市": "Guilin", "北海市": "Beihai", "南宁市": "Nanning"}
-SEASONS = {"高峰期": "peak", "次高峰": "shoulder-high",
-           "平季": "regular", "淡季": "off-peak"}
+SEASONS = {"高峰期": "peak", "次高峰": "sub-peak",
+           "平季": "regular", "淡季": "off-season"}  # 12/05：与正文 3.2 节季节标签一致
 LEVELS = ("0", "10", "30", "70")
 LEVEL_LABELS = ("clean", "0.1", "0.3", "0.7")
 GOLD_LEVELS = ("clean", "k10", "k30", "k70")
