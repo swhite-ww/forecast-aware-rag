@@ -804,15 +804,16 @@ def draw_forecasts(plt, data):
     fig, axes = new_figure(plt, "fig2", 62, 1, 3)
     months = list(range(1, 13))
     for ax, (city, label) in zip(axes, CITIES.items()):
-        ax.bar(months, [data[city, m][0] for m in months], width=0.72,
+        heights = [data[city, m][0] for m in months]
+        ax.bar(months, heights, width=0.72,
                color=[season_colors[data[city, m][1]] for m in months],
                edgecolor=edge, linewidth=0.4, zorder=2)
         ax.text(0.02, 0.98, label, transform=ax.transAxes, va="top", ha="left", fontweight="bold",
                 bbox=dict(facecolor="white", edgecolor="none", pad=0.8))
         ax.set_xticks(months)
         ax.set_xlim(0.4, 12.6)
-        ax.set_ylim(0, None)
-        ax.margins(y=0.18)
+        # 纵轴上端留约 10% 余量，避免最高柱贴边（T16）。
+        ax.set_ylim(0, max(heights) * 1.1)
         ax.set_xlabel("Month (2026)")
         ax.grid(axis="x", visible=False)
     axes[0].set_ylabel("Visitors (10$^4$)")
@@ -948,7 +949,8 @@ def draw_grid(plt, np, data):
         ax.grid(False)
         for spine in ax.spines.values():
             spine.set_visible(False)
-        ax.text(0, 1.04, ("strict (main)" if prompt == "main" else prompt) + ", run 2, int_only",
+        # 子图标题不用代码缩写；run 2 与年份过滤方式写在图注中（T16）。
+        ax.text(0, 1.04, "Strict prompt (main)" if prompt == "main" else "Loose prompt",
                 transform=ax.transAxes, fontweight="bold", va="bottom")
         for i in range(3):
             for j in range(3):
@@ -956,7 +958,7 @@ def draw_grid(plt, np, data):
                         color="white" if matrix[i, j] >= 0.55 else "#222222")
     fig.subplots_adjust(left=0.08, right=0.88, top=0.88, bottom=0.19, wspace=0.35)
     cax = fig.add_axes([0.905, 0.19, 0.015, 0.69])
-    bar = fig.colorbar(mesh, cax=cax, label="value_hit")
+    bar = fig.colorbar(mesh, cax=cax, label="value hit")
     bar.outline.set_visible(False)
     return fig
 
@@ -1051,12 +1053,12 @@ def table_ablation(vh, routing):
         rows.append([SYSTEM_LABELS[system], fmt(mean(values["coverage"], system)),
                      *(fmt(v) for v in values["vh"]), fmt(mean(values["vh"], system)), fmt(values["recall"])])
     # 下半采用跨列单元格，prompt 无检索覆盖列，不冒充定义性缺失。
-    rows.append([r"\multicolumn{7}{l}{Prompt (116 questions): Forecast-aware RAG (Ours) value\_hit}"])
-    rows.append([r"\multicolumn{2}{l}{Prompt}", "run1", "run2", "run3", "mean", ""])
+    rows.append([r"\multicolumn{7}{@{}l}{Prompt (116 questions): Forecast-aware RAG (Ours) value\_hit}"])
+    rows.append([r"\multicolumn{2}{@{}l}{Prompt}", "run1", "run2", "run3", "mean", ""])
     for prompt in VH_FILES:
         values = vh[prompt]["overall"]
-        rows.append([r"\multicolumn{2}{l}{" + prompt + "}", *(fmt(v) for v in values), fmt(mean(values, prompt)), ""])
-    groups = [tex_row([r"\multicolumn{7}{l}{Routing (26 category-B questions)}"]),
+        rows.append([r"\multicolumn{2}{@{}l}{" + prompt + "}", *(fmt(v) for v in values), fmt(mean(values, prompt)), ""])
+    groups = [tex_row([r"\multicolumn{7}{@{}l}{Routing (26 category-B questions)}"]),
               tex_row(["", "", r"\multicolumn{4}{c}{city\_value\_hit}", ""])]
     return tabular(["System", "Coverage", "run1", "run2", "run3", "mean", "Context recall"], rows, 7,
                    ["Coverage and city_value_hit means weight questions equally within each run, then average runs."
@@ -1133,20 +1135,22 @@ def table_significance(data):
         rows.append([r"\multicolumn{8}{@{}l}{\textit{" + title + "}}"])
         for test_id in tests:
             row = data[path][test_id]
-            p_key = "p_raw" if test_id in ("P1", "N1") else "p_holm"
+            p_key = "p_raw" if test_id == "P1" else "p_holm"
             rows.append([test_id, tex_escape(METRIC_LABELS[row["metric"]]),
                          tex_escape(comparison_text(row)).replace("−", "$-$"),
                          category_text(row["categories"]),
                          f"{row['n_questions']}/{row['n_families']}",
                          fmt(row["mean_diff"]),
                          f"[{tex_cell(fmt(row['ci_low']))}, {tex_cell(fmt(row['ci_high']))}]",
-                         p_text(row[p_key])])
+                         # N1 按 CI 下限对 -0.5 判定，零差异双侧 p 与判据无关，不显示（T16）。
+                         "---" if test_id == "N1" else p_text(row[p_key])])
     headers = ["Test", "Metric", "Comparison", "Cat.", r"$n_q/n_f$", "Diff.", r"95\% CI", "$p$"]
     alignment = r"@{}l@{\hspace{4pt}}l@{\hspace{4pt}}l@{\hspace{4pt}}l@{\hspace{4pt}}r@{\hspace{4pt}}r@{\hspace{4pt}}r@{\hspace{4pt}}r@{}"
     notes = [r"Diff.: paired mean difference (first minus second), with 95\% family-clustered bootstrap "
              r"interval; $n_q/n_f$: questions/families; Cat.: query categories.",
-             r"$p$: raw for the primary test P1 and the non-inferiority test N1 (margin $-0.5$ on the lower bound); "
-             r"Holm-adjusted within each exploratory family (E1, E2, E3) otherwise."]
+             r"$p$: raw for the primary test P1; Holm-adjusted within each exploratory family (E1, E2, E3) otherwise. "
+             r"N1 is a non-inferiority test judged by whether the lower 95\% CI bound exceeds the margin $-0.5$; "
+             r"no $p$ value is reported for it."]
     return tabular(headers, rows, 8, notes, rules=tuple(rules), alignment=alignment)
 
 
